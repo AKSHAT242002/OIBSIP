@@ -1,1 +1,2 @@
-
+# Task 1 – EDA on Retail Sales Data
+Run `Retail_Sales_EDA.ipynb` from this folder. Input: `retail_sales_dataset.csv`. The notebook explores descriptive statistics, monthly/quarterly trends, demographics, top products, category revenue, correlation and city-level average order value. Add your own observations in the marked Markdown cells.

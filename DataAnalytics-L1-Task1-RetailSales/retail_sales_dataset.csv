@@ -1,0 +1,1801 @@
+Order_ID,Order_Date,City,Customer_ID,Customer_Age,Gender,Category,Product,Quantity,Unit_Price,Discount_Rate,Sales
+R00001,2023-04-08,Mumbai,C0359,42,Male,Clothing,Kurta,1,3417.6,0.1,3075.84
+R00002,2025-05-10,Nashik,C0222,43,Male,Electronics,Smart Watch,2,11642.99,0.15,19793.09
+R00003,2024-05-08,Thane,C0034,23,Male,Home & Kitchen,Cookware Set,2,2682.34,0.0,5364.67
+R00004,2025-11-28,Thane,C0342,30,Female,Sports,Football,4,268.06,0.0,1072.23
+R00005,2025-10-07,Nashik,C0344,28,Female,Sports,Football,1,760.41,0.0,760.41
+R00006,2024-06-04,Thane,C0417,42,Male,Electronics,Keyboard,3,12649.73,0.0,37949.2
+R00007,2024-04-21,Mumbai,C0399,36,Male,Clothing,Sneakers,3,795.69,0.0,2387.07
+R00008,2025-05-11,Pune,C0058,30,Female,Home & Kitchen,Bedsheet,3,2042.35,0.0,6127.04
+R00009,2024-04-26,Thane,C0398,18,Male,Clothing,Kurta,3,1991.1,0.05,5674.63
+R00010,2023-11-29,Nagpur,C0030,43,Female,Electronics,Headphones,2,15383.24,0.0,30766.49
+R00011,2025-07-25,Thane,C0209,41,Male,Clothing,Jeans,3,2365.38,0.0,7096.14
+R00012,2025-06-10,Nagpur,C0251,29,Male,Electronics,Headphones,1,8394.51,0.0,8394.51
+R00013,2025-10-24,Pune,C0480,41,Female,Beauty,Face Wash,1,2250.36,0.0,2250.36
+R00014,2023-04-06,Pune,C0390,38,Male,Electronics,Headphones,4,4895.78,0.2,15666.49
+R00015,2023-10-13,Nagpur,C0361,31,Female,Clothing,Kurta,2,1660.52,0.0,3321.05
+R00016,2023-12-02,Pune,C0314,18,Male,Home & Kitchen,Bedsheet,1,2551.78,0.05,2424.2
+R00017,2023-06-03,Mumbai,C0331,22,Female,Home & Kitchen,Bedsheet,4,1789.69,0.0,7158.76
+R00018,2023-06-08,Thane,C0296,26,Male,Electronics,Wireless Mouse,3,10521.94,0.0,31565.82
+R00019,2023-11-19,Mumbai,C0221,22,Male,Sports,Yoga Mat,1,1764.91,0.05,1676.66
+R00020,2025-10-23,Pune,C0011,36,Female,Home & Kitchen,Bedsheet,2,1879.87,0.05,3571.76
+R00021,2024-02-03,Mumbai,C0122,32,Male,Sports,Skipping Rope,2,2392.17,0.0,4784.34
+R00022,2024-12-23,Mumbai,C0278,44,Male,Beauty,Perfume,4,898.12,0.0,3592.49
+R00023,2024-08-21,Nagpur,C0453,43,Female,Beauty,Moisturizer,1,1103.3,0.05,1048.14
+R00024,2023-10-08,Mumbai,C0375,28,Female,Sports,Yoga Mat,1,3474.23,0.15,2953.09
+R00025,2025-07-14,Thane,C0444,37,Female,Sports,Skipping Rope,1,2356.42,0.0,2356.42
+R00026,2023-04-14,Nagpur,C0077,20,Female,Beauty,Moisturizer,2,534.92,0.15,909.37
+R00027,2025-03-28,Thane,C0217,21,Female,Home & Kitchen,Mixer,4,3404.77,0.05,12938.14
+R00028,2023-06-07,Nagpur,C0348,34,Male,Electronics,Wireless Mouse,1,2324.71,0.05,2208.47
+R00029,2025-04-18,Thane,C0284,30,Male,Electronics,Keyboard,1,2489.38,0.0,2489.38
+R00030,2025-10-12,Nagpur,C0463,45,Male,Clothing,Sneakers,2,3350.01,0.0,6700.01
+R00031,2024-06-30,Mumbai,C0083,35,Female,Home & Kitchen,Mixer,3,1536.61,0.2,3687.86
+R00032,2024-10-14,Pune,C0415,18,Male,Sports,Football,4,180.29,0.0,721.15
+R00033,2023-10-02,Nagpur,C0060,32,Male,Electronics,Power Bank,4,10915.46,0.0,43661.85
+R00034,2024-02-14,Nagpur,C0374,18,Female,Clothing,T-Shirt,3,957.7,0.0,2873.09
+R00035,2025-07-09,Mumbai,C0462,21,Male,Electronics,Smart Watch,2,14870.26,0.0,29740.51
+R00036,2023-06-07,Thane,C0028,29,Female,Sports,Cricket Bat,1,510.36,0.0,510.36
+R00037,2023-08-02,Pune,C0369,39,Male,Electronics,Wireless Mouse,4,5826.14,0.05,22139.34
+R00038,2025-08-16,Pune,C0025,32,Female,Beauty,Sunscreen,1,2050.77,0.0,2050.77
+R00039,2023-01-08,Mumbai,C0419,21,Male,Home & Kitchen,Cookware Set,1,3245.97,0.0,3245.97
+R00040,2025-07-12,Thane,C0068,28,Male,Sports,Dumbbells,4,2291.59,0.1,8249.74
+R00041,2025-06-23,Pune,C0031,50,Female,Home & Kitchen,Bedsheet,4,2281.72,0.0,9126.9
+R00042,2023-06-03,Nashik,C0190,53,Female,Clothing,T-Shirt,2,1358.41,0.0,2716.81
+R00043,2023-07-20,Nashik,C0481,48,Male,Clothing,Kurta,4,1229.86,0.05,4673.47
+R00044,2025-07-18,Mumbai,C0102,30,Male,Home & Kitchen,Cookware Set,4,1093.97,0.1,3938.28
+R00045,2024-10-16,Mumbai,C0262,34,Male,Sports,Football,3,2572.92,0.0,7718.76
+R00046,2025-10-21,Nagpur,C0474,28,Male,Electronics,Smart Watch,4,14119.84,0.1,50831.42
+R00047,2023-04-09,Mumbai,C0238,26,Male,Home & Kitchen,Cookware Set,1,2029.53,0.05,1928.06
+R00048,2024-05-25,Nagpur,C0060,38,Male,Home & Kitchen,Water Bottle,4,2146.63,0.2,6869.2
+R00049,2025-05-10,Thane,C0370,38,Female,Electronics,Wireless Mouse,4,12131.48,0.0,48525.92
+R00050,2025-09-10,Mumbai,C0469,24,Female,Beauty,Shampoo,2,652.73,0.0,1305.45
+R00051,2024-08-30,Nagpur,C0070,50,Male,Clothing,Jacket,4,2757.42,0.05,10478.19
+R00052,2024-02-17,Mumbai,C0061,43,Female,Sports,Yoga Mat,3,2994.8,0.1,8085.97
+R00053,2024-06-07,Nagpur,C0158,35,Female,Home & Kitchen,Bedsheet,3,1118.31,0.05,3187.19
+R00054,2024-04-29,Thane,C0142,37,Female,Clothing,Jacket,4,3489.98,0.15,11865.92
+R00055,2025-05-01,Nagpur,C0227,35,Female,Electronics,Smart Watch,3,667.64,0.0,2002.92
+R00056,2023-06-06,Mumbai,C0026,29,Male,Beauty,Perfume,1,242.23,0.0,242.23
+R00057,2025-06-16,Mumbai,C0061,18,Male,Beauty,Shampoo,1,2827.26,0.15,2403.17
+R00058,2025-04-25,Nashik,C0316,33,Female,Beauty,Perfume,4,1825.31,0.1,6571.13
+R00059,2023-04-05,Pune,C0375,18,Female,Electronics,Smart Watch,1,12821.8,0.2,10257.44
+R00060,2024-10-31,Pune,C0046,39,Male,Electronics,Wireless Mouse,3,12815.97,0.0,38447.92
+R00061,2025-04-23,Thane,C0125,26,Male,Sports,Yoga Mat,2,2054.76,0.0,4109.51
+R00062,2025-11-01,Nashik,C0255,45,Male,Clothing,Jacket,3,3299.21,0.0,9897.63
+R00063,2025-01-26,Pune,C0393,56,Female,Clothing,Jacket,4,1149.9,0.05,4369.63
+R00064,2024-10-31,Nagpur,C0019,24,Female,Home & Kitchen,Storage Box,2,2108.48,0.0,4216.95
+R00065,2023-11-24,Nashik,C0294,46,Male,Clothing,Jacket,2,2492.77,0.1,4486.98
+R00066,2024-12-15,Nagpur,C0257,45,Female,Clothing,Jeans,4,2235.92,0.0,8943.69
+R00067,2025-06-04,Nashik,C0260,40,Male,Sports,Football,3,2823.56,0.0,8470.69
+R00068,2025-07-05,Nashik,C0168,41,Male,Home & Kitchen,Mixer,1,307.82,0.0,307.82
+R00069,2024-06-17,Nagpur,C0355,18,Female,Clothing,T-Shirt,2,3015.13,0.0,6030.26
+R00070,2023-06-18,Nashik,C0156,18,Male,Home & Kitchen,Water Bottle,1,3484.67,0.1,3136.2
+R00071,2025-04-23,Mumbai,C0234,30,Male,Beauty,Shampoo,2,826.61,0.05,1570.57
+R00072,2023-06-29,Thane,C0071,51,Male,Electronics,Keyboard,4,15127.39,0.2,48407.66
+R00073,2024-07-04,Nashik,C0154,50,Male,Clothing,Jacket,1,1706.33,0.0,1706.33
+R00074,2023-07-18,Thane,C0247,18,Female,Sports,Skipping Rope,1,1776.87,0.05,1688.02
+R00075,2023-01-16,Thane,C0307,24,Male,Clothing,T-Shirt,3,2385.29,0.1,6440.27
+R00076,2023-03-05,Thane,C0427,41,Male,Clothing,Kurta,3,1751.1,0.1,4727.96
+R00077,2024-02-10,Pune,C0259,25,Male,Sports,Cricket Bat,2,1806.0,0.05,3431.4
+R00078,2023-04-25,Pune,C0013,34,Female,Clothing,Sneakers,4,1265.33,0.0,5061.33
+R00079,2024-10-27,Mumbai,C0263,36,Male,Clothing,Sneakers,3,1059.71,0.1,2861.23
+R00080,2024-11-24,Pune,C0482,47,Male,Sports,Skipping Rope,3,3173.25,0.1,8567.77
+R00081,2024-11-13,Nashik,C0209,41,Male,Sports,Football,4,1989.49,0.1,7162.17
+R00082,2025-11-27,Pune,C0021,54,Male,Sports,Yoga Mat,2,1291.15,0.0,2582.29
+R00083,2024-07-10,Nagpur,C0325,42,Female,Clothing,Kurta,2,1511.13,0.1,2720.03
+R00084,2023-04-03,Nagpur,C0025,39,Male,Home & Kitchen,Bedsheet,4,244.96,0.0,979.84
+R00085,2024-02-09,Nagpur,C0191,18,Male,Home & Kitchen,Mixer,1,2619.28,0.15,2226.39
+R00086,2023-02-23,Nashik,C0015,29,Female,Electronics,Wireless Mouse,3,9336.13,0.1,25207.56
+R00087,2025-04-11,Nagpur,C0452,48,Female,Sports,Cricket Bat,2,1296.35,0.15,2203.79
+R00088,2023-11-24,Thane,C0171,30,Male,Home & Kitchen,Bedsheet,2,754.07,0.0,1508.13
+R00089,2024-05-07,Nashik,C0094,56,Female,Beauty,Shampoo,4,582.46,0.05,2213.33
+R00090,2025-12-28,Mumbai,C0183,35,Male,Beauty,Shampoo,3,1799.58,0.0,5398.73
+R00091,2023-04-01,Thane,C0444,37,Female,Electronics,Wireless Mouse,4,6277.77,0.05,23855.53
+R00092,2025-11-16,Nagpur,C0455,30,Male,Beauty,Sunscreen,3,914.63,0.0,2743.88
+R00093,2023-12-02,Pune,C0089,42,Male,Beauty,Sunscreen,1,935.84,0.0,935.84
+R00094,2023-06-20,Nagpur,C0239,38,Male,Sports,Yoga Mat,2,2769.33,0.05,5261.72
+R00095,2025-11-06,Nashik,C0160,29,Female,Home & Kitchen,Storage Box,1,464.4,0.1,417.96
+R00096,2025-11-12,Mumbai,C0124,44,Male,Home & Kitchen,Storage Box,2,468.15,0.0,936.3
+R00097,2024-09-18,Mumbai,C0389,31,Female,Clothing,T-Shirt,1,497.21,0.0,497.21
+R00098,2023-03-08,Pune,C0057,40,Female,Beauty,Sunscreen,1,1528.14,0.0,1528.14
+R00099,2024-03-30,Pune,C0234,31,Male,Electronics,Smart Watch,1,7849.19,0.1,7064.27
+R00100,2025-07-10,Thane,C0166,18,Female,Clothing,Jeans,2,2429.41,0.0,4858.83
+R00101,2023-09-28,Mumbai,C0011,21,Male,Electronics,Smart Watch,1,995.63,0.0,995.63
+R00102,2025-10-03,Mumbai,C0285,42,Female,Electronics,Smart Watch,1,11219.66,0.0,11219.66
+R00103,2023-09-10,Thane,C0498,35,Male,Beauty,Sunscreen,3,670.07,0.1,1809.2
+R00104,2025-07-25,Thane,C0407,22,Male,Clothing,Jeans,4,3448.12,0.0,13792.46
+R00105,2023-06-12,Nashik,C0431,38,Female,Beauty,Moisturizer,3,1193.61,0.0,3580.83
+R00106,2023-02-02,Nagpur,C0159,27,Male,Clothing,Jeans,1,2513.35,0.1,2262.01
+R00107,2023-05-16,Thane,C0061,34,Female,Home & Kitchen,Storage Box,3,704.55,0.05,2007.97
+R00108,2025-12-21,Mumbai,C0441,53,Male,Electronics,Smart Watch,1,2415.34,0.15,2053.04
+R00109,2024-03-30,Nashik,C0489,32,Female,Home & Kitchen,Bedsheet,2,1116.27,0.1,2009.29
+R00110,2025-07-04,Mumbai,C0277,45,Male,Electronics,Wireless Mouse,3,4677.91,0.1,12630.36
+R00111,2024-07-29,Thane,C0463,48,Male,Home & Kitchen,Cookware Set,2,3443.95,0.0,6887.9
+R00112,2024-07-17,Thane,C0198,36,Female,Electronics,Wireless Mouse,4,1829.18,0.15,6219.23
+R00113,2023-06-25,Mumbai,C0122,21,Female,Electronics,Power Bank,3,15482.84,0.15,39481.25
+R00114,2023-08-21,Thane,C0366,34,Female,Clothing,Sneakers,3,1867.53,0.1,5042.32
+R00115,2024-08-07,Nagpur,C0002,21,Male,Home & Kitchen,Water Bottle,3,2817.57,0.0,8452.71
+R00116,2023-08-12,Thane,C0198,54,Female,Beauty,Sunscreen,1,2551.28,0.15,2168.58
+R00117,2024-11-17,Thane,C0034,43,Female,Home & Kitchen,Cookware Set,1,3281.59,0.05,3117.51
+R00118,2023-08-04,Mumbai,C0478,34,Female,Clothing,Jeans,2,2433.82,0.0,4867.64
+R00119,2025-03-07,Pune,C0240,33,Male,Electronics,Headphones,2,3757.27,0.0,7514.55
+R00120,2024-07-25,Thane,C0248,37,Male,Clothing,Jacket,2,3362.54,0.1,6052.58
+R00121,2025-08-25,Nagpur,C0307,31,Male,Clothing,T-Shirt,2,3167.55,0.2,5068.08
+R00122,2025-12-11,Nagpur,C0423,37,Female,Sports,Cricket Bat,1,1988.8,0.0,1988.8
+R00123,2025-03-24,Mumbai,C0263,29,Female,Home & Kitchen,Water Bottle,2,2999.53,0.05,5699.11
+R00124,2025-03-15,Thane,C0471,38,Male,Clothing,Sneakers,2,2730.55,0.0,5461.11
+R00125,2024-03-23,Nagpur,C0031,19,Female,Sports,Yoga Mat,1,726.68,0.0,726.68
+R00126,2024-05-07,Thane,C0125,46,Male,Clothing,Sneakers,3,1266.91,0.05,3610.69
+R00127,2023-12-31,Thane,C0226,24,Male,Electronics,Headphones,1,9390.26,0.05,8920.75
+R00128,2024-08-03,Nagpur,C0477,34,Female,Home & Kitchen,Storage Box,2,3338.6,0.05,6343.35
+R00129,2023-06-10,Mumbai,C0001,21,Female,Home & Kitchen,Mixer,4,522.06,0.15,1775.01
+R00130,2023-12-19,Mumbai,C0410,37,Male,Home & Kitchen,Mixer,2,752.87,0.2,1204.59
+R00131,2025-06-13,Pune,C0029,38,Male,Clothing,Kurta,3,289.36,0.0,868.08
+R00132,2025-05-19,Pune,C0320,38,Female,Home & Kitchen,Mixer,4,3242.39,0.05,12321.07
+R00133,2025-04-05,Nashik,C0394,31,Female,Sports,Yoga Mat,2,556.12,0.0,1112.24
+R00134,2024-11-23,Thane,C0300,23,Male,Clothing,T-Shirt,4,1678.52,0.1,6042.66
+R00135,2023-03-21,Thane,C0494,18,Female,Sports,Cricket Bat,1,2979.51,0.0,2979.51
+R00136,2024-05-07,Pune,C0474,40,Male,Sports,Football,3,2350.79,0.0,7052.36
+R00137,2025-02-21,Thane,C0166,32,Male,Beauty,Moisturizer,1,1840.2,0.15,1564.17
+R00138,2024-04-04,Pune,C0334,29,Female,Home & Kitchen,Bedsheet,2,545.23,0.0,1090.46
+R00139,2023-05-24,Mumbai,C0376,38,Female,Home & Kitchen,Water Bottle,4,2750.15,0.15,9350.52
+R00140,2023-09-28,Nagpur,C0456,30,Female,Home & Kitchen,Mixer,1,1078.3,0.1,970.47
+R00141,2025-03-22,Thane,C0033,18,Male,Home & Kitchen,Cookware Set,3,982.26,0.1,2652.11
+R00142,2023-12-17,Nagpur,C0306,28,Female,Sports,Cricket Bat,2,1472.21,0.15,2502.75
+R00143,2024-02-02,Nashik,C0407,41,Female,Sports,Cricket Bat,4,1775.61,0.1,6392.18
+R00144,2024-01-01,Nagpur,C0383,39,Male,Clothing,Jacket,4,3426.33,0.1,12334.79
+R00145,2023-09-13,Thane,C0231,18,Female,Clothing,Kurta,3,1097.9,0.0,3293.71
+R00146,2024-10-03,Mumbai,C0169,28,Male,Clothing,Jeans,1,686.82,0.0,686.82
+R00147,2024-05-12,Mumbai,C0144,33,Male,Beauty,Shampoo,3,1438.41,0.2,3452.19
+R00148,2023-07-30,Nagpur,C0069,64,Male,Electronics,Wireless Mouse,2,17657.66,0.0,35315.31
+R00149,2024-10-06,Mumbai,C0078,35,Male,Clothing,Kurta,2,2933.95,0.0,5867.9
+R00150,2024-04-08,Mumbai,C0259,42,Male,Home & Kitchen,Cookware Set,3,3473.1,0.2,8335.44
+R00151,2023-04-27,Nashik,C0185,44,Female,Beauty,Face Wash,2,1555.75,0.0,3111.49
+R00152,2025-01-06,Pune,C0375,19,Male,Clothing,Jeans,4,1528.33,0.0,6113.32
+R00153,2025-02-21,Nagpur,C0154,31,Female,Home & Kitchen,Storage Box,3,444.8,0.0,1334.41
+R00154,2024-08-07,Pune,C0327,34,Female,Electronics,Keyboard,1,13977.04,0.0,13977.04
+R00155,2025-03-28,Nagpur,C0022,31,Male,Electronics,Smart Watch,2,9770.11,0.15,16609.19
+R00156,2023-04-12,Thane,C0233,34,Male,Clothing,Jacket,3,1824.12,0.1,4925.13
+R00157,2023-12-05,Mumbai,C0082,28,Male,Electronics,Headphones,4,1684.78,0.0,6739.14
+R00158,2023-07-12,Nagpur,C0197,44,Female,Beauty,Face Wash,2,2328.96,0.05,4425.03
+R00159,2023-07-21,Pune,C0126,18,Female,Sports,Skipping Rope,3,2337.53,0.0,7012.59
+R00160,2025-03-15,Nagpur,C0301,61,Male,Home & Kitchen,Water Bottle,3,209.83,0.0,629.5
+R00161,2024-02-12,Nagpur,C0378,23,Male,Clothing,Jacket,1,2016.93,0.0,2016.93
+R00162,2023-10-24,Mumbai,C0107,43,Male,Home & Kitchen,Mixer,2,343.35,0.0,686.7
+R00163,2024-10-16,Nashik,C0238,40,Male,Home & Kitchen,Storage Box,1,1729.19,0.2,1383.35
+R00164,2023-03-07,Nashik,C0104,20,Male,Electronics,Keyboard,3,3971.55,0.0,11914.64
+R00165,2023-04-25,Pune,C0263,32,Male,Electronics,Keyboard,1,6589.54,0.0,6589.54
+R00166,2024-01-27,Thane,C0054,28,Male,Clothing,Sneakers,3,3262.27,0.0,9786.82
+R00167,2023-02-25,Thane,C0072,20,Male,Home & Kitchen,Mixer,4,2890.95,0.05,10985.62
+R00168,2025-12-27,Nagpur,C0086,42,Male,Electronics,Headphones,2,10446.97,0.15,17759.85
+R00169,2025-05-27,Nashik,C0109,34,Female,Home & Kitchen,Storage Box,4,552.82,0.0,2211.27
+R00170,2023-07-31,Nagpur,C0317,22,Female,Electronics,Power Bank,4,7444.75,0.05,28290.04
+R00171,2024-02-20,Nashik,C0146,32,Female,Sports,Skipping Rope,2,2039.62,0.05,3875.27
+R00172,2024-12-22,Nashik,C0362,42,Female,Home & Kitchen,Cookware Set,2,439.88,0.0,879.76
+R00173,2025-11-26,Pune,C0091,29,Male,Electronics,Headphones,3,14908.2,0.15,38015.91
+R00174,2024-10-16,Nagpur,C0003,49,Female,Home & Kitchen,Storage Box,1,3242.78,0.05,3080.64
+R00175,2024-11-06,Thane,C0102,38,Female,Home & Kitchen,Mixer,2,3000.25,0.05,5700.48
+R00176,2024-05-25,Mumbai,C0136,19,Male,Electronics,Keyboard,4,6809.13,0.05,25874.7
+R00177,2025-01-05,Nagpur,C0426,18,Male,Beauty,Face Wash,1,3376.9,0.15,2870.37
+R00178,2023-07-25,Thane,C0492,18,Male,Home & Kitchen,Storage Box,4,1748.36,0.05,6643.77
+R00179,2025-03-09,Mumbai,C0035,18,Female,Clothing,Kurta,1,2806.26,0.15,2385.32
+R00180,2023-11-08,Nashik,C0082,31,Male,Clothing,Kurta,4,1687.22,0.1,6074.01
+R00181,2024-11-17,Nashik,C0224,18,Female,Clothing,Kurta,3,1885.21,0.0,5655.62
+R00182,2023-06-02,Nashik,C0488,22,Male,Electronics,Keyboard,2,7379.14,0.15,12544.54
+R00183,2023-09-26,Nashik,C0103,63,Male,Home & Kitchen,Mixer,2,1577.04,0.0,3154.08
+R00184,2024-08-08,Pune,C0023,37,Male,Sports,Cricket Bat,4,1139.97,0.15,3875.88
+R00185,2023-12-07,Mumbai,C0436,37,Male,Beauty,Perfume,4,1927.96,0.15,6555.05
+R00186,2024-09-13,Nashik,C0144,44,Male,Clothing,Kurta,2,1170.01,0.0,2340.02
+R00187,2023-08-05,Nagpur,C0181,47,Male,Electronics,Smart Watch,3,17569.77,0.15,44802.92
+R00188,2025-10-30,Nashik,C0353,40,Male,Electronics,Smart Watch,4,16195.75,0.2,51826.4
+R00189,2025-04-16,Pune,C0285,32,Female,Clothing,Jacket,1,423.37,0.0,423.37
+R00190,2025-05-03,Pune,C0488,50,Female,Clothing,T-Shirt,4,652.43,0.0,2609.72
+R00191,2025-06-14,Pune,C0467,40,Other,Home & Kitchen,Cookware Set,1,286.02,0.0,286.02
+R00192,2023-03-11,Nashik,C0401,36,Male,Electronics,Wireless Mouse,3,11323.91,0.0,33971.74
+R00193,2025-08-03,Mumbai,C0311,47,Female,Sports,Football,1,883.64,0.05,839.46
+R00194,2025-11-01,Mumbai,C0337,31,Female,Clothing,Jeans,4,1204.08,0.1,4334.69
+R00195,2023-06-27,Nagpur,C0295,41,Female,Electronics,Keyboard,3,3504.08,0.0,10512.24
+R00196,2024-06-28,Nagpur,C0211,29,Other,Home & Kitchen,Mixer,3,1763.63,0.05,5026.34
+R00197,2025-12-01,Mumbai,C0248,49,Male,Home & Kitchen,Mixer,3,3437.09,0.05,9795.7
+R00198,2025-09-08,Nashik,C0319,39,Male,Clothing,Kurta,1,2762.34,0.05,2624.22
+R00199,2023-07-31,Thane,C0300,53,Male,Home & Kitchen,Storage Box,4,3366.78,0.0,13467.14
+R00200,2024-04-10,Pune,C0066,19,Female,Beauty,Moisturizer,3,848.37,0.1,2290.61
+R00201,2024-02-28,Pune,C0402,18,Male,Home & Kitchen,Mixer,3,494.25,0.2,1186.2
+R00202,2023-06-19,Nagpur,C0088,40,Male,Electronics,Headphones,2,13725.75,0.1,24706.34
+R00203,2025-04-02,Pune,C0415,37,Female,Clothing,Jeans,1,550.19,0.05,522.68
+R00204,2025-02-11,Nashik,C0411,37,Male,Electronics,Keyboard,2,14699.05,0.05,27928.2
+R00205,2023-10-31,Pune,C0088,37,Female,Clothing,Jeans,2,934.33,0.1,1681.8
+R00206,2023-12-10,Nashik,C0382,40,Female,Clothing,Jeans,1,1368.14,0.0,1368.14
+R00207,2023-03-06,Nagpur,C0417,30,Male,Home & Kitchen,Storage Box,3,2193.69,0.15,5593.9
+R00208,2025-09-21,Nashik,C0204,47,Female,Beauty,Moisturizer,2,1732.94,0.05,3292.58
+R00209,2024-05-09,Pune,C0386,21,Female,Home & Kitchen,Bedsheet,3,2800.36,0.15,7140.91
+R00210,2025-12-25,Thane,C0470,43,Female,Sports,Yoga Mat,4,1026.13,0.1,3694.06
+R00211,2024-04-17,Mumbai,C0383,40,Female,Home & Kitchen,Cookware Set,1,315.86,0.2,252.68
+R00212,2024-03-17,Nagpur,C0457,25,Female,Beauty,Face Wash,3,2864.52,0.0,8593.56
+R00213,2025-04-22,Pune,C0003,21,Female,Home & Kitchen,Mixer,4,3380.07,0.0,13520.3
+R00214,2024-04-15,Nagpur,C0107,31,Male,Clothing,Kurta,2,1398.71,0.15,2377.82
+R00215,2025-01-10,Pune,C0384,18,Female,Home & Kitchen,Mixer,1,1873.93,0.15,1592.84
+R00216,2023-04-08,Nashik,C0240,18,Female,Clothing,Jeans,3,780.78,0.0,2342.33
+R00217,2025-03-22,Nashik,C0036,25,Other,Home & Kitchen,Storage Box,1,1483.34,0.15,1260.84
+R00218,2023-09-27,Nashik,C0232,46,Female,Beauty,Face Wash,4,797.9,0.0,3191.6
+R00219,2023-09-18,Pune,C0138,31,Male,Beauty,Moisturizer,3,1046.57,0.0,3139.72
+R00220,2023-05-28,Mumbai,C0081,66,Male,Sports,Cricket Bat,2,1469.28,0.0,2938.56
+R00221,2025-05-11,Nagpur,C0262,46,Male,Beauty,Shampoo,3,2987.53,0.0,8962.58
+R00222,2023-02-25,Mumbai,C0470,24,Male,Sports,Cricket Bat,2,553.63,0.1,996.54
+R00223,2023-04-27,Thane,C0311,34,Male,Clothing,Kurta,4,2893.31,0.1,10415.92
+R00224,2023-11-12,Nagpur,C0394,34,Male,Electronics,Smart Watch,1,10550.2,0.0,10550.2
+R00225,2025-11-18,Nashik,C0227,39,Male,Clothing,Sneakers,2,757.23,0.1,1363.02
+R00226,2025-11-17,Mumbai,C0494,60,Female,Beauty,Perfume,4,2277.2,0.05,8653.34
+R00227,2023-09-01,Thane,C0241,34,Female,Clothing,T-Shirt,3,1413.81,0.2,3393.14
+R00228,2025-08-25,Nagpur,C0013,18,Male,Clothing,Jeans,4,2345.66,0.15,7975.26
+R00229,2024-05-13,Mumbai,C0376,28,Male,Beauty,Moisturizer,2,1297.17,0.15,2205.19
+R00230,2023-02-03,Pune,C0374,28,Male,Clothing,Jacket,4,990.73,0.15,3368.48
+R00231,2025-03-15,Pune,C0171,38,Male,Electronics,Smart Watch,4,4268.82,0.0,17075.29
+R00232,2025-11-15,Mumbai,C0321,18,Male,Beauty,Face Wash,3,1729.33,0.05,4928.6
+R00233,2023-12-06,Nashik,C0085,27,Female,Sports,Dumbbells,4,596.67,0.2,1909.35
+R00234,2025-09-15,Pune,C0036,40,Female,Sports,Skipping Rope,2,424.2,0.0,848.41
+R00235,2023-03-09,Nashik,C0205,35,Male,Electronics,Smart Watch,3,13973.35,0.1,37728.04
+R00236,2025-08-23,Mumbai,C0085,18,Female,Home & Kitchen,Bedsheet,3,1289.7,0.05,3675.63
+R00237,2024-04-05,Nagpur,C0323,29,Female,Clothing,Kurta,4,1236.08,0.1,4449.89
+R00238,2025-07-26,Mumbai,C0148,28,Female,Electronics,Smart Watch,4,12446.89,0.15,42319.43
+R00239,2025-12-14,Thane,C0164,40,Male,Clothing,Jacket,2,2227.59,0.0,4455.17
+R00240,2025-01-29,Nagpur,C0112,22,Female,Home & Kitchen,Bedsheet,3,1502.54,0.0,4507.62
+R00241,2023-12-29,Nashik,C0361,29,Male,Beauty,Sunscreen,4,1807.28,0.1,6506.2
+R00242,2025-10-13,Thane,C0241,21,Male,Home & Kitchen,Storage Box,3,362.85,0.05,1034.13
+R00243,2024-07-17,Nashik,C0073,47,Male,Home & Kitchen,Storage Box,3,731.39,0.0,2194.17
+R00244,2023-04-15,Nagpur,C0078,30,Male,Electronics,Power Bank,2,723.86,0.05,1375.34
+R00245,2023-04-26,Thane,C0077,33,Female,Electronics,Smart Watch,2,7508.82,0.1,13515.87
+R00246,2023-09-10,Thane,C0144,34,Male,Sports,Skipping Rope,3,3496.04,0.0,10488.12
+R00247,2024-01-19,Nagpur,C0361,28,Other,Clothing,Jeans,1,1900.49,0.1,1710.44
+R00248,2025-07-30,Pune,C0493,41,Male,Sports,Dumbbells,1,1144.82,0.05,1087.58
+R00249,2024-05-06,Pune,C0088,42,Female,Sports,Skipping Rope,1,1969.82,0.05,1871.33
+R00250,2024-07-07,Nashik,C0095,50,Female,Home & Kitchen,Bedsheet,2,1237.69,0.0,2475.38
+R00251,2024-08-05,Nashik,C0057,18,Male,Clothing,Sneakers,4,191.51,0.0,766.03
+R00252,2023-07-13,Mumbai,C0425,41,Female,Home & Kitchen,Storage Box,2,2086.24,0.0,4172.48
+R00253,2023-04-23,Mumbai,C0064,41,Female,Home & Kitchen,Mixer,2,2833.3,0.15,4816.61
+R00254,2023-01-13,Mumbai,C0363,29,Female,Electronics,Keyboard,4,3769.81,0.1,13571.31
+R00255,2023-08-04,Nashik,C0367,18,Female,Sports,Cricket Bat,4,1335.67,0.0,5342.69
+R00256,2023-02-20,Thane,C0389,35,Female,Clothing,Jacket,3,2296.75,0.1,6201.23
+R00257,2024-07-25,Thane,C0433,45,Female,Beauty,Perfume,3,950.01,0.0,2850.04
+R00258,2023-09-02,Thane,C0465,29,Male,Clothing,T-Shirt,2,3248.82,0.0,6497.64
+R00259,2024-08-06,Thane,C0117,21,Female,Sports,Yoga Mat,4,3399.28,0.15,11557.56
+R00260,2025-11-28,Thane,C0286,18,Male,Home & Kitchen,Water Bottle,1,2197.81,0.0,2197.81
+R00261,2024-07-03,Nagpur,C0273,21,Male,Beauty,Face Wash,1,1716.94,0.05,1631.1
+R00262,2023-12-08,Nashik,C0472,43,Female,Sports,Yoga Mat,3,862.18,0.05,2457.21
+R00263,2024-07-24,Nagpur,C0239,51,Female,Electronics,Power Bank,1,4464.34,0.1,4017.9
+R00264,2025-10-11,Nagpur,C0170,18,Female,Clothing,T-Shirt,3,418.8,0.1,1130.76
+R00265,2023-12-06,Pune,C0159,34,Female,Clothing,T-Shirt,3,2978.46,0.05,8488.62
+R00266,2025-07-11,Pune,C0071,30,Female,Clothing,Sneakers,4,3111.61,0.05,11824.13
+R00267,2023-10-24,Mumbai,C0271,39,Female,Home & Kitchen,Mixer,2,1610.84,0.0,3221.68
+R00268,2024-07-25,Nashik,C0007,52,Female,Clothing,Jacket,1,2321.51,0.0,2321.51
+R00269,2024-05-10,Pune,C0073,35,Male,Clothing,Jeans,1,1912.89,0.05,1817.25
+R00270,2023-01-24,Pune,C0012,25,Female,Home & Kitchen,Water Bottle,2,2765.93,0.2,4425.49
+R00271,2025-12-08,Thane,C0369,38,Male,Beauty,Shampoo,3,3260.57,0.2,7825.37
+R00272,2023-02-16,Mumbai,C0227,36,Female,Clothing,Sneakers,3,3458.25,0.0,10374.75
+R00273,2023-04-23,Nashik,C0363,20,Other,Clothing,Sneakers,2,562.51,0.0,1125.03
+R00274,2025-11-01,Nagpur,C0486,26,Female,Clothing,Kurta,3,3263.76,0.05,9301.71
+R00275,2025-12-02,Pune,C0165,19,Female,Home & Kitchen,Cookware Set,1,3011.51,0.0,3011.51
+R00276,2024-08-04,Thane,C0341,41,Female,Sports,Dumbbells,1,1444.41,0.0,1444.41
+R00277,2024-05-21,Pune,C0327,37,Female,Home & Kitchen,Mixer,2,2542.62,0.05,4830.98
+R00278,2024-01-31,Nashik,C0248,39,Male,Beauty,Face Wash,3,1278.16,0.0,3834.47
+R00279,2024-08-29,Nagpur,C0208,38,Male,Electronics,Wireless Mouse,4,10976.6,0.1,39515.75
+R00280,2025-02-20,Nashik,C0307,37,Male,Sports,Cricket Bat,2,1922.38,0.0,3844.77
+R00281,2024-01-16,Mumbai,C0413,31,Female,Sports,Yoga Mat,4,932.04,0.0,3728.17
+R00282,2023-02-05,Pune,C0045,33,Female,Clothing,Jeans,1,1265.85,0.0,1265.85
+R00283,2024-10-23,Nagpur,C0467,35,Other,Electronics,Wireless Mouse,2,9150.32,0.05,17385.6
+R00284,2023-12-11,Thane,C0404,40,Male,Beauty,Face Wash,4,1588.1,0.1,5717.16
+R00285,2025-04-16,Thane,C0067,18,Other,Sports,Dumbbells,2,435.26,0.1,783.46
+R00286,2023-02-07,Nagpur,C0208,49,Male,Beauty,Shampoo,4,450.85,0.0,1803.38
+R00287,2025-07-21,Nashik,C0431,36,Female,Clothing,T-Shirt,4,3092.41,0.0,12369.65
+R00288,2025-09-05,Mumbai,C0076,34,Female,Clothing,Kurta,2,989.92,0.05,1880.84
+R00289,2025-04-19,Pune,C0249,38,Male,Home & Kitchen,Cookware Set,4,3397.83,0.1,12232.18
+R00290,2025-11-25,Pune,C0132,36,Female,Beauty,Face Wash,1,2885.61,0.05,2741.33
+R00291,2023-07-01,Mumbai,C0007,38,Male,Electronics,Smart Watch,2,10821.73,0.15,18396.94
+R00292,2023-03-15,Pune,C0093,42,Female,Home & Kitchen,Cookware Set,2,3287.23,0.15,5588.3
+R00293,2023-10-13,Mumbai,C0382,41,Female,Home & Kitchen,Cookware Set,2,472.03,0.2,755.25
+R00294,2024-05-13,Thane,C0474,40,Female,Sports,Dumbbells,2,505.38,0.15,859.15
+R00295,2024-01-13,Mumbai,C0239,22,Female,Clothing,Jeans,2,3156.51,0.0,6313.02
+R00296,2025-02-11,Thane,C0475,29,Female,Electronics,Keyboard,1,11849.95,0.0,11849.95
+R00297,2025-08-31,Pune,C0418,32,Female,Sports,Football,4,1935.64,0.0,7742.57
+R00298,2023-03-08,Pune,C0195,35,Female,Clothing,Jacket,2,1005.21,0.1,1809.38
+R00299,2023-09-25,Nashik,C0062,32,Female,Home & Kitchen,Cookware Set,2,3385.76,0.05,6432.95
+R00300,2025-09-23,Mumbai,C0047,29,Male,Beauty,Moisturizer,1,3455.09,0.05,3282.33
+R00301,2024-04-30,Thane,C0464,34,Male,Electronics,Keyboard,1,15668.11,0.1,14101.3
+R00302,2024-11-01,Mumbai,C0431,21,Female,Beauty,Sunscreen,4,1999.92,0.0,7999.69
+R00303,2025-04-01,Thane,C0248,22,Female,Clothing,Kurta,3,810.74,0.0,2432.21
+R00304,2025-08-30,Pune,C0154,30,Other,Beauty,Face Wash,1,2513.66,0.1,2262.3
+R00305,2024-10-26,Mumbai,C0157,18,Female,Electronics,Headphones,4,13171.49,0.2,42148.76
+R00306,2025-04-08,Pune,C0300,45,Female,Clothing,Jeans,2,1883.39,0.05,3578.45
+R00307,2024-11-24,Mumbai,C0138,25,Female,Sports,Skipping Rope,1,1310.17,0.0,1310.17
+R00308,2023-07-11,Thane,C0041,28,Female,Beauty,Perfume,2,346.39,0.0,692.77
+R00309,2023-11-17,Nashik,C0078,19,Female,Sports,Dumbbells,1,1803.23,0.05,1713.07
+R00310,2024-02-17,Nashik,C0284,39,Male,Beauty,Moisturizer,1,3054.64,0.0,3054.64
+R00311,2024-12-16,Pune,C0496,46,Male,Electronics,Wireless Mouse,4,13068.85,0.0,52275.41
+R00312,2025-08-02,Nashik,C0275,30,Female,Beauty,Face Wash,1,3005.27,0.0,3005.27
+R00313,2025-04-20,Nagpur,C0473,55,Male,Beauty,Sunscreen,4,627.44,0.15,2133.29
+R00314,2023-02-26,Mumbai,C0184,39,Male,Clothing,T-Shirt,4,1010.01,0.0,4040.05
+R00315,2024-01-19,Pune,C0404,47,Female,Clothing,Jacket,4,1353.86,0.0,5415.44
+R00316,2025-08-12,Nashik,C0005,44,Male,Home & Kitchen,Bedsheet,1,922.87,0.0,922.87
+R00317,2023-05-05,Thane,C0172,64,Female,Beauty,Face Wash,2,362.89,0.05,689.5
+R00318,2025-04-07,Nashik,C0062,42,Other,Clothing,Jacket,1,990.75,0.0,990.75
+R00319,2024-03-04,Nagpur,C0264,40,Male,Home & Kitchen,Bedsheet,2,2843.51,0.0,5687.02
+R00320,2024-08-31,Mumbai,C0269,51,Male,Clothing,Sneakers,2,3414.12,0.0,6828.23
+R00321,2025-10-02,Mumbai,C0050,46,Male,Electronics,Keyboard,1,16776.6,0.0,16776.6
+R00322,2023-08-05,Nagpur,C0316,30,Male,Beauty,Perfume,1,351.94,0.1,316.74
+R00323,2023-10-15,Pune,C0030,42,Male,Beauty,Shampoo,2,2476.78,0.2,3962.86
+R00324,2024-10-05,Thane,C0270,33,Other,Home & Kitchen,Bedsheet,2,662.12,0.0,1324.23
+R00325,2024-01-05,Nashik,C0311,29,Female,Home & Kitchen,Bedsheet,4,2097.95,0.1,7552.61
+R00326,2025-02-27,Nagpur,C0437,24,Female,Home & Kitchen,Cookware Set,4,1043.27,0.05,3964.42
+R00327,2024-08-30,Thane,C0481,51,Female,Electronics,Power Bank,1,14919.82,0.05,14173.83
+R00328,2024-10-09,Pune,C0026,18,Male,Clothing,Kurta,2,1876.77,0.0,3753.53
+R00329,2025-05-07,Nashik,C0113,57,Male,Electronics,Wireless Mouse,2,4341.9,0.0,8683.79
+R00330,2024-01-06,Nagpur,C0480,31,Male,Beauty,Perfume,2,494.57,0.1,890.23
+R00331,2023-07-24,Nashik,C0374,32,Male,Electronics,Keyboard,3,10007.72,0.0,30023.15
+R00332,2025-06-16,Nagpur,C0027,28,Male,Home & Kitchen,Mixer,1,2922.53,0.0,2922.53
+R00333,2024-10-17,Nashik,C0128,29,Male,Sports,Skipping Rope,4,1538.81,0.0,6155.23
+R00334,2023-04-16,Pune,C0082,32,Female,Electronics,Headphones,4,9942.76,0.0,39771.04
+R00335,2024-03-12,Mumbai,C0474,34,Male,Clothing,Jacket,2,3207.41,0.15,5452.59
+R00336,2025-06-26,Nagpur,C0293,36,Male,Home & Kitchen,Bedsheet,3,175.71,0.2,421.7
+R00337,2023-07-11,Nashik,C0416,32,Male,Clothing,Kurta,2,1597.02,0.0,3194.05
+R00338,2023-10-01,Nashik,C0272,42,Female,Home & Kitchen,Storage Box,2,1200.47,0.0,2400.94
+R00339,2023-09-23,Thane,C0128,18,Female,Home & Kitchen,Bedsheet,3,204.64,0.0,613.91
+R00340,2024-05-22,Pune,C0199,44,Male,Electronics,Smart Watch,3,9370.85,0.1,25301.31
+R00341,2024-06-05,Mumbai,C0238,36,Other,Electronics,Wireless Mouse,2,10102.87,0.1,18185.16
+R00342,2025-06-24,Pune,C0014,31,Male,Home & Kitchen,Mixer,3,533.34,0.15,1360.01
+R00343,2023-11-11,Nashik,C0101,41,Female,Electronics,Smart Watch,3,6118.31,0.0,18354.94
+R00344,2024-05-08,Thane,C0457,35,Male,Clothing,Sneakers,4,540.51,0.0,2162.03
+R00345,2024-06-27,Nashik,C0353,40,Male,Clothing,T-Shirt,2,2375.8,0.05,4514.02
+R00346,2025-04-05,Pune,C0444,56,Female,Electronics,Wireless Mouse,1,12039.03,0.0,12039.03
+R00347,2025-10-05,Nashik,C0280,38,Female,Home & Kitchen,Storage Box,1,787.49,0.15,669.37
+R00348,2025-06-20,Mumbai,C0212,48,Female,Sports,Dumbbells,4,3269.57,0.05,12424.35
+R00349,2025-02-20,Mumbai,C0272,39,Female,Clothing,Jacket,4,1798.39,0.15,6114.52
+R00350,2024-11-21,Thane,C0359,23,Female,Home & Kitchen,Mixer,2,2901.52,0.0,5803.05
+R00351,2025-06-23,Nagpur,C0003,39,Female,Home & Kitchen,Water Bottle,4,2585.41,0.1,9307.47
+R00352,2024-12-28,Nagpur,C0464,39,Male,Beauty,Face Wash,4,2636.68,0.05,10019.38
+R00353,2023-08-17,Nagpur,C0283,45,Female,Home & Kitchen,Cookware Set,2,1460.35,0.0,2920.7
+R00354,2023-09-27,Pune,C0308,31,Female,Home & Kitchen,Bedsheet,4,2062.89,0.05,7839.0
+R00355,2024-09-12,Nashik,C0348,18,Male,Clothing,Jacket,1,1715.85,0.15,1458.47
+R00356,2025-03-27,Thane,C0370,50,Female,Clothing,Kurta,4,2089.47,0.0,8357.87
+R00357,2024-01-30,Nagpur,C0118,33,Male,Home & Kitchen,Cookware Set,1,1408.82,0.15,1197.5
+R00358,2025-12-16,Nagpur,C0345,47,Female,Sports,Yoga Mat,1,1449.36,0.15,1231.96
+R00359,2025-01-07,Nashik,C0177,23,Male,Clothing,Jacket,1,3136.6,0.0,3136.6
+R00360,2023-07-06,Nagpur,C0114,22,Female,Home & Kitchen,Storage Box,4,591.51,0.15,2011.12
+R00361,2023-12-31,Nashik,C0334,36,Male,Sports,Cricket Bat,3,2849.17,0.0,8547.52
+R00362,2024-03-25,Nagpur,C0002,29,Female,Electronics,Headphones,3,7173.21,0.15,18291.68
+R00363,2025-02-13,Nashik,C0129,49,Female,Home & Kitchen,Cookware Set,3,733.55,0.05,2090.61
+R00364,2025-02-12,Nashik,C0392,38,Female,Home & Kitchen,Storage Box,1,2705.06,0.0,2705.06
+R00365,2023-07-13,Pune,C0055,18,Female,Electronics,Headphones,4,13073.62,0.15,44450.3
+R00366,2023-03-30,Nashik,C0327,49,Male,Sports,Cricket Bat,4,2398.64,0.05,9114.82
+R00367,2025-04-02,Nagpur,C0028,21,Female,Electronics,Smart Watch,3,8097.99,0.1,21864.57
+R00368,2025-07-10,Thane,C0178,32,Male,Sports,Dumbbells,1,285.2,0.1,256.68
+R00369,2024-12-19,Mumbai,C0111,35,Female,Home & Kitchen,Water Bottle,2,469.23,0.1,844.62
+R00370,2024-01-20,Nashik,C0418,27,Male,Electronics,Power Bank,3,16839.0,0.0,50516.99
+R00371,2025-02-15,Nashik,C0267,19,Male,Beauty,Face Wash,1,2238.47,0.0,2238.47
+R00372,2025-01-14,Pune,C0123,49,Female,Beauty,Moisturizer,4,2134.0,0.0,8536.0
+R00373,2024-12-01,Mumbai,C0210,45,Female,Beauty,Moisturizer,1,3071.55,0.1,2764.4
+R00374,2023-02-13,Thane,C0144,35,Male,Electronics,Keyboard,3,7907.68,0.15,20164.6
+R00375,2025-01-09,Thane,C0416,26,Other,Electronics,Power Bank,4,8454.04,0.0,33816.17
+R00376,2025-06-08,Pune,C0322,43,Female,Beauty,Face Wash,1,2913.27,0.1,2621.94
+R00377,2025-11-09,Thane,C0380,62,Female,Clothing,Kurta,1,1583.53,0.05,1504.36
+R00378,2023-09-26,Thane,C0191,45,Female,Electronics,Headphones,3,13850.01,0.0,41550.02
+R00379,2023-10-31,Nagpur,C0100,50,Male,Beauty,Sunscreen,2,2353.73,0.05,4472.1
+R00380,2025-03-29,Nagpur,C0062,31,Female,Clothing,Sneakers,2,472.37,0.0,944.73
+R00381,2025-07-11,Thane,C0217,24,Female,Home & Kitchen,Bedsheet,4,1667.14,0.0,6668.58
+R00382,2023-10-01,Mumbai,C0081,29,Female,Electronics,Smart Watch,1,9593.35,0.0,9593.35
+R00383,2023-08-02,Pune,C0199,42,Male,Home & Kitchen,Mixer,2,201.9,0.2,323.03
+R00384,2023-04-29,Thane,C0045,54,Male,Electronics,Wireless Mouse,1,11043.68,0.2,8834.94
+R00385,2024-03-05,Pune,C0214,23,Female,Electronics,Smart Watch,1,16772.69,0.0,16772.69
+R00386,2025-12-27,Thane,C0353,46,Female,Clothing,Kurta,3,3239.28,0.05,9231.95
+R00387,2025-08-13,Mumbai,C0439,42,Female,Home & Kitchen,Mixer,2,945.12,0.15,1606.71
+R00388,2023-02-07,Mumbai,C0295,33,Female,Beauty,Shampoo,4,2398.61,0.0,9594.43
+R00389,2023-10-07,Nashik,C0360,67,Male,Home & Kitchen,Water Bottle,3,821.81,0.05,2342.17
+R00390,2025-08-23,Mumbai,C0494,26,Female,Home & Kitchen,Water Bottle,2,946.84,0.0,1893.68
+R00391,2025-07-01,Nashik,C0011,24,Female,Beauty,Moisturizer,3,1216.49,0.1,3284.53
+R00392,2025-11-14,Mumbai,C0169,39,Female,Sports,Skipping Rope,1,3207.23,0.05,3046.87
+R00393,2025-01-23,Mumbai,C0464,26,Male,Electronics,Wireless Mouse,4,10720.39,0.0,42881.56
+R00394,2024-08-17,Pune,C0065,18,Female,Clothing,Sneakers,2,1705.67,0.1,3070.21
+R00395,2023-10-14,Thane,C0088,20,Male,Home & Kitchen,Storage Box,3,2540.52,0.15,6478.33
+R00396,2024-11-02,Nagpur,C0275,51,Female,Clothing,Kurta,1,935.57,0.0,935.57
+R00397,2025-10-17,Pune,C0025,26,Male,Home & Kitchen,Mixer,1,1975.47,0.05,1876.69
+R00398,2024-06-01,Nashik,C0123,43,Female,Home & Kitchen,Mixer,1,2922.77,0.05,2776.63
+R00399,2023-11-04,Mumbai,C0130,29,Male,Electronics,Power Bank,3,1569.17,0.1,4236.77
+R00400,2023-11-17,Pune,C0046,51,Female,Sports,Cricket Bat,4,2516.23,0.2,8051.94
+R00401,2024-09-29,Nashik,C0208,30,Male,Electronics,Headphones,3,10337.54,0.0,31012.62
+R00402,2023-06-04,Pune,C0127,20,Female,Clothing,Sneakers,4,2789.88,0.0,11159.53
+R00403,2024-02-24,Mumbai,C0449,26,Male,Sports,Dumbbells,4,742.97,0.1,2674.68
+R00404,2024-02-20,Pune,C0322,37,Male,Sports,Football,4,3416.87,0.05,12984.09
+R00405,2025-01-15,Thane,C0433,33,Female,Clothing,Sneakers,4,2765.99,0.1,9957.57
+R00406,2024-06-26,Mumbai,C0123,51,Female,Home & Kitchen,Mixer,1,2140.49,0.05,2033.47
+R00407,2023-06-30,Mumbai,C0159,28,Female,Clothing,Sneakers,3,2592.9,0.05,7389.76
+R00408,2023-01-18,Mumbai,C0306,55,Male,Sports,Yoga Mat,4,3185.01,0.0,12740.03
+R00409,2023-04-06,Thane,C0270,42,Female,Clothing,Kurta,1,2759.51,0.1,2483.56
+R00410,2023-12-13,Mumbai,C0426,45,Male,Electronics,Keyboard,2,15765.59,0.15,26801.51
+R00411,2024-03-03,Pune,C0470,38,Female,Clothing,Sneakers,2,990.98,0.0,1981.96
+R00412,2025-11-09,Thane,C0324,37,Male,Electronics,Wireless Mouse,4,12216.94,0.0,48867.75
+R00413,2024-04-25,Thane,C0238,35,Female,Sports,Yoga Mat,2,2338.8,0.05,4443.71
+R00414,2024-11-23,Nagpur,C0166,36,Female,Electronics,Power Bank,3,3044.91,0.0,9134.74
+R00415,2025-05-15,Mumbai,C0063,23,Male,Electronics,Keyboard,2,12446.81,0.2,19914.9
+R00416,2024-04-12,Nashik,C0029,30,Male,Sports,Cricket Bat,1,2692.25,0.15,2288.41
+R00417,2023-03-20,Nagpur,C0203,36,Female,Clothing,Kurta,2,335.18,0.15,569.81
+R00418,2024-12-01,Pune,C0177,47,Female,Beauty,Face Wash,3,122.79,0.05,349.94
+R00419,2025-06-02,Mumbai,C0389,21,Female,Electronics,Wireless Mouse,4,16501.07,0.0,66004.27
+R00420,2025-12-11,Mumbai,C0095,44,Male,Sports,Skipping Rope,1,2454.39,0.0,2454.39
+R00421,2024-08-15,Thane,C0171,48,Male,Home & Kitchen,Mixer,1,3447.9,0.1,3103.11
+R00422,2023-02-13,Nagpur,C0246,33,Male,Sports,Football,2,3287.11,0.0,6574.22
+R00423,2025-06-23,Nagpur,C0146,47,Male,Electronics,Wireless Mouse,1,2707.88,0.0,2707.88
+R00424,2023-08-02,Nashik,C0048,20,Male,Electronics,Headphones,3,7076.76,0.05,20168.75
+R00425,2024-09-10,Nagpur,C0425,33,Male,Sports,Yoga Mat,4,2314.95,0.15,7870.82
+R00426,2024-04-01,Nagpur,C0396,28,Female,Electronics,Headphones,1,6427.89,0.1,5785.1
+R00427,2025-12-03,Pune,C0270,67,Female,Electronics,Keyboard,4,6051.22,0.0,24204.88
+R00428,2025-06-07,Pune,C0325,36,Male,Beauty,Moisturizer,3,2408.85,0.0,7226.56
+R00429,2024-01-14,Mumbai,C0225,63,Male,Clothing,Jacket,2,675.18,0.0,1350.35
+R00430,2025-11-10,Thane,C0150,26,Male,Clothing,Jeans,2,2022.82,0.15,3438.8
+R00431,2023-05-25,Nagpur,C0256,41,Male,Home & Kitchen,Mixer,3,1717.3,0.2,4121.52
+R00432,2024-08-28,Pune,C0283,38,Male,Clothing,Sneakers,2,462.85,0.0,925.7
+R00433,2023-08-02,Nashik,C0250,23,Female,Electronics,Wireless Mouse,1,6195.72,0.0,6195.72
+R00434,2023-07-26,Thane,C0355,32,Male,Beauty,Moisturizer,4,2130.3,0.1,7669.07
+R00435,2024-09-14,Pune,C0238,46,Male,Beauty,Shampoo,1,475.77,0.1,428.19
+R00436,2023-02-06,Mumbai,C0046,27,Male,Clothing,T-Shirt,1,2244.25,0.05,2132.04
+R00437,2023-05-26,Nashik,C0186,19,Male,Clothing,Jacket,3,1766.0,0.2,4238.4
+R00438,2025-04-08,Nagpur,C0500,36,Male,Home & Kitchen,Storage Box,2,1198.81,0.0,2397.62
+R00439,2023-04-03,Nashik,C0403,18,Female,Electronics,Power Bank,2,1427.43,0.2,2283.88
+R00440,2025-10-22,Mumbai,C0043,42,Female,Home & Kitchen,Water Bottle,3,2612.62,0.0,7837.85
+R00441,2025-05-16,Nagpur,C0466,39,Male,Electronics,Headphones,1,10936.89,0.15,9296.35
+R00442,2024-03-21,Mumbai,C0122,18,Male,Beauty,Perfume,3,1049.4,0.0,3148.2
+R00443,2024-05-08,Pune,C0371,30,Male,Clothing,Jeans,4,1880.2,0.0,7520.82
+R00444,2025-06-18,Nagpur,C0387,33,Male,Electronics,Wireless Mouse,1,14350.12,0.05,13632.62
+R00445,2023-12-27,Pune,C0283,18,Female,Electronics,Headphones,1,8994.52,0.0,8994.52
+R00446,2024-09-05,Nagpur,C0299,27,Female,Clothing,Jacket,3,1290.2,0.05,3677.08
+R00447,2023-05-18,Mumbai,C0264,22,Male,Clothing,Jeans,2,1610.72,0.15,2738.23
+R00448,2023-02-09,Nashik,C0228,33,Female,Beauty,Face Wash,1,154.24,0.15,131.1
+R00449,2023-11-22,Nashik,C0483,67,Male,Clothing,Sneakers,3,805.05,0.1,2173.64
+R00450,2024-08-24,Thane,C0015,32,Female,Sports,Cricket Bat,2,2481.38,0.2,3970.21
+R00451,2023-09-28,Thane,C0264,42,Female,Sports,Football,1,2310.12,0.0,2310.12
+R00452,2025-07-02,Nagpur,C0253,34,Male,Home & Kitchen,Bedsheet,4,1863.74,0.0,7454.95
+R00453,2025-03-03,Mumbai,C0218,34,Male,Home & Kitchen,Mixer,3,1132.35,0.0,3397.06
+R00454,2024-11-09,Mumbai,C0202,52,Male,Beauty,Shampoo,1,1276.87,0.1,1149.18
+R00455,2024-01-14,Nagpur,C0090,23,Male,Home & Kitchen,Mixer,3,2897.05,0.05,8256.6
+R00456,2024-09-02,Nashik,C0004,47,Male,Sports,Cricket Bat,1,1231.3,0.0,1231.3
+R00457,2024-10-13,Pune,C0011,23,Female,Clothing,Jacket,4,3090.91,0.0,12363.66
+R00458,2025-01-13,Mumbai,C0018,18,Male,Beauty,Moisturizer,2,2010.24,0.0,4020.48
+R00459,2023-06-24,Mumbai,C0236,23,Male,Beauty,Perfume,1,2796.44,0.05,2656.62
+R00460,2025-05-14,Nashik,C0156,33,Male,Electronics,Headphones,2,11211.91,0.0,22423.81
+R00461,2025-05-19,Nashik,C0404,22,Male,Clothing,Sneakers,2,1988.03,0.05,3777.26
+R00462,2025-06-24,Nagpur,C0282,43,Female,Sports,Yoga Mat,4,2503.71,0.15,8512.62
+R00463,2024-08-22,Pune,C0497,29,Male,Beauty,Shampoo,4,1804.51,0.05,6857.12
+R00464,2023-01-03,Pune,C0197,35,Male,Beauty,Sunscreen,3,2543.65,0.1,6867.86
+R00465,2024-03-31,Thane,C0372,47,Female,Clothing,Sneakers,3,2547.43,0.05,7260.19
+R00466,2024-06-27,Pune,C0486,39,Male,Beauty,Shampoo,3,2510.56,0.2,6025.35
+R00467,2024-05-03,Nashik,C0305,19,Female,Beauty,Perfume,1,2706.97,0.05,2571.62
+R00468,2025-08-08,Pune,C0419,34,Female,Electronics,Keyboard,2,2088.27,0.0,4176.54
+R00469,2025-11-25,Mumbai,C0304,33,Female,Electronics,Keyboard,1,12736.5,0.1,11462.85
+R00470,2023-09-07,Nashik,C0113,23,Male,Home & Kitchen,Storage Box,1,1959.05,0.15,1665.19
+R00471,2023-05-30,Mumbai,C0324,39,Other,Clothing,Jeans,1,2999.64,0.15,2549.7
+R00472,2024-08-28,Nashik,C0312,46,Male,Clothing,T-Shirt,3,1804.18,0.15,4600.67
+R00473,2024-04-13,Mumbai,C0393,34,Male,Beauty,Sunscreen,4,3409.92,0.15,11593.72
+R00474,2025-07-31,Nagpur,C0223,36,Male,Clothing,Jacket,4,594.72,0.0,2378.89
+R00475,2023-11-05,Thane,C0313,49,Female,Clothing,Jeans,3,369.15,0.1,996.7
+R00476,2025-05-17,Thane,C0390,40,Male,Clothing,Jacket,3,1439.71,0.05,4103.17
+R00477,2024-03-01,Mumbai,C0284,22,Male,Beauty,Moisturizer,2,270.06,0.2,432.1
+R00478,2025-08-10,Nagpur,C0111,30,Female,Sports,Dumbbells,4,559.48,0.05,2126.04
+R00479,2024-04-26,Mumbai,C0200,30,Female,Electronics,Smart Watch,3,4180.15,0.1,11286.39
+R00480,2023-12-25,Nagpur,C0161,51,Male,Home & Kitchen,Mixer,4,1355.4,0.0,5421.6
+R00481,2023-11-08,Nagpur,C0388,30,Female,Home & Kitchen,Storage Box,1,2379.34,0.05,2260.37
+R00482,2025-08-27,Thane,C0208,26,Female,Home & Kitchen,Storage Box,3,3382.18,0.05,9639.21
+R00483,2024-06-01,Nagpur,C0357,45,Female,Electronics,Keyboard,2,9688.66,0.0,19377.31
+R00484,2023-02-03,Pune,C0124,41,Male,Beauty,Shampoo,1,1303.15,0.0,1303.15
+R00485,2024-04-16,Pune,C0252,20,Female,Clothing,Sneakers,3,1193.67,0.0,3581.02
+R00486,2023-06-23,Pune,C0340,27,Female,Clothing,Kurta,4,3190.21,0.15,10846.71
+R00487,2024-03-05,Pune,C0423,56,Female,Clothing,Jeans,4,2066.28,0.0,8265.11
+R00488,2024-10-30,Pune,C0140,27,Male,Clothing,T-Shirt,2,1208.48,0.05,2296.1
+R00489,2025-08-18,Nashik,C0298,29,Female,Beauty,Face Wash,3,743.51,0.0,2230.54
+R00490,2024-01-17,Thane,C0272,34,Female,Sports,Football,3,2148.92,0.0,6446.77
+R00491,2023-09-18,Mumbai,C0044,25,Female,Clothing,Kurta,2,1573.49,0.15,2674.93
+R00492,2023-09-25,Nagpur,C0220,26,Female,Home & Kitchen,Storage Box,3,1239.72,0.1,3347.23
+R00493,2025-08-23,Thane,C0191,33,Other,Sports,Football,3,3000.37,0.15,7650.93
+R00494,2025-03-10,Mumbai,C0216,26,Male,Beauty,Perfume,4,1860.5,0.15,6325.69
+R00495,2025-03-01,Thane,C0106,19,Female,Beauty,Perfume,3,2678.39,0.2,6428.13
+R00496,2025-09-20,Nagpur,C0398,29,Other,Home & Kitchen,Water Bottle,3,981.96,0.1,2651.29
+R00497,2025-05-19,Nashik,C0102,40,Male,Electronics,Keyboard,4,1758.95,0.1,6332.2
+R00498,2023-10-01,Mumbai,C0376,29,Female,Sports,Football,2,1848.98,0.05,3513.05
+R00499,2024-11-22,Nagpur,C0239,35,Female,Clothing,Jacket,1,677.97,0.2,542.37
+R00500,2023-12-24,Pune,C0332,40,Male,Electronics,Headphones,1,9299.07,0.0,9299.07
+R00501,2023-11-17,Nagpur,C0250,22,Male,Sports,Football,3,2798.4,0.05,7975.43
+R00502,2025-02-10,Nashik,C0114,18,Female,Electronics,Smart Watch,4,15074.67,0.2,48238.93
+R00503,2024-01-26,Pune,C0344,20,Female,Sports,Cricket Bat,4,2479.73,0.0,9918.92
+R00504,2023-12-22,Thane,C0208,40,Male,Electronics,Smart Watch,1,11733.08,0.1,10559.77
+R00505,2023-01-17,Mumbai,C0227,25,Female,Electronics,Headphones,3,509.58,0.0,1528.74
+R00506,2024-12-30,Pune,C0031,44,Male,Home & Kitchen,Water Bottle,4,584.94,0.05,2222.77
+R00507,2025-02-27,Thane,C0209,36,Female,Clothing,Jacket,1,2962.39,0.1,2666.15
+R00508,2024-11-18,Nagpur,C0468,50,Male,Home & Kitchen,Bedsheet,1,1035.1,0.0,1035.1
+R00509,2024-11-27,Nashik,C0357,64,Female,Clothing,Kurta,3,1101.25,0.05,3138.55
+R00510,2025-01-20,Mumbai,C0305,32,Male,Electronics,Power Bank,4,11622.65,0.1,41841.53
+R00511,2023-02-16,Pune,C0254,20,Male,Home & Kitchen,Storage Box,3,1077.57,0.05,3071.09
+R00512,2023-11-01,Thane,C0354,46,Female,Clothing,Sneakers,2,2838.51,0.05,5393.16
+R00513,2024-04-20,Pune,C0140,38,Male,Clothing,T-Shirt,1,3328.47,0.0,3328.47
+R00514,2024-09-09,Nagpur,C0060,38,Female,Clothing,T-Shirt,3,808.47,0.0,2425.41
+R00515,2024-09-28,Mumbai,C0262,34,Male,Clothing,Sneakers,1,1534.82,0.1,1381.34
+R00516,2025-09-28,Nashik,C0128,32,Other,Beauty,Perfume,2,2990.94,0.15,5084.6
+R00517,2024-07-14,Nagpur,C0020,31,Male,Home & Kitchen,Mixer,4,2215.87,0.0,8863.49
+R00518,2024-03-14,Mumbai,C0188,36,Male,Electronics,Keyboard,1,12731.99,0.05,12095.39
+R00519,2024-07-07,Nagpur,C0407,33,Male,Beauty,Shampoo,3,1848.21,0.05,5267.41
+R00520,2025-08-05,Thane,C0216,30,Male,Clothing,Jacket,2,1961.59,0.1,3530.87
+R00521,2024-06-19,Pune,C0374,57,Male,Sports,Dumbbells,1,2012.99,0.05,1912.34
+R00522,2025-06-26,Thane,C0249,32,Male,Electronics,Wireless Mouse,4,9256.47,0.0,37025.87
+R00523,2023-03-18,Mumbai,C0410,32,Male,Clothing,Jeans,4,366.88,0.0,1467.52
+R00524,2023-07-29,Nagpur,C0148,35,Female,Home & Kitchen,Storage Box,1,428.02,0.15,363.82
+R00525,2023-05-06,Mumbai,C0067,41,Male,Sports,Cricket Bat,1,2125.49,0.2,1700.39
+R00526,2025-11-02,Nagpur,C0173,40,Female,Electronics,Wireless Mouse,2,12552.15,0.0,25104.3
+R00527,2024-01-03,Mumbai,C0496,29,Female,Home & Kitchen,Mixer,1,3344.01,0.0,3344.01
+R00528,2024-07-25,Nagpur,C0326,47,Female,Electronics,Keyboard,1,2638.24,0.05,2506.33
+R00529,2024-02-12,Pune,C0068,20,Female,Clothing,T-Shirt,1,362.8,0.0,362.8
+R00530,2024-05-26,Mumbai,C0119,26,Female,Sports,Cricket Bat,4,392.7,0.0,1570.8
+R00531,2023-09-23,Mumbai,C0473,60,Female,Electronics,Wireless Mouse,1,12932.38,0.0,12932.38
+R00532,2025-07-21,Pune,C0307,19,Male,Clothing,Jeans,3,635.34,0.0,1906.01
+R00533,2023-11-10,Nashik,C0407,37,Female,Electronics,Headphones,2,9936.51,0.0,19873.02
+R00534,2024-05-10,Thane,C0399,18,Female,Electronics,Headphones,3,5770.58,0.15,14714.98
+R00535,2023-10-06,Nagpur,C0387,36,Male,Home & Kitchen,Storage Box,3,1846.76,0.0,5540.29
+R00536,2024-12-02,Mumbai,C0411,36,Female,Home & Kitchen,Storage Box,1,2982.3,0.0,2982.3
+R00537,2025-09-07,Nashik,C0171,33,Male,Beauty,Sunscreen,4,998.12,0.0,3992.47
+R00538,2023-10-18,Thane,C0415,25,Male,Clothing,T-Shirt,3,1969.42,0.05,5612.85
+R00539,2023-12-13,Nagpur,C0377,28,Female,Clothing,Sneakers,2,3387.85,0.1,6098.13
+R00540,2023-06-26,Nagpur,C0091,36,Female,Home & Kitchen,Cookware Set,1,2469.83,0.15,2099.35
+R00541,2025-04-22,Mumbai,C0218,42,Female,Home & Kitchen,Cookware Set,1,1494.3,0.1,1344.87
+R00542,2024-09-20,Nashik,C0271,21,Female,Electronics,Smart Watch,2,13167.49,0.0,26334.98
+R00543,2025-08-22,Mumbai,C0288,26,Female,Home & Kitchen,Storage Box,3,461.22,0.1,1245.28
+R00544,2025-07-04,Nashik,C0453,43,Male,Electronics,Wireless Mouse,1,11249.06,0.1,10124.16
+R00545,2024-04-26,Nagpur,C0026,24,Female,Home & Kitchen,Cookware Set,2,442.73,0.1,796.92
+R00546,2025-03-08,Pune,C0384,50,Male,Sports,Cricket Bat,3,2725.34,0.05,7767.22
+R00547,2023-12-15,Nashik,C0298,18,Female,Home & Kitchen,Cookware Set,3,3334.53,0.1,9003.24
+R00548,2025-08-29,Nashik,C0455,28,Male,Clothing,Jacket,4,1739.94,0.1,6263.8
+R00549,2024-11-29,Nashik,C0040,26,Male,Home & Kitchen,Water Bottle,1,188.85,0.05,179.4
+R00550,2025-07-26,Nashik,C0238,32,Male,Beauty,Face Wash,4,233.17,0.0,932.7
+R00551,2024-04-11,Nashik,C0165,28,Female,Electronics,Headphones,1,4612.26,0.05,4381.65
+R00552,2024-04-24,Pune,C0104,32,Male,Clothing,Kurta,3,360.28,0.05,1026.78
+R00553,2024-12-29,Thane,C0495,24,Female,Clothing,Jacket,1,961.21,0.0,961.21
+R00554,2024-03-18,Thane,C0395,20,Male,Home & Kitchen,Water Bottle,2,3485.36,0.0,6970.73
+R00555,2023-05-21,Nagpur,C0441,43,Male,Home & Kitchen,Bedsheet,3,2573.04,0.0,7719.11
+R00556,2025-02-04,Nagpur,C0247,42,Female,Clothing,Jacket,4,572.63,0.0,2290.54
+R00557,2023-09-16,Pune,C0049,40,Male,Beauty,Face Wash,4,1874.7,0.0,7498.78
+R00558,2025-08-26,Mumbai,C0374,30,Male,Electronics,Smart Watch,1,2038.79,0.1,1834.91
+R00559,2025-09-29,Pune,C0034,40,Female,Electronics,Power Bank,3,12631.98,0.0,37895.95
+R00560,2024-05-07,Pune,C0343,25,Male,Electronics,Keyboard,3,1420.36,0.2,3408.87
+R00561,2024-05-27,Pune,C0445,45,Female,Electronics,Wireless Mouse,4,15728.59,0.1,56622.93
+R00562,2023-07-13,Thane,C0034,22,Female,Home & Kitchen,Bedsheet,2,2595.24,0.1,4671.43
+R00563,2024-09-02,Thane,C0231,70,Male,Clothing,T-Shirt,3,2919.06,0.05,8319.31
+R00564,2024-07-11,Pune,C0171,18,Female,Beauty,Sunscreen,2,781.71,0.15,1328.9
+R00565,2023-11-04,Mumbai,C0252,37,Male,Electronics,Wireless Mouse,3,694.08,0.05,1978.14
+R00566,2025-11-13,Thane,C0256,31,Female,Clothing,Jacket,4,2881.28,0.1,10372.62
+R00567,2023-12-16,Nagpur,C0351,40,Male,Beauty,Sunscreen,3,1737.37,0.15,4430.3
+R00568,2025-08-02,Nagpur,C0004,37,Male,Electronics,Smart Watch,1,5310.49,0.1,4779.44
+R00569,2025-12-05,Mumbai,C0290,33,Male,Home & Kitchen,Cookware Set,4,3195.1,0.0,12780.41
+R00570,2025-12-24,Nashik,C0202,40,Female,Home & Kitchen,Mixer,1,2113.84,0.15,1796.76
+R00571,2023-08-15,Nashik,C0159,37,Male,Home & Kitchen,Bedsheet,4,2532.85,0.2,8105.12
+R00572,2024-01-19,Mumbai,C0261,43,Female,Electronics,Headphones,1,16928.69,0.1,15235.82
+R00573,2025-08-21,Nagpur,C0378,32,Male,Clothing,Kurta,2,2782.97,0.15,4731.04
+R00574,2024-03-10,Pune,C0030,69,Female,Beauty,Perfume,3,801.24,0.05,2283.55
+R00575,2023-01-20,Nagpur,C0014,43,Female,Beauty,Shampoo,3,348.56,0.05,993.38
+R00576,2025-07-09,Mumbai,C0063,36,Male,Electronics,Headphones,1,14637.0,0.0,14637.0
+R00577,2025-01-17,Thane,C0222,22,Male,Electronics,Keyboard,4,15807.58,0.05,60068.81
+R00578,2025-06-30,Nagpur,C0477,31,Female,Electronics,Smart Watch,1,16080.79,0.1,14472.71
+R00579,2024-07-19,Nashik,C0498,46,Female,Clothing,Jeans,4,2349.0,0.2,7516.8
+R00580,2025-03-26,Nagpur,C0060,26,Female,Electronics,Headphones,2,7860.59,0.0,15721.19
+R00581,2024-03-20,Thane,C0114,22,Female,Electronics,Keyboard,2,3635.06,0.15,6179.61
+R00582,2023-01-29,Nashik,C0152,23,Female,Home & Kitchen,Water Bottle,2,2966.03,0.15,5042.24
+R00583,2024-07-17,Thane,C0025,26,Female,Beauty,Face Wash,1,1873.98,0.1,1686.59
+R00584,2024-01-29,Thane,C0374,34,Female,Clothing,Kurta,1,2750.66,0.1,2475.6
+R00585,2024-07-11,Nagpur,C0379,46,Male,Clothing,T-Shirt,3,1389.55,0.15,3543.35
+R00586,2023-06-28,Nagpur,C0268,18,Female,Clothing,Kurta,1,988.73,0.1,889.85
+R00587,2025-10-24,Mumbai,C0178,33,Female,Electronics,Wireless Mouse,3,11102.65,0.0,33307.96
+R00588,2024-10-10,Nagpur,C0451,35,Female,Clothing,Jacket,1,220.83,0.0,220.83
+R00589,2025-05-26,Nagpur,C0174,54,Male,Clothing,Sneakers,4,918.66,0.0,3674.64
+R00590,2023-11-27,Thane,C0191,34,Male,Electronics,Headphones,2,2106.99,0.05,4003.28
+R00591,2024-06-25,Nagpur,C0165,37,Male,Home & Kitchen,Bedsheet,3,2328.51,0.1,6286.97
+R00592,2024-08-01,Thane,C0208,18,Female,Clothing,Kurta,1,2906.82,0.05,2761.48
+R00593,2024-01-28,Mumbai,C0448,37,Female,Sports,Dumbbells,3,2345.82,0.2,5629.97
+R00594,2023-09-15,Pune,C0269,32,Female,Sports,Skipping Rope,2,1795.31,0.1,3231.56
+R00595,2025-09-11,Thane,C0200,18,Female,Beauty,Moisturizer,4,2791.6,0.0,11166.39
+R00596,2025-08-04,Nagpur,C0426,26,Female,Clothing,Jeans,4,1923.64,0.05,7309.81
+R00597,2023-08-21,Nashik,C0046,36,Female,Electronics,Smart Watch,4,8966.29,0.15,30485.38
+R00598,2025-04-23,Thane,C0206,22,Female,Electronics,Power Bank,2,2482.02,0.0,4964.04
+R00599,2025-07-30,Nashik,C0296,47,Male,Beauty,Face Wash,4,3085.7,0.0,12342.81
+R00600,2023-05-06,Nashik,C0207,25,Male,Clothing,Kurta,2,949.0,0.0,1898.0
+R00601,2025-11-15,Thane,C0497,46,Male,Beauty,Shampoo,1,2423.1,0.0,2423.1
+R00602,2024-08-26,Mumbai,C0334,31,Male,Beauty,Shampoo,2,1820.68,0.0,3641.35
+R00603,2024-04-03,Mumbai,C0073,54,Female,Electronics,Smart Watch,1,17815.4,0.05,16924.63
+R00604,2024-01-25,Nashik,C0342,33,Male,Clothing,Kurta,4,1079.1,0.0,4316.41
+R00605,2023-09-15,Thane,C0184,34,Male,Home & Kitchen,Mixer,4,2567.48,0.0,10269.93
+R00606,2025-02-09,Nagpur,C0378,31,Male,Sports,Skipping Rope,1,662.14,0.1,595.93
+R00607,2023-08-20,Nagpur,C0219,44,Female,Home & Kitchen,Mixer,1,670.09,0.0,670.09
+R00608,2025-07-18,Thane,C0396,53,Male,Electronics,Headphones,4,1494.65,0.1,5380.75
+R00609,2025-11-01,Nashik,C0093,38,Male,Sports,Skipping Rope,1,3205.05,0.1,2884.55
+R00610,2025-08-25,Nagpur,C0218,22,Female,Electronics,Smart Watch,2,3922.42,0.2,6275.86
+R00611,2023-08-24,Nagpur,C0183,37,Male,Clothing,T-Shirt,2,3454.67,0.1,6218.41
+R00612,2025-02-05,Nashik,C0152,19,Female,Clothing,Sneakers,4,3409.61,0.15,11592.66
+R00613,2023-03-22,Mumbai,C0322,40,Female,Clothing,Kurta,3,1976.7,0.05,5633.58
+R00614,2024-07-14,Pune,C0425,32,Male,Electronics,Power Bank,4,2100.49,0.1,7561.77
+R00615,2025-08-10,Nashik,C0352,32,Female,Electronics,Headphones,1,5968.45,0.0,5968.45
+R00616,2024-12-11,Mumbai,C0001,43,Female,Electronics,Smart Watch,2,4093.56,0.0,8187.12
+R00617,2023-01-18,Nagpur,C0425,37,Other,Electronics,Keyboard,3,3989.1,0.0,11967.31
+R00618,2024-05-22,Nashik,C0442,34,Female,Beauty,Sunscreen,4,1528.56,0.15,5197.09
+R00619,2023-05-02,Nagpur,C0219,26,Male,Home & Kitchen,Mixer,4,1657.12,0.0,6628.48
+R00620,2024-09-26,Nashik,C0154,20,Male,Clothing,Kurta,4,1045.11,0.0,4180.43
+R00621,2025-12-22,Mumbai,C0395,39,Female,Clothing,T-Shirt,1,567.46,0.0,567.46
+R00622,2025-08-15,Mumbai,C0143,32,Male,Sports,Skipping Rope,1,3489.55,0.0,3489.55
+R00623,2023-11-04,Pune,C0215,37,Female,Beauty,Sunscreen,3,2577.31,0.15,6572.15
+R00624,2024-03-13,Nagpur,C0223,48,Male,Home & Kitchen,Bedsheet,2,2741.95,0.2,4387.13
+R00625,2025-04-16,Mumbai,C0037,32,Female,Clothing,Jeans,4,1566.28,0.0,6265.13
+R00626,2024-01-15,Nagpur,C0173,43,Male,Beauty,Sunscreen,1,2036.22,0.0,2036.22
+R00627,2024-04-06,Nashik,C0387,33,Female,Home & Kitchen,Bedsheet,1,1023.58,0.1,921.23
+R00628,2023-03-18,Nashik,C0459,35,Male,Clothing,Kurta,4,1505.9,0.0,6023.6
+R00629,2023-05-16,Thane,C0147,22,Male,Electronics,Headphones,4,1034.2,0.0,4136.79
+R00630,2024-11-29,Nashik,C0222,38,Female,Electronics,Wireless Mouse,1,1427.83,0.0,1427.83
+R00631,2024-09-29,Nashik,C0408,24,Female,Sports,Football,1,1350.69,0.05,1283.15
+R00632,2025-10-08,Nagpur,C0252,50,Female,Home & Kitchen,Bedsheet,2,3270.54,0.05,6214.03
+R00633,2024-06-10,Thane,C0275,25,Female,Home & Kitchen,Storage Box,3,2045.4,0.0,6136.2
+R00634,2025-02-15,Nashik,C0216,33,Female,Home & Kitchen,Cookware Set,2,140.48,0.0,280.95
+R00635,2024-05-27,Nagpur,C0199,40,Female,Clothing,T-Shirt,3,3217.1,0.05,9168.74
+R00636,2025-11-24,Thane,C0138,18,Male,Sports,Yoga Mat,2,1779.86,0.0,3559.71
+R00637,2025-10-16,Nashik,C0284,42,Female,Clothing,Sneakers,2,2968.15,0.1,5342.68
+R00638,2024-04-23,Thane,C0298,26,Male,Electronics,Keyboard,1,13174.82,0.0,13174.82
+R00639,2024-05-16,Nashik,C0015,36,Male,Home & Kitchen,Bedsheet,4,3299.27,0.05,12537.21
+R00640,2023-01-18,Nashik,C0333,42,Male,Electronics,Power Bank,3,12904.75,0.0,38714.26
+R00641,2024-02-16,Nashik,C0093,30,Female,Clothing,Kurta,4,2779.44,0.15,9450.09
+R00642,2024-10-12,Nashik,C0006,52,Female,Clothing,T-Shirt,3,2913.73,0.0,8741.2
+R00643,2025-06-15,Pune,C0004,33,Female,Electronics,Wireless Mouse,3,7808.99,0.0,23426.97
+R00644,2023-11-27,Mumbai,C0403,32,Male,Electronics,Wireless Mouse,3,3750.13,0.1,10125.35
+R00645,2023-12-16,Thane,C0404,43,Female,Electronics,Wireless Mouse,3,565.2,0.0,1695.6
+R00646,2024-07-07,Pune,C0119,36,Male,Sports,Dumbbells,2,509.62,0.0,1019.23
+R00647,2023-08-13,Thane,C0146,39,Female,Home & Kitchen,Bedsheet,3,2095.51,0.05,5972.21
+R00648,2024-08-30,Thane,C0302,35,Female,Electronics,Keyboard,3,2822.76,0.05,8044.85
+R00649,2024-01-25,Thane,C0162,45,Female,Beauty,Moisturizer,1,1451.16,0.2,1160.93
+R00650,2023-09-04,Nagpur,C0254,31,Male,Clothing,Jacket,2,1745.47,0.0,3490.94
+R00651,2024-11-12,Mumbai,C0495,47,Female,Beauty,Perfume,4,3088.93,0.1,11120.16
+R00652,2024-09-18,Mumbai,C0194,40,Female,Sports,Cricket Bat,1,527.55,0.05,501.17
+R00653,2025-09-23,Thane,C0495,37,Male,Clothing,Sneakers,1,3230.95,0.0,3230.95
+R00654,2024-03-02,Thane,C0243,33,Female,Electronics,Power Bank,2,6243.16,0.0,12486.31
+R00655,2023-12-18,Thane,C0323,33,Male,Clothing,Kurta,3,968.07,0.1,2613.8
+R00656,2023-06-18,Pune,C0298,32,Female,Clothing,Sneakers,3,3021.2,0.0,9063.59
+R00657,2024-11-19,Thane,C0291,42,Male,Home & Kitchen,Storage Box,2,2335.91,0.1,4204.63
+R00658,2023-09-07,Nashik,C0122,22,Female,Beauty,Shampoo,1,919.99,0.15,781.99
+R00659,2023-03-29,Nashik,C0172,38,Female,Beauty,Moisturizer,1,943.7,0.0,943.7
+R00660,2023-01-11,Mumbai,C0159,40,Male,Clothing,T-Shirt,2,2238.09,0.0,4476.19
+R00661,2025-01-23,Pune,C0054,31,Female,Home & Kitchen,Storage Box,3,2864.16,0.15,7303.61
+R00662,2025-09-24,Nashik,C0095,41,Female,Electronics,Power Bank,2,6090.58,0.1,10963.04
+R00663,2023-08-10,Thane,C0160,35,Male,Electronics,Smart Watch,2,6493.17,0.05,12337.03
+R00664,2023-09-02,Pune,C0384,40,Male,Electronics,Smart Watch,2,4043.96,0.1,7279.13
+R00665,2024-11-30,Thane,C0102,38,Male,Electronics,Wireless Mouse,3,12678.59,0.0,38035.77
+R00666,2023-09-15,Thane,C0244,21,Female,Home & Kitchen,Mixer,1,1104.47,0.05,1049.25
+R00667,2024-06-20,Nagpur,C0164,29,Male,Clothing,Kurta,3,2247.77,0.1,6068.97
+R00668,2024-10-29,Mumbai,C0024,23,Female,Clothing,Jacket,2,145.2,0.15,246.84
+R00669,2025-05-05,Mumbai,C0065,47,Male,Home & Kitchen,Bedsheet,4,3109.66,0.1,11194.78
+R00670,2023-09-21,Nagpur,C0416,36,Female,Electronics,Wireless Mouse,2,17980.21,0.0,35960.43
+R00671,2025-11-24,Nashik,C0275,45,Female,Sports,Yoga Mat,2,526.57,0.15,895.16
+R00672,2023-10-28,Nagpur,C0152,18,Female,Home & Kitchen,Water Bottle,3,689.93,0.0,2069.79
+R00673,2024-04-20,Pune,C0189,32,Male,Sports,Yoga Mat,1,1053.71,0.05,1001.03
+R00674,2023-11-19,Nashik,C0075,33,Other,Clothing,Jeans,2,874.83,0.05,1662.18
+R00675,2023-04-26,Nashik,C0041,24,Male,Beauty,Moisturizer,2,294.34,0.2,470.94
+R00676,2024-03-28,Nagpur,C0172,21,Female,Beauty,Perfume,2,1513.34,0.1,2724.01
+R00677,2024-05-08,Thane,C0116,29,Male,Sports,Dumbbells,4,2918.38,0.15,9922.5
+R00678,2024-09-08,Nagpur,C0145,18,Male,Clothing,Kurta,1,1642.82,0.0,1642.82
+R00679,2024-09-22,Thane,C0013,43,Male,Beauty,Sunscreen,4,3283.84,0.0,13135.36
+R00680,2025-10-11,Mumbai,C0216,42,Male,Home & Kitchen,Storage Box,4,2224.49,0.0,8897.95
+R00681,2023-10-12,Pune,C0091,36,Female,Home & Kitchen,Bedsheet,1,3218.43,0.2,2574.74
+R00682,2023-11-25,Pune,C0020,18,Male,Electronics,Power Bank,1,9075.65,0.0,9075.65
+R00683,2025-07-27,Pune,C0162,20,Male,Beauty,Moisturizer,3,3261.46,0.0,9784.37
+R00684,2025-07-03,Nagpur,C0237,32,Female,Sports,Football,2,2345.5,0.0,4691.01
+R00685,2024-12-13,Nashik,C0490,33,Female,Electronics,Headphones,3,8275.86,0.0,24827.59
+R00686,2025-12-21,Pune,C0374,24,Male,Sports,Cricket Bat,1,2599.2,0.0,2599.2
+R00687,2023-10-01,Nagpur,C0446,22,Male,Clothing,T-Shirt,3,278.38,0.0,835.13
+R00688,2023-02-23,Nashik,C0002,33,Male,Electronics,Power Bank,1,11893.37,0.0,11893.37
+R00689,2023-09-25,Nashik,C0373,23,Female,Electronics,Power Bank,3,16124.28,0.05,45954.21
+R00690,2024-10-28,Pune,C0173,28,Male,Home & Kitchen,Water Bottle,1,3412.87,0.05,3242.22
+R00691,2025-03-30,Mumbai,C0321,34,Female,Home & Kitchen,Water Bottle,4,1672.02,0.0,6688.07
+R00692,2023-01-22,Mumbai,C0482,48,Female,Electronics,Headphones,4,8203.71,0.0,32814.86
+R00693,2025-04-14,Mumbai,C0248,19,Female,Clothing,Sneakers,3,1109.82,0.0,3329.47
+R00694,2023-04-23,Mumbai,C0003,24,Male,Home & Kitchen,Storage Box,1,1614.91,0.0,1614.91
+R00695,2024-01-26,Nashik,C0298,29,Male,Electronics,Wireless Mouse,1,7379.73,0.1,6641.75
+R00696,2024-11-17,Mumbai,C0153,40,Male,Electronics,Headphones,1,2625.93,0.0,2625.93
+R00697,2025-09-15,Pune,C0047,30,Male,Clothing,Jeans,2,467.93,0.15,795.49
+R00698,2024-06-08,Pune,C0212,23,Male,Electronics,Headphones,2,15783.33,0.1,28409.99
+R00699,2025-06-22,Mumbai,C0129,39,Male,Electronics,Keyboard,2,15959.08,0.0,31918.17
+R00700,2023-02-24,Nashik,C0413,35,Male,Clothing,Sneakers,4,3352.43,0.15,11398.26
+R00701,2025-07-22,Thane,C0381,34,Male,Clothing,Sneakers,4,720.92,0.1,2595.3
+R00702,2025-11-14,Thane,C0278,33,Female,Clothing,Sneakers,4,499.53,0.1,1798.3
+R00703,2025-07-26,Nagpur,C0495,21,Female,Home & Kitchen,Cookware Set,3,2378.4,0.1,6421.69
+R00704,2024-09-30,Thane,C0363,31,Female,Sports,Football,1,1992.59,0.1,1793.33
+R00705,2024-08-01,Pune,C0190,33,Other,Electronics,Headphones,3,3433.23,0.0,10299.69
+R00706,2024-04-10,Mumbai,C0459,35,Female,Clothing,Sneakers,2,1458.68,0.0,2917.36
+R00707,2023-02-09,Nagpur,C0267,44,Male,Clothing,Jacket,4,259.1,0.0,1036.39
+R00708,2023-06-10,Pune,C0124,20,Female,Home & Kitchen,Cookware Set,4,2708.54,0.1,9750.75
+R00709,2024-05-04,Thane,C0438,38,Male,Clothing,T-Shirt,3,2923.47,0.0,8770.41
+R00710,2024-01-07,Thane,C0375,43,Female,Electronics,Power Bank,4,1389.09,0.1,5000.71
+R00711,2023-05-20,Thane,C0148,38,Male,Electronics,Power Bank,3,11769.35,0.15,30011.84
+R00712,2025-10-13,Nagpur,C0072,56,Male,Home & Kitchen,Cookware Set,2,2298.77,0.0,4597.53
+R00713,2025-05-21,Thane,C0299,43,Female,Sports,Skipping Rope,2,2919.4,0.0,5838.8
+R00714,2023-06-09,Thane,C0361,45,Male,Sports,Skipping Rope,1,2424.45,0.0,2424.45
+R00715,2023-06-27,Thane,C0028,42,Male,Beauty,Moisturizer,4,758.64,0.0,3034.55
+R00716,2025-05-03,Nagpur,C0490,39,Male,Electronics,Wireless Mouse,1,10179.52,0.0,10179.52
+R00717,2023-01-07,Pune,C0259,25,Female,Clothing,Jacket,2,2444.89,0.0,4889.78
+R00718,2025-01-16,Mumbai,C0082,28,Male,Electronics,Power Bank,2,13168.91,0.0,26337.81
+R00719,2025-04-07,Pune,C0150,37,Male,Beauty,Moisturizer,3,757.92,0.1,2046.37
+R00720,2024-05-28,Thane,C0393,37,Female,Electronics,Wireless Mouse,4,7018.58,0.05,26670.62
+R00721,2023-01-31,Nagpur,C0013,38,Male,Sports,Yoga Mat,2,3256.09,0.1,5860.97
+R00722,2024-01-27,Nashik,C0103,30,Male,Clothing,Sneakers,3,430.45,0.15,1097.64
+R00723,2023-02-20,Nagpur,C0238,33,Male,Electronics,Smart Watch,1,13336.86,0.2,10669.48
+R00724,2023-10-24,Nashik,C0374,26,Female,Beauty,Sunscreen,2,139.77,0.05,265.57
+R00725,2025-09-06,Thane,C0321,40,Female,Sports,Yoga Mat,1,768.7,0.0,768.7
+R00726,2025-01-20,Nashik,C0071,43,Female,Electronics,Wireless Mouse,1,14604.38,0.1,13143.94
+R00727,2025-10-19,Nagpur,C0029,33,Female,Electronics,Keyboard,3,3857.99,0.1,10416.58
+R00728,2023-05-21,Pune,C0176,44,Other,Electronics,Wireless Mouse,2,612.78,0.0,1225.57
+R00729,2025-10-19,Mumbai,C0251,29,Male,Sports,Dumbbells,4,1512.91,0.1,5446.49
+R00730,2023-12-09,Pune,C0154,27,Male,Home & Kitchen,Storage Box,1,966.72,0.2,773.38
+R00731,2023-09-07,Mumbai,C0265,27,Male,Clothing,T-Shirt,3,2236.05,0.15,5701.92
+R00732,2024-02-01,Mumbai,C0235,44,Male,Electronics,Keyboard,2,1955.41,0.05,3715.27
+R00733,2025-03-12,Mumbai,C0317,20,Female,Electronics,Headphones,2,2748.65,0.05,5222.44
+R00734,2024-04-30,Mumbai,C0100,24,Female,Clothing,Jeans,2,3213.53,0.0,6427.06
+R00735,2023-05-25,Nashik,C0189,18,Male,Beauty,Perfume,4,1292.02,0.15,4392.88
+R00736,2025-04-03,Mumbai,C0300,18,Female,Clothing,Jeans,3,3370.94,0.05,9607.17
+R00737,2024-04-21,Thane,C0445,44,Other,Home & Kitchen,Bedsheet,3,2387.71,0.05,6804.99
+R00738,2023-11-12,Nashik,C0167,20,Male,Electronics,Headphones,2,15840.22,0.0,31680.44
+R00739,2024-01-13,Mumbai,C0378,45,Female,Electronics,Power Bank,3,3268.11,0.2,7843.46
+R00740,2023-09-28,Thane,C0251,27,Male,Home & Kitchen,Storage Box,1,620.35,0.0,620.35
+R00741,2024-01-15,Thane,C0235,33,Other,Clothing,Sneakers,3,2995.33,0.1,8087.4
+R00742,2025-02-03,Mumbai,C0148,24,Male,Clothing,Jacket,2,3332.99,0.05,6332.68
+R00743,2024-09-21,Nashik,C0122,40,Male,Home & Kitchen,Bedsheet,2,151.89,0.05,288.6
+R00744,2024-11-24,Pune,C0449,42,Female,Sports,Yoga Mat,2,1917.0,0.0,3834.0
+R00745,2024-05-09,Nashik,C0303,29,Female,Home & Kitchen,Storage Box,2,1570.53,0.1,2826.96
+R00746,2023-02-21,Mumbai,C0418,28,Male,Beauty,Shampoo,2,886.72,0.05,1684.78
+R00747,2025-11-28,Thane,C0440,23,Female,Electronics,Power Bank,3,11119.97,0.0,33359.9
+R00748,2024-10-27,Nagpur,C0211,27,Female,Beauty,Shampoo,4,1543.9,0.0,6175.62
+R00749,2023-06-14,Thane,C0085,25,Female,Electronics,Wireless Mouse,1,1008.74,0.05,958.3
+R00750,2024-03-04,Nagpur,C0041,34,Male,Beauty,Shampoo,4,889.12,0.05,3378.64
+R00751,2025-12-21,Nashik,C0481,34,Female,Electronics,Keyboard,3,6582.82,0.0,19748.45
+R00752,2023-08-11,Pune,C0265,32,Male,Sports,Football,4,1534.63,0.0,6138.54
+R00753,2023-05-18,Nagpur,C0485,40,Female,Electronics,Wireless Mouse,3,11880.48,0.15,30295.22
+R00754,2024-11-04,Nagpur,C0290,20,Male,Sports,Football,2,3174.81,0.0,6349.63
+R00755,2023-11-11,Mumbai,C0417,52,Female,Clothing,Kurta,4,2094.08,0.05,7957.52
+R00756,2023-01-17,Pune,C0268,32,Male,Electronics,Power Bank,1,9889.69,0.0,9889.69
+R00757,2024-08-17,Nagpur,C0173,38,Female,Beauty,Perfume,3,3006.82,0.0,9020.46
+R00758,2025-06-20,Nashik,C0420,32,Male,Electronics,Smart Watch,1,7549.68,0.15,6417.23
+R00759,2025-04-30,Nagpur,C0201,33,Male,Home & Kitchen,Mixer,2,2438.84,0.0,4877.68
+R00760,2023-08-06,Pune,C0035,22,Female,Beauty,Moisturizer,4,2700.25,0.0,10800.99
+R00761,2025-01-06,Pune,C0077,34,Male,Beauty,Perfume,4,3183.34,0.0,12733.35
+R00762,2023-10-29,Nagpur,C0335,37,Female,Sports,Yoga Mat,3,3338.76,0.1,9014.66
+R00763,2023-03-13,Thane,C0254,20,Male,Clothing,Sneakers,4,3151.67,0.1,11346.0
+R00764,2023-03-16,Pune,C0380,49,Male,Electronics,Smart Watch,4,806.87,0.0,3227.48
+R00765,2023-12-31,Nashik,C0341,61,Female,Electronics,Power Bank,3,4428.39,0.0,13285.17
+R00766,2023-03-29,Nagpur,C0309,44,Female,Sports,Dumbbells,3,1516.93,0.0,4550.79
+R00767,2024-12-05,Pune,C0183,44,Male,Beauty,Moisturizer,4,1901.33,0.0,7605.34
+R00768,2023-02-11,Mumbai,C0233,18,Female,Beauty,Shampoo,3,3484.88,0.2,8363.71
+R00769,2023-05-23,Nagpur,C0380,18,Male,Clothing,Sneakers,4,2863.8,0.05,10882.43
+R00770,2025-06-16,Thane,C0454,18,Male,Beauty,Moisturizer,1,2234.07,0.05,2122.37
+R00771,2024-07-22,Thane,C0170,37,Male,Clothing,Kurta,3,2027.51,0.05,5778.42
+R00772,2025-03-06,Thane,C0340,38,Male,Beauty,Shampoo,4,1856.51,0.0,7426.04
+R00773,2024-07-10,Pune,C0253,36,Female,Home & Kitchen,Water Bottle,2,1305.48,0.0,2610.96
+R00774,2025-02-01,Thane,C0125,50,Female,Beauty,Sunscreen,3,655.44,0.1,1769.68
+R00775,2024-01-13,Pune,C0116,49,Female,Beauty,Sunscreen,4,2328.37,0.05,8847.81
+R00776,2023-04-16,Thane,C0136,46,Female,Sports,Skipping Rope,3,1394.24,0.0,4182.72
+R00777,2024-12-05,Pune,C0341,35,Male,Clothing,Jacket,4,458.36,0.1,1650.08
+R00778,2025-12-25,Thane,C0257,33,Female,Sports,Yoga Mat,1,2894.23,0.05,2749.52
+R00779,2024-05-03,Thane,C0290,68,Female,Clothing,Jacket,2,2602.39,0.1,4684.3
+R00780,2023-12-30,Nashik,C0060,34,Female,Beauty,Sunscreen,3,2273.43,0.0,6820.28
+R00781,2024-06-01,Mumbai,C0103,18,Male,Electronics,Wireless Mouse,2,12868.06,0.0,25736.13
+R00782,2023-12-08,Nashik,C0080,18,Male,Electronics,Keyboard,4,900.25,0.0,3600.99
+R00783,2025-03-23,Nashik,C0350,46,Male,Electronics,Smart Watch,2,15275.21,0.0,30550.42
+R00784,2025-04-30,Thane,C0070,40,Female,Electronics,Wireless Mouse,4,15023.42,0.0,60093.7
+R00785,2025-05-06,Thane,C0360,32,Male,Clothing,Kurta,1,1107.75,0.0,1107.75
+R00786,2025-11-18,Nagpur,C0389,35,Female,Electronics,Keyboard,3,10763.36,0.1,29061.08
+R00787,2025-05-21,Thane,C0239,28,Female,Clothing,Sneakers,1,1141.92,0.05,1084.82
+R00788,2023-07-05,Nagpur,C0155,34,Female,Beauty,Shampoo,4,3474.51,0.0,13898.04
+R00789,2024-10-16,Pune,C0115,36,Female,Clothing,Jeans,3,2335.95,0.15,5956.67
+R00790,2025-01-28,Nashik,C0334,29,Female,Home & Kitchen,Water Bottle,1,1012.97,0.0,1012.97
+R00791,2024-08-04,Nashik,C0106,40,Female,Home & Kitchen,Cookware Set,3,274.06,0.05,781.08
+R00792,2024-12-02,Nagpur,C0249,29,Female,Home & Kitchen,Mixer,1,168.79,0.0,168.79
+R00793,2023-06-23,Pune,C0149,61,Male,Beauty,Moisturizer,1,2218.52,0.1,1996.67
+R00794,2024-02-27,Pune,C0173,18,Male,Electronics,Power Bank,3,4095.25,0.1,11057.16
+R00795,2025-07-03,Nagpur,C0340,33,Male,Home & Kitchen,Mixer,2,1257.52,0.1,2263.53
+R00796,2024-02-05,Thane,C0482,45,Male,Electronics,Keyboard,2,2081.91,0.1,3747.44
+R00797,2024-05-25,Nagpur,C0254,33,Male,Home & Kitchen,Storage Box,4,3030.98,0.15,10305.34
+R00798,2024-05-13,Nagpur,C0428,39,Female,Electronics,Keyboard,3,9051.22,0.1,24438.3
+R00799,2024-02-20,Mumbai,C0360,35,Male,Beauty,Shampoo,4,2236.23,0.0,8944.9
+R00800,2023-03-06,Thane,C0067,48,Male,Electronics,Keyboard,4,17624.73,0.15,59924.07
+R00801,2024-12-05,Mumbai,C0212,51,Female,Beauty,Perfume,3,3242.47,0.0,9727.42
+R00802,2024-02-08,Mumbai,C0143,31,Other,Clothing,Jeans,1,3083.1,0.15,2620.64
+R00803,2025-03-21,Thane,C0234,38,Female,Clothing,Jeans,4,3488.73,0.05,13257.19
+R00804,2024-03-01,Mumbai,C0425,31,Male,Clothing,Jacket,1,1579.65,0.05,1500.66
+R00805,2025-04-23,Nashik,C0371,40,Female,Electronics,Headphones,3,14576.1,0.15,37169.05
+R00806,2024-11-26,Thane,C0114,31,Female,Clothing,Jeans,1,3060.69,0.05,2907.65
+R00807,2023-01-26,Mumbai,C0062,43,Female,Electronics,Headphones,2,3416.35,0.15,5807.8
+R00808,2024-07-27,Mumbai,C0287,21,Male,Home & Kitchen,Water Bottle,2,768.6,0.0,1537.21
+R00809,2024-12-25,Pune,C0342,41,Male,Electronics,Wireless Mouse,1,6372.98,0.1,5735.68
+R00810,2023-03-14,Mumbai,C0269,18,Other,Electronics,Wireless Mouse,3,6835.71,0.0,20507.12
+R00811,2023-01-25,Nagpur,C0442,23,Female,Electronics,Power Bank,3,15057.63,0.05,42914.25
+R00812,2025-11-24,Nashik,C0131,54,Male,Sports,Yoga Mat,1,406.75,0.0,406.75
+R00813,2023-08-09,Mumbai,C0115,35,Female,Clothing,Sneakers,3,3037.45,0.0,9112.36
+R00814,2023-03-03,Nagpur,C0003,18,Female,Clothing,T-Shirt,3,1194.3,0.0,3582.9
+R00815,2025-11-04,Thane,C0419,40,Male,Electronics,Keyboard,2,4852.68,0.0,9705.37
+R00816,2023-09-28,Thane,C0048,30,Female,Sports,Football,1,759.86,0.0,759.86
+R00817,2024-05-23,Pune,C0384,36,Male,Home & Kitchen,Water Bottle,3,3224.27,0.1,8705.53
+R00818,2025-05-31,Nashik,C0022,31,Female,Beauty,Face Wash,2,447.96,0.05,851.13
+R00819,2023-10-21,Pune,C0425,23,Male,Sports,Yoga Mat,4,2048.42,0.15,6964.62
+R00820,2024-12-15,Nashik,C0197,19,Male,Home & Kitchen,Water Bottle,2,3435.72,0.05,6527.86
+R00821,2025-05-09,Pune,C0012,18,Male,Clothing,Jacket,3,1375.68,0.05,3920.68
+R00822,2023-02-10,Mumbai,C0132,39,Female,Home & Kitchen,Cookware Set,4,2580.76,0.1,9290.72
+R00823,2025-02-13,Mumbai,C0054,42,Female,Home & Kitchen,Water Bottle,4,1762.58,0.0,7050.31
+R00824,2024-03-31,Pune,C0280,20,Other,Beauty,Shampoo,1,1830.01,0.05,1738.51
+R00825,2024-06-22,Pune,C0261,22,Female,Electronics,Wireless Mouse,1,710.34,0.15,603.79
+R00826,2023-02-05,Pune,C0348,39,Female,Beauty,Moisturizer,2,645.25,0.05,1225.98
+R00827,2024-02-17,Nashik,C0327,22,Female,Clothing,T-Shirt,2,613.26,0.05,1165.2
+R00828,2023-05-05,Nagpur,C0410,56,Female,Clothing,T-Shirt,2,3188.81,0.05,6058.75
+R00829,2025-06-16,Thane,C0483,18,Female,Clothing,Jeans,4,2953.0,0.05,11221.42
+R00830,2024-12-01,Thane,C0482,28,Female,Electronics,Keyboard,1,1777.38,0.2,1421.9
+R00831,2024-01-23,Nashik,C0291,30,Female,Clothing,Kurta,2,1326.72,0.15,2255.42
+R00832,2025-10-04,Thane,C0028,48,Female,Home & Kitchen,Storage Box,1,3111.01,0.0,3111.01
+R00833,2024-05-08,Nagpur,C0408,49,Female,Clothing,Kurta,1,246.19,0.0,246.19
+R00834,2024-05-20,Thane,C0329,31,Female,Electronics,Power Bank,3,13129.6,0.0,39388.8
+R00835,2023-07-29,Pune,C0098,31,Female,Electronics,Power Bank,4,1696.51,0.15,5768.13
+R00836,2024-09-05,Nagpur,C0454,18,Male,Home & Kitchen,Cookware Set,4,2552.55,0.15,8678.65
+R00837,2025-11-04,Thane,C0409,44,Male,Electronics,Smart Watch,4,5127.67,0.2,16408.54
+R00838,2023-08-12,Nashik,C0425,26,Male,Home & Kitchen,Storage Box,3,420.37,0.1,1135.0
+R00839,2023-03-16,Nagpur,C0006,30,Male,Beauty,Moisturizer,1,636.1,0.1,572.49
+R00840,2024-07-07,Thane,C0433,40,Male,Home & Kitchen,Cookware Set,3,900.45,0.0,2701.34
+R00841,2023-11-01,Nashik,C0226,30,Male,Home & Kitchen,Mixer,3,1482.3,0.0,4446.91
+R00842,2024-04-23,Nashik,C0169,18,Male,Sports,Dumbbells,3,1401.18,0.05,3993.36
+R00843,2024-05-18,Nagpur,C0439,18,Male,Beauty,Face Wash,1,1647.03,0.0,1647.03
+R00844,2024-11-29,Thane,C0137,31,Male,Sports,Cricket Bat,3,2699.67,0.05,7694.06
+R00845,2025-08-25,Nashik,C0460,25,Male,Clothing,Jacket,4,1296.9,0.1,4668.85
+R00846,2024-07-23,Mumbai,C0352,49,Female,Electronics,Smart Watch,4,3821.16,0.05,14520.4
+R00847,2024-05-16,Pune,C0337,47,Male,Electronics,Smart Watch,4,3799.87,0.0,15199.5
+R00848,2025-08-16,Thane,C0087,26,Male,Clothing,Sneakers,2,2345.97,0.1,4222.75
+R00849,2023-07-25,Pune,C0493,33,Other,Clothing,Sneakers,2,581.88,0.1,1047.39
+R00850,2023-12-16,Nashik,C0407,32,Male,Electronics,Headphones,3,2925.9,0.05,8338.81
+R00851,2025-08-18,Mumbai,C0056,33,Male,Electronics,Wireless Mouse,1,13077.73,0.2,10462.18
+R00852,2023-08-17,Nashik,C0268,36,Male,Home & Kitchen,Mixer,1,1586.94,0.2,1269.55
+R00853,2025-10-16,Thane,C0348,21,Male,Clothing,T-Shirt,3,1273.39,0.05,3629.15
+R00854,2025-01-03,Nagpur,C0069,34,Female,Beauty,Moisturizer,1,1455.09,0.05,1382.33
+R00855,2025-10-11,Nashik,C0435,18,Male,Clothing,Jacket,3,1433.25,0.05,4084.76
+R00856,2023-12-11,Nagpur,C0113,18,Male,Beauty,Moisturizer,3,2952.37,0.15,7528.55
+R00857,2023-01-21,Thane,C0462,47,Male,Beauty,Face Wash,2,1118.16,0.0,2236.32
+R00858,2024-06-21,Mumbai,C0357,21,Female,Clothing,Jeans,3,2566.44,0.05,7314.36
+R00859,2025-10-05,Nashik,C0431,26,Female,Beauty,Moisturizer,1,3010.95,0.0,3010.95
+R00860,2025-03-16,Nashik,C0058,30,Male,Sports,Football,4,3472.18,0.05,13194.3
+R00861,2023-01-09,Pune,C0496,40,Female,Beauty,Face Wash,2,2679.92,0.05,5091.85
+R00862,2025-08-09,Pune,C0496,31,Female,Beauty,Face Wash,4,2347.62,0.0,9390.48
+R00863,2024-02-02,Nagpur,C0127,45,Female,Home & Kitchen,Cookware Set,2,161.39,0.05,306.64
+R00864,2024-05-31,Nagpur,C0387,38,Female,Clothing,Jeans,3,2077.9,0.15,5298.64
+R00865,2023-08-06,Nashik,C0391,25,Male,Sports,Yoga Mat,4,2778.0,0.0,11112.0
+R00866,2023-07-16,Pune,C0152,25,Male,Beauty,Moisturizer,1,2321.2,0.0,2321.2
+R00867,2023-03-13,Pune,C0136,46,Female,Clothing,Sneakers,1,3498.27,0.0,3498.27
+R00868,2023-01-29,Nashik,C0225,30,Other,Home & Kitchen,Cookware Set,1,2501.68,0.0,2501.68
+R00869,2024-07-09,Thane,C0078,29,Male,Electronics,Wireless Mouse,4,16077.67,0.0,64310.66
+R00870,2025-10-07,Nagpur,C0140,29,Female,Home & Kitchen,Water Bottle,2,2011.14,0.1,3620.06
+R00871,2023-11-19,Mumbai,C0350,18,Female,Clothing,Sneakers,4,1407.73,0.15,4786.27
+R00872,2023-06-08,Nashik,C0220,31,Female,Sports,Football,1,519.27,0.2,415.41
+R00873,2025-10-16,Nagpur,C0450,34,Male,Home & Kitchen,Water Bottle,4,2483.68,0.05,9437.97
+R00874,2024-12-07,Pune,C0411,53,Male,Home & Kitchen,Cookware Set,2,3394.92,0.2,5431.88
+R00875,2025-11-03,Pune,C0426,32,Female,Beauty,Shampoo,3,131.81,0.2,316.35
+R00876,2025-08-03,Thane,C0175,50,Female,Home & Kitchen,Water Bottle,2,2835.32,0.2,4536.51
+R00877,2025-05-05,Mumbai,C0190,24,Female,Clothing,Jeans,3,506.66,0.0,1519.97
+R00878,2023-06-25,Nashik,C0358,42,Female,Beauty,Face Wash,1,487.04,0.0,487.04
+R00879,2024-03-27,Mumbai,C0471,52,Other,Home & Kitchen,Cookware Set,3,1512.31,0.15,3856.39
+R00880,2023-09-26,Pune,C0455,37,Female,Clothing,Jacket,4,1566.35,0.0,6265.39
+R00881,2025-12-20,Thane,C0325,48,Male,Home & Kitchen,Water Bottle,3,324.37,0.15,827.14
+R00882,2024-09-26,Thane,C0012,62,Male,Beauty,Sunscreen,2,2803.32,0.0,5606.65
+R00883,2025-02-15,Mumbai,C0470,24,Male,Electronics,Smart Watch,1,1435.12,0.0,1435.12
+R00884,2025-09-30,Nagpur,C0189,52,Male,Clothing,Kurta,3,1894.82,0.05,5400.24
+R00885,2023-05-26,Pune,C0413,45,Female,Sports,Cricket Bat,2,3106.34,0.0,6212.67
+R00886,2025-07-19,Mumbai,C0184,38,Female,Clothing,Kurta,3,769.92,0.15,1963.3
+R00887,2023-09-26,Mumbai,C0325,44,Male,Home & Kitchen,Cookware Set,1,1592.63,0.15,1353.74
+R00888,2023-02-09,Pune,C0177,32,Male,Clothing,Jacket,3,2906.76,0.0,8720.27
+R00889,2023-01-30,Nashik,C0442,45,Female,Sports,Skipping Rope,3,318.71,0.15,812.71
+R00890,2025-06-14,Nagpur,C0118,47,Female,Clothing,T-Shirt,2,2559.65,0.05,4863.33
+R00891,2023-11-24,Nashik,C0292,49,Female,Sports,Football,4,683.77,0.05,2598.34
+R00892,2024-10-25,Pune,C0420,45,Female,Electronics,Wireless Mouse,1,11401.45,0.1,10261.31
+R00893,2024-11-15,Pune,C0036,34,Female,Beauty,Shampoo,4,1401.12,0.0,5604.48
+R00894,2023-05-22,Thane,C0404,29,Female,Clothing,T-Shirt,2,2661.45,0.05,5056.75
+R00895,2024-08-20,Nagpur,C0110,40,Female,Beauty,Sunscreen,3,169.85,0.05,484.06
+R00896,2025-05-17,Pune,C0050,21,Female,Clothing,Jeans,3,148.6,0.0,445.8
+R00897,2024-02-06,Mumbai,C0300,18,Male,Home & Kitchen,Water Bottle,1,1035.92,0.1,932.33
+R00898,2025-09-23,Nagpur,C0022,26,Male,Clothing,Sneakers,1,1518.17,0.0,1518.17
+R00899,2023-10-19,Thane,C0244,28,Female,Sports,Cricket Bat,4,2932.39,0.05,11143.09
+R00900,2025-06-16,Nashik,C0193,36,Female,Clothing,T-Shirt,2,3422.64,0.05,6503.01
+R00901,2025-06-28,Pune,C0147,18,Male,Home & Kitchen,Cookware Set,2,1418.41,0.1,2553.13
+R00902,2023-03-08,Pune,C0188,46,Male,Home & Kitchen,Mixer,3,2682.9,0.15,6841.41
+R00903,2025-05-12,Nashik,C0058,26,Male,Beauty,Moisturizer,1,2731.7,0.0,2731.7
+R00904,2024-08-31,Pune,C0387,29,Male,Electronics,Keyboard,2,6925.71,0.15,11773.71
+R00905,2025-04-15,Mumbai,C0053,41,Male,Sports,Cricket Bat,4,1085.98,0.0,4343.91
+R00906,2023-04-26,Pune,C0330,35,Female,Home & Kitchen,Cookware Set,1,537.45,0.2,429.96
+R00907,2025-12-11,Nashik,C0364,38,Male,Clothing,Sneakers,2,170.62,0.15,290.05
+R00908,2024-11-09,Nagpur,C0082,18,Female,Beauty,Shampoo,2,3411.3,0.0,6822.6
+R00909,2023-10-13,Thane,C0071,23,Male,Home & Kitchen,Mixer,3,3468.22,0.1,9364.2
+R00910,2024-01-07,Pune,C0498,60,Female,Home & Kitchen,Water Bottle,1,802.15,0.2,641.72
+R00911,2025-07-02,Pune,C0300,29,Female,Beauty,Moisturizer,1,908.8,0.0,908.8
+R00912,2023-08-24,Pune,C0178,38,Female,Electronics,Headphones,1,5946.91,0.05,5649.56
+R00913,2023-11-07,Thane,C0063,30,Male,Electronics,Keyboard,3,10275.55,0.05,29285.32
+R00914,2024-01-19,Nagpur,C0032,28,Female,Electronics,Keyboard,3,12250.02,0.0,36750.06
+R00915,2025-08-18,Nagpur,C0398,25,Male,Clothing,Kurta,3,1558.5,0.0,4675.51
+R00916,2024-10-28,Mumbai,C0062,46,Female,Home & Kitchen,Cookware Set,3,829.82,0.0,2489.45
+R00917,2025-06-30,Pune,C0420,54,Male,Electronics,Smart Watch,2,9558.7,0.1,17205.66
+R00918,2023-12-14,Nashik,C0374,53,Male,Clothing,Kurta,4,3457.21,0.0,13828.84
+R00919,2023-09-17,Nagpur,C0046,50,Male,Home & Kitchen,Water Bottle,4,1300.71,0.1,4682.55
+R00920,2023-11-03,Pune,C0085,29,Female,Home & Kitchen,Water Bottle,4,1839.47,0.0,7357.9
+R00921,2024-01-09,Pune,C0136,29,Other,Sports,Dumbbells,3,2563.98,0.05,7307.34
+R00922,2025-02-02,Pune,C0355,30,Male,Home & Kitchen,Mixer,3,349.33,0.0,1047.99
+R00923,2025-10-25,Thane,C0489,56,Female,Home & Kitchen,Bedsheet,4,2565.55,0.1,9235.97
+R00924,2025-02-22,Mumbai,C0239,51,Female,Sports,Skipping Rope,3,2256.02,0.1,6091.26
+R00925,2023-10-18,Pune,C0219,18,Male,Home & Kitchen,Cookware Set,2,713.89,0.05,1356.39
+R00926,2024-03-09,Nagpur,C0181,34,Male,Electronics,Smart Watch,3,10277.36,0.1,27748.87
+R00927,2025-02-09,Nagpur,C0002,45,Female,Sports,Dumbbells,3,785.04,0.1,2119.61
+R00928,2025-02-11,Mumbai,C0299,29,Male,Sports,Yoga Mat,4,1190.97,0.1,4287.49
+R00929,2025-05-27,Pune,C0387,28,Female,Electronics,Wireless Mouse,1,16339.15,0.05,15522.19
+R00930,2025-05-22,Mumbai,C0451,37,Male,Beauty,Perfume,3,2628.13,0.1,7095.95
+R00931,2024-07-18,Nagpur,C0287,36,Female,Home & Kitchen,Bedsheet,4,302.0,0.0,1208.0
+R00932,2024-08-01,Nashik,C0191,32,Male,Electronics,Smart Watch,4,4494.42,0.2,14382.13
+R00933,2024-07-30,Nagpur,C0298,30,Other,Electronics,Wireless Mouse,3,6170.32,0.05,17585.42
+R00934,2023-04-20,Thane,C0115,33,Male,Home & Kitchen,Cookware Set,3,3160.96,0.0,9482.88
+R00935,2023-10-20,Mumbai,C0111,39,Male,Electronics,Headphones,1,13332.79,0.15,11332.87
+R00936,2025-10-11,Pune,C0163,35,Male,Home & Kitchen,Mixer,1,3372.73,0.0,3372.73
+R00937,2024-04-01,Pune,C0038,20,Female,Clothing,Jacket,3,1571.27,0.0,4713.82
+R00938,2024-02-24,Mumbai,C0137,42,Female,Beauty,Perfume,1,696.41,0.0,696.41
+R00939,2023-06-07,Nagpur,C0047,44,Male,Clothing,T-Shirt,3,1563.31,0.1,4220.94
+R00940,2024-12-29,Nashik,C0497,29,Male,Electronics,Power Bank,2,8393.36,0.0,16786.71
+R00941,2024-03-13,Thane,C0366,39,Male,Sports,Yoga Mat,2,823.62,0.1,1482.51
+R00942,2025-04-08,Nashik,C0419,27,Female,Beauty,Moisturizer,2,1741.87,0.05,3309.56
+R00943,2024-06-27,Pune,C0419,30,Female,Home & Kitchen,Water Bottle,2,914.06,0.0,1828.11
+R00944,2024-01-07,Nagpur,C0285,19,Female,Clothing,Sneakers,3,271.32,0.1,732.57
+R00945,2023-06-23,Thane,C0299,36,Male,Electronics,Headphones,3,9634.58,0.15,24568.17
+R00946,2025-09-08,Pune,C0478,18,Male,Clothing,Jacket,3,1469.15,0.0,4407.44
+R00947,2024-09-23,Nashik,C0488,49,Female,Clothing,Sneakers,4,2997.26,0.0,11989.02
+R00948,2024-05-08,Nashik,C0117,30,Female,Home & Kitchen,Storage Box,1,2407.5,0.0,2407.5
+R00949,2023-10-23,Thane,C0282,39,Male,Electronics,Power Bank,1,1843.63,0.15,1567.08
+R00950,2025-03-03,Mumbai,C0500,49,Male,Clothing,Jeans,4,2007.67,0.1,7227.6
+R00951,2025-07-07,Nagpur,C0496,55,Male,Beauty,Sunscreen,4,772.62,0.0,3090.48
+R00952,2024-10-04,Thane,C0099,21,Male,Clothing,T-Shirt,3,1530.87,0.1,4133.34
+R00953,2024-06-21,Thane,C0070,34,Male,Electronics,Keyboard,1,11743.3,0.0,11743.3
+R00954,2023-01-07,Pune,C0345,24,Female,Electronics,Smart Watch,4,4770.52,0.05,18127.99
+R00955,2024-02-14,Pune,C0176,30,Female,Electronics,Headphones,3,3058.79,0.1,8258.72
+R00956,2024-07-30,Nashik,C0442,50,Male,Clothing,Kurta,3,3351.23,0.0,10053.68
+R00957,2023-10-06,Nagpur,C0306,42,Female,Beauty,Shampoo,3,2169.99,0.0,6509.97
+R00958,2024-08-18,Nagpur,C0301,52,Male,Electronics,Smart Watch,1,14199.29,0.1,12779.36
+R00959,2024-08-16,Pune,C0221,46,Male,Electronics,Smart Watch,4,3642.35,0.0,14569.38
+R00960,2023-08-05,Nagpur,C0096,40,Female,Home & Kitchen,Water Bottle,1,210.89,0.0,210.89
+R00961,2025-05-06,Pune,C0478,55,Female,Clothing,Sneakers,3,2167.77,0.1,5852.98
+R00962,2024-02-04,Thane,C0411,26,Male,Home & Kitchen,Storage Box,2,1099.83,0.1,1979.7
+R00963,2023-02-02,Thane,C0256,33,Female,Sports,Cricket Bat,4,2151.22,0.05,8174.62
+R00964,2024-07-16,Nagpur,C0356,40,Female,Beauty,Moisturizer,3,1635.26,0.15,4169.92
+R00965,2024-01-21,Mumbai,C0485,43,Male,Sports,Yoga Mat,1,2021.01,0.0,2021.01
+R00966,2023-12-17,Nagpur,C0120,18,Male,Home & Kitchen,Cookware Set,4,3224.06,0.0,12896.24
+R00967,2025-07-14,Thane,C0026,32,Male,Beauty,Shampoo,3,2620.44,0.1,7075.19
+R00968,2023-04-05,Pune,C0288,38,Male,Electronics,Power Bank,1,14383.81,0.0,14383.81
+R00969,2025-08-05,Mumbai,C0321,36,Male,Clothing,T-Shirt,4,2304.09,0.2,7373.07
+R00970,2025-01-22,Nagpur,C0239,35,Female,Electronics,Power Bank,4,11925.51,0.15,40546.74
+R00971,2024-01-09,Mumbai,C0280,25,Male,Clothing,Jacket,4,1453.65,0.0,5814.59
+R00972,2023-11-03,Mumbai,C0230,25,Female,Clothing,Kurta,3,3058.46,0.2,7340.31
+R00973,2024-12-31,Nagpur,C0084,43,Female,Electronics,Headphones,4,13193.15,0.0,52772.59
+R00974,2025-11-26,Pune,C0329,40,Female,Clothing,T-Shirt,2,3113.46,0.0,6226.92
+R00975,2024-09-08,Mumbai,C0249,35,Male,Sports,Dumbbells,1,3168.48,0.05,3010.05
+R00976,2023-11-09,Nashik,C0133,41,Male,Sports,Dumbbells,1,1268.57,0.05,1205.14
+R00977,2023-12-16,Nashik,C0414,28,Male,Electronics,Wireless Mouse,3,8877.94,0.0,26633.81
+R00978,2025-02-14,Pune,C0412,37,Female,Electronics,Wireless Mouse,2,13896.15,0.15,23623.46
+R00979,2024-04-05,Nagpur,C0022,24,Male,Electronics,Wireless Mouse,2,16669.26,0.0,33338.52
+R00980,2025-07-09,Nashik,C0213,27,Female,Home & Kitchen,Mixer,4,387.76,0.2,1240.84
+R00981,2024-03-21,Mumbai,C0209,34,Male,Clothing,Jeans,1,522.43,0.1,470.18
+R00982,2024-08-24,Pune,C0370,21,Female,Electronics,Keyboard,1,403.7,0.0,403.7
+R00983,2025-08-29,Nagpur,C0179,33,Female,Sports,Skipping Rope,3,2720.37,0.05,7753.06
+R00984,2023-10-06,Nagpur,C0295,25,Female,Clothing,Kurta,3,3362.77,0.05,9583.9
+R00985,2024-07-24,Nashik,C0223,45,Female,Beauty,Moisturizer,1,2344.69,0.15,1992.99
+R00986,2023-08-14,Thane,C0249,30,Female,Sports,Football,2,788.58,0.0,1577.16
+R00987,2023-06-18,Nashik,C0288,19,Female,Electronics,Power Bank,2,16731.59,0.15,28443.7
+R00988,2024-12-10,Mumbai,C0112,35,Female,Beauty,Shampoo,1,422.57,0.0,422.57
+R00989,2024-04-07,Mumbai,C0379,47,Male,Sports,Skipping Rope,3,283.48,0.1,765.4
+R00990,2024-12-04,Mumbai,C0302,40,Female,Clothing,Jacket,2,1181.88,0.0,2363.77
+R00991,2025-03-14,Mumbai,C0087,22,Male,Home & Kitchen,Storage Box,4,2327.56,0.05,8844.73
+R00992,2024-09-18,Nagpur,C0391,47,Female,Electronics,Keyboard,4,3948.33,0.0,15793.32
+R00993,2023-10-29,Nashik,C0021,45,Female,Electronics,Keyboard,4,7063.42,0.05,26841.01
+R00994,2024-06-09,Mumbai,C0385,31,Male,Clothing,Jeans,2,3217.39,0.05,6113.03
+R00995,2024-02-19,Mumbai,C0223,32,Female,Beauty,Moisturizer,2,193.19,0.2,309.1
+R00996,2025-12-30,Nashik,C0331,30,Male,Beauty,Face Wash,1,1242.99,0.05,1180.84
+R00997,2024-05-29,Nashik,C0182,20,Female,Home & Kitchen,Mixer,2,1919.95,0.1,3455.91
+R00998,2025-11-22,Thane,C0350,48,Male,Beauty,Shampoo,3,1962.7,0.0,5888.11
+R00999,2024-06-07,Pune,C0271,61,Male,Home & Kitchen,Water Bottle,4,186.57,0.0,746.27
+R01000,2024-01-21,Thane,C0192,22,Female,Clothing,Sneakers,1,2758.14,0.1,2482.32
+R01001,2025-09-12,Mumbai,C0308,48,Female,Electronics,Wireless Mouse,3,6105.39,0.2,14652.92
+R01002,2024-07-09,Pune,C0489,36,Male,Beauty,Face Wash,1,1416.41,0.1,1274.76
+R01003,2024-06-07,Mumbai,C0285,29,Female,Clothing,Jacket,2,144.24,0.15,245.21
+R01004,2025-01-05,Thane,C0428,41,Male,Clothing,Kurta,1,1131.09,0.0,1131.09
+R01005,2023-10-10,Nashik,C0469,22,Female,Sports,Skipping Rope,1,1119.69,0.15,951.73
+R01006,2023-02-10,Pune,C0180,45,Male,Home & Kitchen,Mixer,4,3330.74,0.0,13322.96
+R01007,2023-01-15,Mumbai,C0342,32,Female,Sports,Yoga Mat,3,1360.36,0.0,4081.07
+R01008,2025-07-16,Thane,C0309,25,Female,Electronics,Smart Watch,4,2751.1,0.2,8803.51
+R01009,2023-12-20,Nagpur,C0333,30,Male,Clothing,Jacket,1,2202.75,0.15,1872.34
+R01010,2023-11-24,Nashik,C0287,44,Other,Beauty,Sunscreen,2,3447.69,0.05,6550.62
+R01011,2024-04-19,Pune,C0030,36,Female,Sports,Skipping Rope,2,3150.38,0.1,5670.69
+R01012,2025-03-23,Mumbai,C0364,32,Male,Home & Kitchen,Cookware Set,2,1112.98,0.1,2003.36
+R01013,2025-11-04,Mumbai,C0084,18,Female,Clothing,Sneakers,3,1530.6,0.0,4591.79
+R01014,2025-11-03,Thane,C0289,21,Male,Sports,Skipping Rope,1,2492.63,0.15,2118.74
+R01015,2024-01-31,Nashik,C0362,18,Male,Electronics,Wireless Mouse,3,6806.96,0.0,20420.89
+R01016,2025-09-28,Nagpur,C0159,26,Female,Clothing,Kurta,3,335.57,0.0,1006.7
+R01017,2025-11-29,Mumbai,C0101,18,Male,Beauty,Shampoo,4,844.18,0.1,3039.06
+R01018,2025-05-18,Thane,C0468,27,Female,Beauty,Face Wash,1,3471.22,0.1,3124.1
+R01019,2024-06-03,Thane,C0127,27,Female,Clothing,T-Shirt,2,1849.55,0.2,2959.29
+R01020,2023-07-10,Pune,C0456,44,Male,Sports,Football,2,1016.94,0.2,1627.1
+R01021,2024-07-22,Nagpur,C0373,22,Female,Sports,Skipping Rope,3,200.46,0.15,511.17
+R01022,2024-06-28,Nagpur,C0113,27,Female,Home & Kitchen,Water Bottle,2,1552.41,0.0,3104.82
+R01023,2024-03-06,Mumbai,C0022,25,Male,Home & Kitchen,Cookware Set,1,2072.44,0.0,2072.44
+R01024,2024-08-01,Nashik,C0187,42,Male,Home & Kitchen,Storage Box,3,731.62,0.05,2085.12
+R01025,2024-01-07,Pune,C0014,39,Female,Clothing,Kurta,2,1045.07,0.0,2090.14
+R01026,2024-08-14,Nashik,C0200,26,Female,Beauty,Shampoo,4,3038.58,0.0,12154.31
+R01027,2025-05-23,Thane,C0427,19,Female,Clothing,Sneakers,4,633.88,0.1,2281.97
+R01028,2024-04-24,Pune,C0046,37,Female,Clothing,Kurta,1,2616.06,0.05,2485.26
+R01029,2023-02-09,Nagpur,C0002,41,Male,Home & Kitchen,Bedsheet,3,2779.31,0.05,7921.04
+R01030,2024-08-15,Nashik,C0425,27,Male,Home & Kitchen,Mixer,2,1023.19,0.15,1739.43
+R01031,2025-10-06,Pune,C0368,47,Female,Sports,Cricket Bat,2,2031.17,0.0,4062.35
+R01032,2025-10-28,Pune,C0489,32,Female,Clothing,Kurta,2,2579.14,0.0,5158.29
+R01033,2025-10-28,Nagpur,C0225,18,Female,Electronics,Power Bank,3,12360.32,0.05,35226.91
+R01034,2023-08-08,Nagpur,C0112,46,Male,Sports,Football,1,1115.94,0.05,1060.14
+R01035,2023-10-08,Nashik,C0011,29,Male,Sports,Dumbbells,3,927.95,0.1,2505.48
+R01036,2024-07-02,Mumbai,C0190,32,Male,Electronics,Smart Watch,2,4491.49,0.15,7635.54
+R01037,2023-04-14,Nashik,C0261,28,Female,Electronics,Headphones,3,4127.33,0.1,11143.8
+R01038,2025-05-05,Thane,C0126,31,Female,Clothing,Jeans,4,2110.1,0.1,7596.36
+R01039,2025-06-02,Nagpur,C0311,31,Male,Clothing,Jacket,2,1660.26,0.1,2988.46
+R01040,2024-09-24,Nashik,C0403,53,Female,Clothing,Jacket,2,2791.13,0.0,5582.26
+R01041,2024-09-23,Thane,C0128,24,Female,Sports,Yoga Mat,2,2160.24,0.0,4320.48
+R01042,2023-10-13,Nashik,C0300,18,Male,Beauty,Moisturizer,3,1028.64,0.0,3085.91
+R01043,2025-01-09,Pune,C0342,34,Female,Clothing,T-Shirt,2,2496.77,0.05,4743.86
+R01044,2025-07-08,Thane,C0421,32,Male,Home & Kitchen,Storage Box,2,785.42,0.0,1570.85
+R01045,2023-02-21,Nashik,C0156,27,Female,Home & Kitchen,Water Bottle,4,2642.63,0.05,10041.98
+R01046,2023-01-19,Nagpur,C0042,25,Female,Electronics,Smart Watch,3,923.47,0.0,2770.42
+R01047,2024-05-19,Nagpur,C0228,36,Male,Electronics,Keyboard,1,17079.06,0.0,17079.06
+R01048,2023-02-02,Pune,C0354,42,Female,Clothing,Kurta,3,1127.36,0.0,3382.07
+R01049,2024-05-31,Mumbai,C0233,31,Female,Home & Kitchen,Water Bottle,3,1416.06,0.1,3823.36
+R01050,2024-10-01,Pune,C0332,24,Female,Electronics,Power Bank,4,11281.79,0.2,36101.73
+R01051,2024-07-01,Nashik,C0077,48,Male,Electronics,Smart Watch,1,6614.8,0.2,5291.84
+R01052,2023-06-04,Nagpur,C0465,30,Other,Clothing,Jacket,4,3110.78,0.0,12443.14
+R01053,2023-12-08,Nashik,C0143,32,Male,Home & Kitchen,Bedsheet,4,2977.94,0.0,11911.76
+R01054,2023-07-22,Thane,C0086,40,Female,Clothing,Jeans,1,2003.67,0.0,2003.67
+R01055,2023-10-10,Pune,C0365,43,Female,Clothing,Kurta,1,2225.24,0.0,2225.24
+R01056,2024-02-02,Nagpur,C0144,18,Female,Home & Kitchen,Cookware Set,3,3272.58,0.0,9817.73
+R01057,2024-05-05,Mumbai,C0189,18,Male,Home & Kitchen,Storage Box,1,2951.36,0.1,2656.22
+R01058,2024-01-30,Nagpur,C0356,18,Female,Clothing,Jacket,1,996.9,0.1,897.21
+R01059,2024-06-18,Mumbai,C0105,32,Male,Beauty,Face Wash,4,264.77,0.1,953.16
+R01060,2023-06-14,Nashik,C0452,31,Male,Home & Kitchen,Water Bottle,1,2955.42,0.2,2364.34
+R01061,2024-03-05,Nagpur,C0408,30,Male,Clothing,Jacket,2,2716.91,0.0,5433.82
+R01062,2025-10-31,Mumbai,C0170,24,Female,Sports,Skipping Rope,3,3040.2,0.0,9120.59
+R01063,2024-01-11,Nashik,C0201,18,Male,Clothing,T-Shirt,4,3154.33,0.0,12617.32
+R01064,2023-01-29,Pune,C0483,23,Male,Beauty,Face Wash,3,2959.49,0.05,8434.53
+R01065,2024-09-01,Pune,C0149,49,Female,Home & Kitchen,Water Bottle,3,2702.05,0.1,7295.54
+R01066,2023-12-29,Thane,C0244,31,Male,Home & Kitchen,Water Bottle,1,1516.55,0.0,1516.55
+R01067,2025-02-26,Nashik,C0401,47,Male,Beauty,Moisturizer,1,1353.14,0.05,1285.48
+R01068,2023-12-16,Nashik,C0086,31,Male,Electronics,Power Bank,4,1640.49,0.15,5577.67
+R01069,2023-01-27,Pune,C0149,40,Male,Beauty,Sunscreen,4,2537.49,0.2,8119.96
+R01070,2024-08-24,Mumbai,C0295,34,Male,Beauty,Perfume,2,2496.33,0.2,3994.12
+R01071,2023-02-07,Thane,C0315,20,Male,Clothing,Jacket,1,907.67,0.05,862.29
+R01072,2025-04-07,Mumbai,C0213,33,Female,Sports,Dumbbells,1,544.57,0.2,435.65
+R01073,2023-08-06,Nashik,C0260,42,Other,Electronics,Keyboard,1,307.51,0.0,307.51
+R01074,2025-12-07,Nashik,C0410,18,Female,Sports,Football,1,2071.75,0.0,2071.75
+R01075,2025-09-02,Pune,C0437,52,Female,Electronics,Smart Watch,1,1311.99,0.0,1311.99
+R01076,2025-12-20,Thane,C0100,45,Male,Electronics,Wireless Mouse,4,8220.34,0.2,26305.08
+R01077,2025-03-15,Mumbai,C0097,18,Male,Beauty,Face Wash,2,998.66,0.15,1697.73
+R01078,2024-10-19,Thane,C0469,35,Male,Home & Kitchen,Bedsheet,2,2579.81,0.0,5159.63
+R01079,2023-09-04,Pune,C0443,30,Male,Clothing,Jacket,2,2076.16,0.1,3737.08
+R01080,2023-08-02,Nagpur,C0325,43,Male,Sports,Yoga Mat,2,2177.69,0.05,4137.62
+R01081,2025-10-09,Nashik,C0219,42,Female,Beauty,Perfume,1,1991.91,0.0,1991.91
+R01082,2025-04-22,Thane,C0292,34,Female,Clothing,T-Shirt,2,1262.49,0.1,2272.48
+R01083,2025-10-07,Nashik,C0260,29,Female,Electronics,Headphones,3,9442.01,0.05,26909.73
+R01084,2025-08-27,Thane,C0196,56,Female,Home & Kitchen,Cookware Set,4,935.2,0.0,3740.8
+R01085,2024-09-15,Thane,C0450,51,Female,Electronics,Keyboard,2,12433.04,0.2,19892.87
+R01086,2023-08-10,Nagpur,C0447,27,Male,Clothing,Sneakers,4,1944.0,0.0,7776.01
+R01087,2025-01-20,Pune,C0112,37,Female,Home & Kitchen,Water Bottle,4,2672.99,0.05,10157.36
+R01088,2023-02-07,Nagpur,C0426,63,Male,Clothing,T-Shirt,4,2829.66,0.1,10186.78
+R01089,2023-02-20,Thane,C0470,36,Male,Sports,Yoga Mat,3,839.31,0.05,2392.03
+R01090,2023-08-10,Thane,C0199,35,Male,Electronics,Wireless Mouse,4,5509.47,0.0,22037.88
+R01091,2025-01-05,Nagpur,C0117,20,Female,Home & Kitchen,Cookware Set,1,2377.15,0.1,2139.44
+R01092,2023-09-17,Nagpur,C0392,18,Female,Electronics,Power Bank,4,14643.62,0.0,58574.47
+R01093,2024-01-06,Thane,C0218,36,Female,Sports,Dumbbells,4,670.42,0.2,2145.36
+R01094,2024-12-18,Nagpur,C0463,32,Male,Electronics,Keyboard,1,16103.19,0.0,16103.19
+R01095,2023-12-19,Nagpur,C0014,18,Female,Home & Kitchen,Bedsheet,1,3481.74,0.0,3481.74
+R01096,2025-10-30,Mumbai,C0070,43,Female,Electronics,Keyboard,1,1083.6,0.0,1083.6
+R01097,2025-05-31,Thane,C0005,50,Female,Beauty,Shampoo,3,963.31,0.1,2600.94
+R01098,2024-09-13,Thane,C0468,37,Male,Clothing,T-Shirt,1,2370.8,0.2,1896.64
+R01099,2025-12-07,Mumbai,C0448,41,Male,Beauty,Face Wash,2,3414.75,0.1,6146.56
+R01100,2023-10-20,Mumbai,C0297,61,Male,Clothing,Sneakers,2,1206.47,0.05,2292.29
+R01101,2024-04-23,Nashik,C0368,45,Female,Home & Kitchen,Cookware Set,1,3212.49,0.0,3212.49
+R01102,2023-10-01,Nagpur,C0337,41,Female,Beauty,Perfume,4,2445.94,0.0,9783.78
+R01103,2023-02-19,Pune,C0381,53,Male,Electronics,Headphones,1,4062.26,0.05,3859.15
+R01104,2025-04-03,Pune,C0159,45,Female,Electronics,Keyboard,3,17470.5,0.15,44549.78
+R01105,2023-12-21,Nagpur,C0384,41,Male,Clothing,T-Shirt,2,3061.74,0.0,6123.48
+R01106,2024-04-14,Nagpur,C0350,28,Male,Electronics,Wireless Mouse,3,15624.77,0.0,46874.31
+R01107,2023-01-14,Thane,C0086,26,Female,Beauty,Sunscreen,1,391.35,0.05,371.78
+R01108,2023-08-21,Pune,C0284,41,Female,Home & Kitchen,Cookware Set,4,2599.3,0.0,10397.21
+R01109,2024-01-01,Thane,C0007,19,Male,Clothing,Kurta,2,596.15,0.0,1192.3
+R01110,2023-02-25,Mumbai,C0338,25,Female,Sports,Cricket Bat,4,1896.05,0.1,6825.78
+R01111,2025-07-01,Nagpur,C0191,39,Female,Sports,Yoga Mat,3,1758.01,0.0,5274.02
+R01112,2024-08-29,Nashik,C0275,33,Female,Sports,Skipping Rope,1,515.63,0.05,489.85
+R01113,2023-10-26,Thane,C0195,32,Male,Clothing,Jeans,1,2947.05,0.0,2947.05
+R01114,2024-04-08,Mumbai,C0487,18,Female,Home & Kitchen,Mixer,3,700.99,0.0,2102.98
+R01115,2023-12-08,Nashik,C0210,41,Male,Clothing,Jacket,1,1633.26,0.1,1469.93
+R01116,2023-03-08,Thane,C0085,35,Other,Home & Kitchen,Water Bottle,3,2809.65,0.05,8007.51
+R01117,2025-01-12,Mumbai,C0342,24,Male,Beauty,Sunscreen,2,2528.51,0.15,4298.46
+R01118,2025-01-15,Thane,C0472,32,Female,Home & Kitchen,Mixer,3,420.18,0.15,1071.45
+R01119,2025-10-11,Nagpur,C0074,43,Female,Clothing,Sneakers,1,2336.65,0.2,1869.32
+R01120,2024-01-11,Pune,C0013,40,Male,Home & Kitchen,Bedsheet,4,2122.3,0.0,8489.22
+R01121,2024-05-10,Nashik,C0094,34,Male,Home & Kitchen,Storage Box,2,2819.31,0.2,4510.89
+R01122,2023-07-08,Mumbai,C0217,23,Female,Beauty,Shampoo,2,3039.37,0.0,6078.74
+R01123,2024-11-11,Mumbai,C0252,23,Male,Electronics,Power Bank,3,2880.12,0.2,6912.3
+R01124,2023-08-05,Nashik,C0328,31,Male,Electronics,Headphones,4,9993.04,0.15,33976.34
+R01125,2024-08-29,Pune,C0379,36,Male,Beauty,Shampoo,1,1820.59,0.05,1729.56
+R01126,2024-01-31,Nashik,C0397,41,Female,Clothing,Jeans,4,1076.61,0.0,4306.42
+R01127,2024-05-14,Mumbai,C0189,23,Female,Clothing,Jacket,4,2915.11,0.05,11077.41
+R01128,2025-04-27,Nashik,C0466,41,Male,Beauty,Sunscreen,4,2515.63,0.0,10062.52
+R01129,2025-09-09,Mumbai,C0182,51,Male,Sports,Cricket Bat,1,3210.43,0.05,3049.91
+R01130,2023-01-07,Pune,C0285,29,Male,Electronics,Smart Watch,4,12307.31,0.0,49229.25
+R01131,2024-10-20,Nashik,C0287,18,Female,Sports,Dumbbells,2,1812.14,0.2,2899.42
+R01132,2024-03-07,Pune,C0183,27,Male,Home & Kitchen,Water Bottle,4,477.17,0.1,1717.83
+R01133,2025-03-17,Nagpur,C0365,32,Male,Clothing,Sneakers,1,2468.63,0.1,2221.76
+R01134,2023-10-17,Nagpur,C0056,25,Male,Home & Kitchen,Bedsheet,1,2618.62,0.0,2618.62
+R01135,2023-09-30,Mumbai,C0423,33,Female,Electronics,Smart Watch,3,5757.31,0.2,13817.53
+R01136,2024-01-10,Pune,C0325,27,Male,Home & Kitchen,Storage Box,3,2356.33,0.1,6362.09
+R01137,2023-10-06,Thane,C0455,36,Female,Beauty,Shampoo,2,2611.13,0.0,5222.27
+R01138,2025-08-15,Thane,C0450,53,Female,Clothing,Jacket,1,1524.4,0.0,1524.4
+R01139,2025-10-01,Nagpur,C0221,36,Male,Beauty,Sunscreen,3,2832.48,0.0,8497.43
+R01140,2025-11-07,Mumbai,C0181,35,Male,Home & Kitchen,Water Bottle,1,650.03,0.05,617.53
+R01141,2023-12-03,Mumbai,C0482,55,Female,Electronics,Keyboard,2,7966.8,0.05,15136.92
+R01142,2024-11-28,Nagpur,C0331,51,Female,Home & Kitchen,Bedsheet,1,380.22,0.1,342.2
+R01143,2025-06-28,Mumbai,C0231,39,Male,Clothing,Kurta,4,1130.48,0.2,3617.53
+R01144,2024-12-26,Thane,C0322,29,Female,Clothing,Sneakers,1,642.26,0.1,578.03
+R01145,2025-07-31,Thane,C0043,33,Male,Electronics,Wireless Mouse,2,3327.99,0.1,5990.39
+R01146,2025-10-22,Thane,C0453,32,Female,Home & Kitchen,Mixer,1,286.59,0.0,286.59
+R01147,2023-10-07,Mumbai,C0036,33,Male,Sports,Cricket Bat,2,2273.41,0.0,4546.82
+R01148,2024-06-08,Pune,C0029,26,Female,Clothing,Kurta,2,1081.89,0.2,1731.03
+R01149,2023-07-29,Pune,C0151,33,Male,Clothing,Jeans,1,1675.71,0.1,1508.14
+R01150,2023-12-19,Thane,C0246,42,Female,Sports,Skipping Rope,4,822.95,0.0,3291.78
+R01151,2023-02-11,Nagpur,C0246,30,Female,Clothing,Jacket,4,3242.03,0.0,12968.12
+R01152,2024-12-19,Thane,C0493,19,Male,Clothing,Jacket,3,346.42,0.0,1039.26
+R01153,2024-05-12,Thane,C0094,40,Male,Electronics,Wireless Mouse,1,14005.1,0.1,12604.59
+R01154,2023-05-29,Thane,C0129,56,Female,Home & Kitchen,Water Bottle,4,550.72,0.1,1982.58
+R01155,2023-07-02,Mumbai,C0292,34,Female,Beauty,Face Wash,1,239.41,0.1,215.47
+R01156,2024-06-20,Nashik,C0106,39,Female,Electronics,Keyboard,2,5082.09,0.05,9655.98
+R01157,2025-02-04,Mumbai,C0308,42,Female,Clothing,Jeans,3,239.85,0.0,719.55
+R01158,2025-02-26,Nashik,C0029,18,Female,Electronics,Headphones,4,627.45,0.0,2509.8
+R01159,2023-04-10,Thane,C0221,44,Male,Electronics,Keyboard,4,13550.04,0.05,51490.15
+R01160,2025-10-10,Nashik,C0190,33,Female,Sports,Football,2,874.94,0.05,1662.38
+R01161,2025-03-25,Pune,C0203,40,Male,Beauty,Sunscreen,4,2773.17,0.1,9983.4
+R01162,2023-01-10,Thane,C0429,56,Male,Home & Kitchen,Water Bottle,1,1477.01,0.1,1329.31
+R01163,2023-01-04,Thane,C0440,50,Female,Home & Kitchen,Water Bottle,4,2922.2,0.0,11688.78
+R01164,2023-09-18,Nagpur,C0135,30,Female,Clothing,Jacket,1,2132.92,0.0,2132.92
+R01165,2023-06-16,Nagpur,C0476,28,Male,Clothing,Kurta,4,2029.93,0.0,8119.72
+R01166,2023-04-23,Mumbai,C0400,34,Male,Sports,Cricket Bat,3,727.11,0.05,2072.26
+R01167,2023-11-27,Nagpur,C0069,18,Female,Electronics,Smart Watch,3,4651.85,0.1,12559.99
+R01168,2023-09-11,Mumbai,C0166,23,Male,Home & Kitchen,Mixer,3,3112.55,0.15,7937.01
+R01169,2024-08-31,Thane,C0081,18,Female,Home & Kitchen,Water Bottle,3,578.51,0.0,1735.53
+R01170,2023-07-14,Mumbai,C0395,39,Male,Clothing,Kurta,1,1978.45,0.0,1978.45
+R01171,2023-10-15,Nashik,C0177,46,Other,Sports,Skipping Rope,2,3373.55,0.2,5397.67
+R01172,2023-12-09,Thane,C0321,28,Male,Sports,Cricket Bat,4,1418.56,0.0,5674.25
+R01173,2025-04-04,Nagpur,C0009,34,Male,Sports,Football,3,723.76,0.2,1737.04
+R01174,2023-03-12,Pune,C0366,20,Female,Home & Kitchen,Bedsheet,1,395.84,0.1,356.26
+R01175,2025-10-24,Mumbai,C0010,26,Female,Beauty,Face Wash,2,2144.89,0.1,3860.79
+R01176,2024-10-15,Pune,C0068,27,Other,Beauty,Moisturizer,3,1441.44,0.0,4324.33
+R01177,2025-03-13,Nagpur,C0281,31,Male,Home & Kitchen,Bedsheet,1,975.87,0.0,975.87
+R01178,2023-08-23,Nagpur,C0204,18,Female,Clothing,Sneakers,4,1718.67,0.0,6874.68
+R01179,2024-05-29,Mumbai,C0406,40,Male,Home & Kitchen,Bedsheet,2,2736.12,0.0,5472.23
+R01180,2023-11-30,Mumbai,C0013,34,Male,Sports,Yoga Mat,3,3288.22,0.1,8878.2
+R01181,2023-06-09,Thane,C0041,30,Male,Electronics,Keyboard,4,793.68,0.1,2857.25
+R01182,2025-02-12,Nagpur,C0160,36,Female,Beauty,Moisturizer,1,927.45,0.0,927.45
+R01183,2025-08-12,Pune,C0456,32,Male,Electronics,Wireless Mouse,3,17065.44,0.0,51196.31
+R01184,2024-03-21,Thane,C0203,18,Female,Beauty,Perfume,2,1812.44,0.1,3262.39
+R01185,2025-05-07,Nagpur,C0334,40,Female,Clothing,Jacket,1,2646.1,0.0,2646.1
+R01186,2025-03-29,Nagpur,C0190,47,Female,Electronics,Wireless Mouse,2,13514.86,0.2,21623.77
+R01187,2025-02-10,Nagpur,C0471,38,Female,Home & Kitchen,Cookware Set,3,2856.21,0.2,6854.91
+R01188,2023-08-27,Pune,C0383,41,Female,Electronics,Keyboard,2,2241.76,0.0,4483.52
+R01189,2025-08-14,Nashik,C0003,42,Male,Beauty,Shampoo,2,653.68,0.0,1307.37
+R01190,2024-07-02,Nashik,C0002,25,Female,Clothing,T-Shirt,4,2395.3,0.1,8623.08
+R01191,2024-11-29,Nashik,C0470,33,Male,Clothing,Kurta,2,1366.05,0.0,2732.11
+R01192,2024-07-07,Nagpur,C0029,26,Male,Clothing,Kurta,4,1438.81,0.15,4891.96
+R01193,2023-05-23,Thane,C0429,38,Male,Electronics,Headphones,3,11308.21,0.05,32228.41
+R01194,2024-09-15,Mumbai,C0016,18,Male,Home & Kitchen,Storage Box,4,1069.71,0.2,3423.06
+R01195,2023-05-07,Pune,C0061,38,Female,Sports,Dumbbells,4,1567.3,0.2,5015.35
+R01196,2025-07-04,Nashik,C0015,30,Male,Clothing,T-Shirt,4,951.67,0.05,3616.36
+R01197,2024-12-25,Thane,C0425,47,Male,Beauty,Face Wash,4,228.95,0.05,870.02
+R01198,2025-01-19,Thane,C0356,46,Male,Sports,Yoga Mat,2,2319.15,0.0,4638.29
+R01199,2025-08-13,Nashik,C0107,54,Male,Clothing,Sneakers,2,2563.17,0.05,4870.01
+R01200,2025-04-13,Mumbai,C0444,18,Female,Beauty,Perfume,1,3221.53,0.0,3221.53
+R01201,2023-12-11,Pune,C0108,36,Male,Clothing,Jacket,4,270.1,0.0,1080.38
+R01202,2023-06-02,Nashik,C0497,21,Female,Clothing,Kurta,3,1015.05,0.0,3045.16
+R01203,2024-12-25,Thane,C0262,22,Male,Electronics,Headphones,3,15076.5,0.15,38445.07
+R01204,2024-11-28,Mumbai,C0394,50,Male,Sports,Yoga Mat,1,3218.45,0.05,3057.52
+R01205,2023-12-13,Thane,C0035,21,Male,Home & Kitchen,Mixer,3,1293.09,0.0,3879.28
+R01206,2023-12-19,Thane,C0016,56,Female,Home & Kitchen,Mixer,3,2886.59,0.1,7793.79
+R01207,2025-10-16,Pune,C0274,50,Female,Clothing,Jeans,4,203.02,0.0,812.07
+R01208,2023-10-19,Nagpur,C0112,25,Male,Beauty,Face Wash,3,1950.31,0.0,5850.92
+R01209,2023-04-02,Nashik,C0493,53,Female,Home & Kitchen,Cookware Set,1,3398.99,0.0,3398.99
+R01210,2024-07-23,Pune,C0406,41,Male,Clothing,Jeans,3,801.14,0.05,2283.24
+R01211,2025-09-22,Nashik,C0074,57,Male,Sports,Dumbbells,4,1585.78,0.15,5391.66
+R01212,2023-06-20,Nagpur,C0175,28,Male,Home & Kitchen,Storage Box,3,3364.87,0.15,8580.42
+R01213,2023-06-07,Pune,C0022,32,Male,Sports,Skipping Rope,2,2315.54,0.0,4631.07
+R01214,2025-03-14,Thane,C0158,37,Male,Clothing,T-Shirt,3,1796.45,0.1,4850.42
+R01215,2025-10-28,Thane,C0232,43,Female,Clothing,T-Shirt,1,288.47,0.1,259.62
+R01216,2023-09-19,Mumbai,C0487,48,Female,Clothing,T-Shirt,2,1303.42,0.05,2476.5
+R01217,2025-03-10,Pune,C0436,53,Female,Sports,Cricket Bat,2,1497.41,0.0,2994.82
+R01218,2025-08-06,Nagpur,C0082,43,Female,Home & Kitchen,Storage Box,3,2189.21,0.0,6567.63
+R01219,2025-03-01,Mumbai,C0057,19,Female,Electronics,Headphones,2,16261.55,0.2,26018.49
+R01220,2024-06-17,Thane,C0492,30,Female,Home & Kitchen,Bedsheet,4,457.42,0.0,1829.67
+R01221,2023-09-07,Thane,C0059,21,Male,Sports,Football,2,2347.73,0.05,4460.69
+R01222,2023-11-17,Pune,C0147,18,Female,Home & Kitchen,Water Bottle,2,2031.04,0.0,4062.07
+R01223,2025-03-20,Pune,C0485,21,Female,Electronics,Keyboard,2,671.16,0.15,1140.97
+R01224,2024-11-16,Nashik,C0055,18,Male,Clothing,Jeans,1,1407.14,0.0,1407.14
+R01225,2023-05-03,Thane,C0442,47,Other,Beauty,Face Wash,1,668.18,0.2,534.54
+R01226,2023-12-25,Thane,C0391,29,Male,Clothing,T-Shirt,3,3490.86,0.1,9425.33
+R01227,2023-10-18,Nagpur,C0172,27,Male,Electronics,Headphones,4,2219.94,0.0,8879.75
+R01228,2024-01-30,Thane,C0127,26,Female,Home & Kitchen,Mixer,4,1788.49,0.0,7153.96
+R01229,2025-11-20,Thane,C0006,46,Female,Home & Kitchen,Cookware Set,2,2920.72,0.0,5841.44
+R01230,2024-01-11,Pune,C0196,47,Female,Beauty,Perfume,4,1942.72,0.15,6605.26
+R01231,2024-10-24,Nagpur,C0109,38,Male,Sports,Cricket Bat,1,629.68,0.1,566.71
+R01232,2024-05-29,Mumbai,C0311,55,Female,Beauty,Sunscreen,4,2678.17,0.15,9105.78
+R01233,2025-02-10,Pune,C0115,45,Female,Electronics,Power Bank,2,16676.66,0.2,26682.65
+R01234,2025-12-22,Nagpur,C0203,18,Female,Clothing,T-Shirt,1,3069.17,0.05,2915.71
+R01235,2023-07-20,Mumbai,C0383,28,Male,Clothing,T-Shirt,1,660.49,0.0,660.49
+R01236,2023-04-22,Nagpur,C0285,27,Male,Sports,Yoga Mat,3,1365.21,0.0,4095.64
+R01237,2024-04-16,Pune,C0336,18,Male,Clothing,T-Shirt,3,2291.44,0.0,6874.31
+R01238,2024-09-05,Nagpur,C0389,39,Male,Clothing,Sneakers,3,3117.78,0.0,9353.34
+R01239,2023-05-20,Thane,C0234,35,Female,Beauty,Face Wash,2,1707.95,0.05,3245.1
+R01240,2024-07-23,Mumbai,C0307,19,Male,Electronics,Keyboard,1,992.07,0.0,992.07
+R01241,2024-02-15,Nashik,C0424,26,Male,Beauty,Shampoo,1,1174.71,0.0,1174.71
+R01242,2023-01-05,Nagpur,C0350,35,Male,Beauty,Moisturizer,1,1470.76,0.15,1250.15
+R01243,2025-03-15,Thane,C0391,32,Female,Beauty,Face Wash,3,2438.9,0.0,7316.71
+R01244,2025-12-12,Nashik,C0257,40,Female,Home & Kitchen,Bedsheet,3,1630.77,0.1,4403.08
+R01245,2023-02-03,Thane,C0490,22,Male,Clothing,Kurta,4,2725.46,0.15,9266.57
+R01246,2023-04-03,Mumbai,C0168,25,Female,Beauty,Face Wash,4,3495.79,0.0,13983.15
+R01247,2023-05-23,Nagpur,C0435,29,Male,Clothing,T-Shirt,2,1736.74,0.05,3299.8
+R01248,2025-08-28,Mumbai,C0106,36,Male,Beauty,Moisturizer,1,2975.59,0.05,2826.81
+R01249,2023-07-10,Thane,C0319,45,Male,Home & Kitchen,Water Bottle,1,2377.68,0.1,2139.91
+R01250,2024-12-26,Pune,C0351,28,Male,Home & Kitchen,Water Bottle,2,1776.13,0.0,3552.27
+R01251,2025-09-07,Nagpur,C0403,52,Female,Clothing,Kurta,3,3027.48,0.05,8628.32
+R01252,2024-03-15,Nashik,C0102,53,Female,Beauty,Shampoo,3,235.89,0.05,672.27
+R01253,2023-11-08,Thane,C0358,33,Female,Beauty,Shampoo,1,2938.46,0.05,2791.54
+R01254,2023-08-14,Pune,C0259,35,Male,Home & Kitchen,Water Bottle,2,1064.45,0.1,1916.01
+R01255,2024-08-28,Pune,C0072,25,Male,Home & Kitchen,Mixer,2,2522.75,0.0,5045.5
+R01256,2024-08-17,Nashik,C0334,18,Male,Home & Kitchen,Cookware Set,1,967.02,0.15,821.97
+R01257,2023-04-15,Nashik,C0173,25,Female,Electronics,Keyboard,4,17524.89,0.15,59584.63
+R01258,2023-01-28,Nagpur,C0279,48,Female,Clothing,T-Shirt,1,800.44,0.1,720.39
+R01259,2024-10-11,Mumbai,C0361,20,Female,Home & Kitchen,Cookware Set,4,1353.25,0.2,4330.41
+R01260,2024-08-22,Mumbai,C0320,18,Male,Beauty,Shampoo,2,1329.23,0.2,2126.77
+R01261,2024-10-21,Nagpur,C0215,33,Male,Clothing,Kurta,1,3177.8,0.0,3177.8
+R01262,2025-11-02,Thane,C0489,18,Female,Sports,Cricket Bat,3,379.83,0.0,1139.5
+R01263,2024-03-29,Pune,C0228,35,Male,Beauty,Moisturizer,1,2078.19,0.1,1870.37
+R01264,2024-09-16,Mumbai,C0404,18,Male,Electronics,Keyboard,3,7937.23,0.0,23811.69
+R01265,2024-05-25,Pune,C0423,32,Female,Sports,Yoga Mat,2,584.7,0.15,994.0
+R01266,2024-11-18,Nashik,C0408,29,Male,Electronics,Smart Watch,3,9234.97,0.0,27704.9
+R01267,2023-04-29,Nashik,C0231,36,Male,Home & Kitchen,Cookware Set,2,3220.53,0.0,6441.05
+R01268,2025-07-27,Nashik,C0262,28,Other,Electronics,Headphones,3,17177.76,0.05,48956.63
+R01269,2023-01-30,Nashik,C0121,27,Male,Clothing,Jacket,2,619.36,0.15,1052.92
+R01270,2023-05-06,Mumbai,C0261,29,Female,Home & Kitchen,Mixer,1,1348.17,0.1,1213.35
+R01271,2024-06-13,Thane,C0224,32,Female,Home & Kitchen,Water Bottle,2,2327.9,0.05,4423.01
+R01272,2023-09-27,Pune,C0360,35,Female,Beauty,Moisturizer,1,2332.03,0.0,2332.03
+R01273,2025-03-26,Mumbai,C0112,30,Male,Home & Kitchen,Mixer,2,368.71,0.1,663.68
+R01274,2023-03-11,Nagpur,C0387,26,Male,Electronics,Keyboard,4,5970.88,0.05,22689.36
+R01275,2025-12-29,Thane,C0115,38,Male,Beauty,Face Wash,2,1787.37,0.05,3396.01
+R01276,2023-07-18,Nagpur,C0197,37,Male,Clothing,Kurta,3,779.93,0.1,2105.81
+R01277,2025-06-26,Nagpur,C0119,33,Male,Sports,Yoga Mat,3,1358.45,0.2,3260.29
+R01278,2025-01-30,Mumbai,C0298,23,Female,Home & Kitchen,Bedsheet,1,154.38,0.0,154.38
+R01279,2025-10-06,Thane,C0470,41,Male,Electronics,Power Bank,4,14157.17,0.1,50965.8
+R01280,2023-09-04,Thane,C0161,38,Male,Clothing,Jeans,4,3394.19,0.0,13576.75
+R01281,2023-12-29,Thane,C0497,41,Female,Electronics,Power Bank,4,2756.66,0.15,9372.66
+R01282,2023-04-21,Mumbai,C0425,25,Male,Sports,Football,2,796.7,0.05,1513.72
+R01283,2025-09-01,Mumbai,C0319,23,Female,Electronics,Smart Watch,2,16771.37,0.0,33542.75
+R01284,2024-01-31,Nagpur,C0498,18,Female,Beauty,Sunscreen,2,2623.6,0.2,4197.77
+R01285,2024-02-18,Nagpur,C0279,27,Male,Sports,Skipping Rope,3,1926.18,0.0,5778.54
+R01286,2023-04-30,Nagpur,C0479,41,Female,Home & Kitchen,Cookware Set,3,2057.79,0.0,6173.38
+R01287,2025-09-17,Nagpur,C0029,35,Male,Electronics,Headphones,3,1851.22,0.0,5553.67
+R01288,2024-05-05,Pune,C0213,41,Male,Electronics,Keyboard,3,6982.83,0.05,19901.06
+R01289,2023-03-16,Nagpur,C0161,29,Female,Electronics,Wireless Mouse,1,5144.19,0.0,5144.19
+R01290,2023-05-20,Mumbai,C0430,39,Male,Beauty,Sunscreen,4,2868.73,0.0,11474.91
+R01291,2024-04-21,Mumbai,C0031,18,Female,Electronics,Power Bank,3,15254.6,0.0,45763.8
+R01292,2025-03-10,Pune,C0126,18,Male,Sports,Yoga Mat,2,2839.88,0.0,5679.76
+R01293,2024-01-22,Nagpur,C0319,32,Female,Sports,Football,4,715.63,0.0,2862.52
+R01294,2024-10-07,Mumbai,C0289,18,Male,Electronics,Keyboard,1,9261.09,0.0,9261.09
+R01295,2025-12-20,Nagpur,C0120,39,Male,Beauty,Shampoo,4,2952.53,0.0,11810.1
+R01296,2025-11-13,Mumbai,C0263,36,Male,Sports,Dumbbells,2,1601.85,0.1,2883.33
+R01297,2025-07-30,Thane,C0030,32,Female,Clothing,T-Shirt,1,1106.77,0.05,1051.43
+R01298,2024-08-04,Mumbai,C0361,27,Female,Clothing,Sneakers,3,1383.87,0.1,3736.46
+R01299,2024-02-04,Thane,C0204,46,Female,Beauty,Sunscreen,1,2463.47,0.15,2093.95
+R01300,2023-07-18,Nashik,C0188,18,Male,Home & Kitchen,Cookware Set,3,2277.94,0.0,6833.83
+R01301,2024-03-01,Mumbai,C0107,18,Female,Sports,Dumbbells,2,271.94,0.0,543.89
+R01302,2024-10-27,Mumbai,C0345,44,Female,Electronics,Wireless Mouse,2,1017.09,0.1,1830.77
+R01303,2023-03-04,Mumbai,C0395,22,Male,Electronics,Power Bank,1,8017.69,0.1,7215.92
+R01304,2023-12-07,Thane,C0003,39,Male,Clothing,Kurta,3,709.75,0.0,2129.24
+R01305,2024-10-14,Nashik,C0234,51,Male,Sports,Dumbbells,3,1636.76,0.0,4910.29
+R01306,2023-02-20,Thane,C0355,50,Male,Sports,Cricket Bat,2,2804.24,0.0,5608.48
+R01307,2025-11-11,Nashik,C0233,32,Female,Beauty,Shampoo,2,2994.83,0.2,4791.72
+R01308,2024-10-13,Nashik,C0195,36,Female,Electronics,Smart Watch,1,10022.61,0.15,8519.22
+R01309,2024-02-28,Pune,C0266,32,Male,Electronics,Headphones,3,2975.64,0.0,8926.91
+R01310,2023-04-15,Pune,C0030,35,Male,Home & Kitchen,Cookware Set,3,637.6,0.05,1817.17
+R01311,2024-04-08,Thane,C0407,39,Female,Electronics,Smart Watch,2,3116.14,0.15,5297.43
+R01312,2023-02-18,Nashik,C0088,21,Female,Beauty,Moisturizer,3,2920.0,0.15,7446.0
+R01313,2023-11-03,Nagpur,C0385,42,Female,Electronics,Headphones,3,13507.48,0.1,36470.18
+R01314,2023-02-12,Nagpur,C0413,33,Female,Sports,Yoga Mat,3,3154.1,0.05,8989.18
+R01315,2024-08-14,Pune,C0446,44,Male,Beauty,Shampoo,1,803.1,0.1,722.79
+R01316,2024-07-03,Pune,C0054,27,Male,Home & Kitchen,Mixer,3,1197.77,0.15,3054.32
+R01317,2024-09-29,Pune,C0177,34,Female,Sports,Football,2,2027.21,0.0,4054.42
+R01318,2023-04-29,Mumbai,C0486,40,Male,Sports,Cricket Bat,1,257.74,0.0,257.74
+R01319,2025-03-10,Mumbai,C0038,44,Male,Electronics,Power Bank,4,12301.42,0.05,46745.41
+R01320,2023-08-13,Thane,C0452,36,Female,Sports,Yoga Mat,2,2714.0,0.1,4885.2
+R01321,2025-05-31,Mumbai,C0010,20,Female,Beauty,Moisturizer,1,2888.04,0.0,2888.04
+R01322,2024-11-22,Thane,C0239,48,Male,Home & Kitchen,Storage Box,1,1764.27,0.1,1587.85
+R01323,2023-07-31,Nashik,C0057,47,Female,Electronics,Power Bank,1,8190.94,0.0,8190.94
+R01324,2025-12-05,Nagpur,C0362,18,Male,Electronics,Keyboard,1,3356.81,0.05,3188.97
+R01325,2025-01-02,Mumbai,C0033,20,Male,Sports,Yoga Mat,4,2518.06,0.15,8561.42
+R01326,2023-04-26,Thane,C0480,31,Other,Electronics,Keyboard,2,10831.16,0.1,19496.08
+R01327,2024-11-06,Pune,C0246,53,Female,Beauty,Perfume,2,1291.83,0.0,2583.66
+R01328,2023-06-03,Mumbai,C0361,20,Female,Clothing,Sneakers,2,1382.13,0.05,2626.04
+R01329,2023-08-23,Mumbai,C0140,28,Female,Electronics,Power Bank,2,7214.82,0.2,11543.72
+R01330,2023-07-18,Nagpur,C0052,32,Female,Clothing,Jacket,3,666.51,0.2,1599.63
+R01331,2025-12-21,Mumbai,C0032,36,Male,Beauty,Shampoo,3,1082.46,0.0,3247.37
+R01332,2025-12-27,Nashik,C0289,31,Female,Electronics,Wireless Mouse,1,15845.15,0.1,14260.63
+R01333,2023-12-07,Nagpur,C0353,38,Other,Beauty,Shampoo,3,3150.48,0.1,8506.3
+R01334,2024-07-26,Thane,C0319,18,Male,Home & Kitchen,Storage Box,1,1242.63,0.05,1180.5
+R01335,2023-12-26,Mumbai,C0405,40,Female,Sports,Cricket Bat,3,2453.21,0.0,7359.64
+R01336,2025-07-08,Mumbai,C0243,32,Male,Electronics,Power Bank,1,17495.34,0.15,14871.04
+R01337,2025-11-08,Pune,C0149,43,Male,Electronics,Smart Watch,1,17287.8,0.0,17287.8
+R01338,2023-04-26,Pune,C0279,40,Male,Home & Kitchen,Bedsheet,4,691.89,0.1,2490.79
+R01339,2024-09-09,Pune,C0065,48,Male,Beauty,Face Wash,4,567.15,0.2,1814.89
+R01340,2024-12-19,Thane,C0052,39,Female,Beauty,Sunscreen,3,1799.69,0.1,4859.17
+R01341,2023-07-09,Mumbai,C0197,18,Male,Home & Kitchen,Mixer,4,3400.06,0.0,13600.25
+R01342,2023-09-12,Thane,C0164,20,Male,Sports,Football,4,2322.86,0.0,9291.45
+R01343,2023-07-08,Pune,C0219,22,Female,Sports,Skipping Rope,2,1222.32,0.15,2077.94
+R01344,2023-01-12,Nashik,C0113,39,Female,Clothing,Kurta,4,1175.81,0.0,4703.24
+R01345,2023-12-25,Mumbai,C0142,37,Female,Electronics,Wireless Mouse,2,17110.07,0.0,34220.14
+R01346,2024-02-24,Pune,C0368,27,Male,Sports,Football,1,2002.53,0.0,2002.53
+R01347,2024-04-24,Nagpur,C0336,18,Female,Clothing,Kurta,2,1206.86,0.0,2413.73
+R01348,2024-07-21,Thane,C0449,38,Female,Sports,Football,1,2404.76,0.05,2284.53
+R01349,2023-11-16,Nashik,C0454,54,Female,Clothing,T-Shirt,2,2792.15,0.0,5584.3
+R01350,2025-03-26,Nagpur,C0454,34,Male,Electronics,Wireless Mouse,3,2073.33,0.2,4976.0
+R01351,2024-05-22,Pune,C0121,35,Male,Sports,Skipping Rope,4,3119.36,0.0,12477.46
+R01352,2023-08-29,Pune,C0305,22,Female,Home & Kitchen,Bedsheet,1,2353.96,0.15,2000.87
+R01353,2025-07-25,Nashik,C0269,32,Female,Electronics,Headphones,3,6365.69,0.0,19097.07
+R01354,2023-08-29,Pune,C0050,25,Female,Sports,Football,1,121.52,0.15,103.29
+R01355,2024-04-14,Thane,C0320,31,Male,Home & Kitchen,Water Bottle,4,1543.82,0.05,5866.52
+R01356,2025-02-07,Nashik,C0209,18,Female,Home & Kitchen,Mixer,3,1331.72,0.0,3995.16
+R01357,2025-08-06,Thane,C0023,19,Male,Home & Kitchen,Mixer,1,120.04,0.0,120.04
+R01358,2025-02-03,Nagpur,C0370,41,Male,Beauty,Moisturizer,3,2619.81,0.1,7073.5
+R01359,2024-10-27,Thane,C0442,51,Male,Electronics,Wireless Mouse,4,6124.53,0.0,24498.14
+R01360,2025-05-05,Pune,C0002,43,Female,Clothing,Kurta,4,1475.64,0.0,5902.54
+R01361,2023-09-29,Mumbai,C0314,18,Male,Clothing,Jeans,4,1434.65,0.0,5738.59
+R01362,2025-10-16,Mumbai,C0445,36,Female,Beauty,Face Wash,4,2457.55,0.0,9830.21
+R01363,2023-09-29,Nagpur,C0419,27,Male,Clothing,Jacket,1,344.73,0.0,344.73
+R01364,2023-11-26,Pune,C0426,40,Male,Clothing,T-Shirt,2,874.57,0.1,1574.22
+R01365,2025-07-12,Thane,C0416,23,Female,Clothing,Kurta,1,1705.67,0.0,1705.67
+R01366,2025-12-13,Pune,C0446,45,Male,Home & Kitchen,Cookware Set,4,794.39,0.0,3177.58
+R01367,2023-07-27,Thane,C0409,33,Female,Home & Kitchen,Storage Box,1,2979.45,0.0,2979.45
+R01368,2023-03-09,Pune,C0287,39,Male,Home & Kitchen,Bedsheet,3,3457.32,0.0,10371.95
+R01369,2024-03-16,Nashik,C0091,25,Male,Home & Kitchen,Water Bottle,1,535.79,0.1,482.21
+R01370,2023-05-25,Pune,C0174,21,Other,Electronics,Keyboard,2,12865.03,0.15,21870.56
+R01371,2023-05-29,Nashik,C0175,31,Male,Sports,Cricket Bat,4,876.99,0.05,3332.57
+R01372,2023-08-27,Mumbai,C0423,23,Female,Electronics,Power Bank,1,16011.45,0.0,16011.45
+R01373,2025-02-02,Thane,C0135,45,Male,Electronics,Keyboard,3,16742.41,0.0,50227.23
+R01374,2025-02-23,Nashik,C0273,37,Male,Beauty,Sunscreen,4,1443.57,0.15,4908.15
+R01375,2023-02-02,Nashik,C0116,22,Female,Clothing,Jacket,2,2013.39,0.1,3624.1
+R01376,2024-05-31,Nashik,C0271,38,Male,Home & Kitchen,Water Bottle,2,2517.91,0.15,4280.45
+R01377,2025-07-22,Thane,C0029,18,Female,Home & Kitchen,Mixer,4,1590.54,0.05,6044.04
+R01378,2025-12-17,Thane,C0283,42,Female,Electronics,Smart Watch,1,13107.67,0.1,11796.91
+R01379,2024-02-11,Thane,C0210,36,Male,Home & Kitchen,Cookware Set,2,193.67,0.15,329.24
+R01380,2025-04-15,Nagpur,C0467,62,Female,Clothing,T-Shirt,3,773.22,0.1,2087.68
+R01381,2024-10-17,Mumbai,C0351,36,Female,Home & Kitchen,Bedsheet,1,1460.18,0.15,1241.16
+R01382,2025-05-31,Mumbai,C0392,33,Male,Sports,Skipping Rope,1,829.55,0.0,829.55
+R01383,2024-06-25,Mumbai,C0159,31,Male,Home & Kitchen,Water Bottle,4,559.22,0.05,2125.03
+R01384,2023-12-06,Thane,C0094,18,Female,Sports,Skipping Rope,2,2571.37,0.0,5142.74
+R01385,2023-02-25,Mumbai,C0456,45,Male,Clothing,Jacket,2,2772.42,0.05,5267.61
+R01386,2024-10-30,Pune,C0116,29,Male,Electronics,Smart Watch,3,5464.31,0.2,13114.35
+R01387,2023-09-16,Pune,C0474,43,Female,Sports,Skipping Rope,3,3463.97,0.1,9352.71
+R01388,2024-08-19,Thane,C0448,53,Female,Electronics,Power Bank,4,5056.22,0.05,19213.62
+R01389,2023-12-21,Nashik,C0383,18,Male,Electronics,Power Bank,4,3264.68,0.0,13058.72
+R01390,2024-11-16,Mumbai,C0192,35,Male,Sports,Football,3,967.92,0.15,2468.2
+R01391,2025-10-31,Nashik,C0138,34,Female,Clothing,T-Shirt,2,2713.63,0.15,4613.17
+R01392,2024-03-11,Pune,C0026,36,Female,Electronics,Keyboard,2,16146.19,0.2,25833.9
+R01393,2024-03-11,Mumbai,C0121,31,Male,Home & Kitchen,Water Bottle,1,354.59,0.2,283.68
+R01394,2024-11-27,Pune,C0173,41,Female,Clothing,Kurta,2,3163.5,0.15,5377.95
+R01395,2023-09-12,Mumbai,C0424,32,Female,Home & Kitchen,Water Bottle,3,698.11,0.1,1884.9
+R01396,2025-04-28,Nashik,C0392,38,Female,Beauty,Moisturizer,3,2763.64,0.05,7876.37
+R01397,2023-08-30,Mumbai,C0227,29,Female,Clothing,T-Shirt,3,2328.72,0.05,6636.85
+R01398,2025-11-08,Thane,C0482,31,Male,Sports,Football,3,3148.82,0.05,8974.15
+R01399,2025-09-11,Mumbai,C0124,35,Male,Electronics,Power Bank,4,6301.99,0.1,22687.18
+R01400,2023-06-21,Pune,C0237,31,Male,Clothing,T-Shirt,3,3354.18,0.15,8553.16
+R01401,2025-06-10,Nashik,C0275,41,Male,Beauty,Face Wash,2,1452.03,0.05,2758.87
+R01402,2024-08-06,Pune,C0198,18,Female,Sports,Yoga Mat,1,2719.91,0.15,2311.92
+R01403,2024-08-31,Nashik,C0339,24,Female,Beauty,Face Wash,4,2856.01,0.0,11424.02
+R01404,2024-11-19,Nashik,C0258,46,Female,Clothing,Sneakers,1,3278.36,0.05,3114.44
+R01405,2024-11-14,Thane,C0370,43,Male,Clothing,Jacket,2,1543.26,0.0,3086.53
+R01406,2023-04-06,Mumbai,C0305,33,Female,Beauty,Perfume,2,1577.25,0.1,2839.04
+R01407,2023-05-23,Nagpur,C0191,26,Female,Electronics,Smart Watch,1,11151.16,0.05,10593.6
+R01408,2025-05-28,Nashik,C0381,28,Female,Clothing,Sneakers,1,3154.77,0.1,2839.29
+R01409,2023-12-28,Pune,C0488,45,Female,Beauty,Perfume,2,3277.21,0.2,5243.53
+R01410,2025-04-20,Pune,C0152,34,Female,Electronics,Smart Watch,1,10576.85,0.0,10576.85
+R01411,2023-07-18,Nashik,C0494,27,Male,Sports,Football,3,3187.9,0.05,9085.53
+R01412,2024-06-27,Nagpur,C0150,27,Male,Home & Kitchen,Water Bottle,1,2172.54,0.0,2172.54
+R01413,2025-05-11,Nagpur,C0451,35,Female,Home & Kitchen,Storage Box,3,3137.61,0.05,8942.18
+R01414,2023-12-05,Nagpur,C0249,39,Other,Beauty,Sunscreen,4,2272.57,0.0,9090.28
+R01415,2024-07-13,Nashik,C0305,18,Male,Clothing,Sneakers,2,2880.01,0.0,5760.02
+R01416,2024-01-03,Pune,C0351,35,Female,Clothing,Sneakers,3,1735.74,0.0,5207.22
+R01417,2024-08-28,Pune,C0327,18,Male,Beauty,Perfume,3,222.0,0.0,665.99
+R01418,2023-04-23,Mumbai,C0243,25,Male,Electronics,Power Bank,4,17087.2,0.05,64931.35
+R01419,2023-01-02,Nagpur,C0478,26,Male,Electronics,Power Bank,2,14683.79,0.15,24962.43
+R01420,2025-02-03,Nashik,C0256,52,Male,Home & Kitchen,Cookware Set,4,3451.54,0.15,11735.23
+R01421,2023-02-07,Nashik,C0058,31,Female,Electronics,Wireless Mouse,2,10946.61,0.15,18609.24
+R01422,2025-07-16,Nashik,C0491,31,Male,Beauty,Shampoo,2,732.76,0.05,1392.24
+R01423,2025-04-13,Nashik,C0171,28,Male,Home & Kitchen,Bedsheet,4,1801.58,0.0,7206.33
+R01424,2024-11-04,Nashik,C0140,31,Female,Clothing,T-Shirt,3,2026.03,0.0,6078.1
+R01425,2025-02-17,Thane,C0063,19,Other,Electronics,Wireless Mouse,1,11071.64,0.1,9964.48
+R01426,2025-09-08,Pune,C0181,23,Other,Home & Kitchen,Bedsheet,1,992.22,0.05,942.61
+R01427,2025-08-08,Thane,C0423,34,Male,Beauty,Moisturizer,4,213.45,0.15,725.72
+R01428,2025-04-26,Pune,C0133,18,Female,Home & Kitchen,Mixer,2,658.98,0.0,1317.97
+R01429,2025-12-29,Nagpur,C0164,36,Female,Electronics,Power Bank,3,8807.23,0.15,22458.43
+R01430,2025-09-13,Nashik,C0125,18,Male,Electronics,Smart Watch,3,11497.66,0.0,34492.97
+R01431,2024-07-15,Pune,C0364,48,Female,Beauty,Sunscreen,2,1549.24,0.05,2943.55
+R01432,2023-06-13,Thane,C0311,22,Male,Clothing,Kurta,4,1758.55,0.05,6682.5
+R01433,2024-10-16,Thane,C0418,46,Male,Clothing,Jeans,3,583.55,0.0,1750.65
+R01434,2023-07-12,Thane,C0092,32,Male,Sports,Dumbbells,4,615.45,0.05,2338.7
+R01435,2023-07-31,Pune,C0204,19,Female,Sports,Dumbbells,4,2129.44,0.0,8517.74
+R01436,2024-08-25,Nashik,C0293,23,Female,Home & Kitchen,Mixer,2,3282.59,0.0,6565.17
+R01437,2025-03-03,Thane,C0353,26,Female,Beauty,Moisturizer,3,2576.14,0.0,7728.41
+R01438,2024-01-24,Thane,C0346,45,Female,Sports,Skipping Rope,1,1073.49,0.1,966.14
+R01439,2023-12-08,Mumbai,C0306,39,Male,Home & Kitchen,Bedsheet,2,1177.57,0.1,2119.63
+R01440,2023-12-27,Nashik,C0318,41,Female,Electronics,Smart Watch,2,13084.67,0.1,23552.41
+R01441,2023-05-19,Thane,C0222,48,Male,Beauty,Moisturizer,3,304.95,0.1,823.37
+R01442,2024-07-08,Pune,C0316,46,Male,Clothing,Jeans,2,3148.4,0.0,6296.8
+R01443,2023-04-28,Thane,C0201,49,Female,Home & Kitchen,Water Bottle,2,1134.03,0.0,2268.07
+R01444,2024-08-20,Nagpur,C0074,41,Male,Clothing,Jeans,1,3409.23,0.05,3238.77
+R01445,2024-11-21,Pune,C0061,45,Male,Clothing,Sneakers,1,1796.5,0.0,1796.5
+R01446,2025-05-03,Mumbai,C0261,36,Male,Electronics,Headphones,4,16125.64,0.0,64502.55
+R01447,2025-04-10,Pune,C0101,25,Female,Clothing,Sneakers,1,3060.81,0.05,2907.77
+R01448,2025-01-18,Nashik,C0157,35,Female,Sports,Dumbbells,2,471.91,0.0,943.83
+R01449,2025-01-22,Thane,C0473,18,Female,Clothing,Jacket,3,199.98,0.15,509.94
+R01450,2025-10-14,Nagpur,C0214,39,Male,Beauty,Sunscreen,3,3269.16,0.2,7845.99
+R01451,2024-10-19,Thane,C0386,34,Male,Beauty,Shampoo,4,2544.15,0.0,10176.62
+R01452,2023-11-20,Thane,C0395,41,Male,Electronics,Headphones,3,6575.39,0.0,19726.18
+R01453,2024-11-01,Thane,C0083,29,Female,Home & Kitchen,Water Bottle,4,2207.03,0.0,8828.12
+R01454,2025-10-03,Thane,C0481,18,Female,Home & Kitchen,Cookware Set,4,3287.87,0.2,10521.18
+R01455,2024-11-01,Nagpur,C0002,50,Female,Clothing,Sneakers,4,1348.81,0.1,4855.73
+R01456,2025-10-07,Nagpur,C0094,23,Male,Sports,Yoga Mat,4,3458.22,0.0,13832.9
+R01457,2025-09-17,Nashik,C0202,40,Female,Home & Kitchen,Storage Box,3,3311.47,0.1,8940.96
+R01458,2024-03-19,Thane,C0226,39,Female,Home & Kitchen,Cookware Set,4,2175.25,0.0,8700.98
+R01459,2025-10-28,Pune,C0184,23,Female,Home & Kitchen,Cookware Set,4,630.47,0.0,2521.87
+R01460,2025-02-18,Nashik,C0281,18,Male,Electronics,Headphones,1,11023.97,0.1,9921.57
+R01461,2024-08-06,Thane,C0092,19,Female,Beauty,Face Wash,1,1955.48,0.15,1662.15
+R01462,2025-05-29,Nashik,C0324,21,Male,Electronics,Power Bank,4,2290.46,0.15,7787.55
+R01463,2025-05-05,Thane,C0118,20,Male,Sports,Dumbbells,4,1095.18,0.2,3504.59
+R01464,2024-09-17,Thane,C0483,35,Male,Home & Kitchen,Storage Box,2,1576.1,0.2,2521.76
+R01465,2025-05-27,Nagpur,C0116,41,Female,Clothing,Kurta,4,1788.43,0.2,5722.98
+R01466,2024-02-18,Nashik,C0228,28,Male,Clothing,Kurta,4,3199.37,0.05,12157.62
+R01467,2023-06-30,Thane,C0280,18,Female,Beauty,Sunscreen,1,1084.57,0.1,976.11
+R01468,2025-05-31,Pune,C0436,18,Female,Sports,Football,2,570.95,0.0,1141.9
+R01469,2024-02-19,Pune,C0024,22,Female,Clothing,Jacket,1,3283.37,0.0,3283.37
+R01470,2024-03-30,Nagpur,C0216,31,Female,Home & Kitchen,Mixer,1,1286.73,0.15,1093.72
+R01471,2023-11-12,Nagpur,C0213,57,Female,Clothing,Jacket,1,1225.8,0.2,980.64
+R01472,2023-12-12,Thane,C0097,55,Male,Electronics,Smart Watch,3,11882.91,0.1,32083.84
+R01473,2024-11-29,Nashik,C0335,48,Male,Clothing,Kurta,3,3050.86,0.05,8694.95
+R01474,2024-08-28,Nashik,C0079,28,Male,Electronics,Smart Watch,3,1075.94,0.1,2905.03
+R01475,2025-10-02,Thane,C0081,24,Male,Beauty,Sunscreen,4,3052.25,0.0,12209.0
+R01476,2025-05-25,Thane,C0213,60,Female,Clothing,Kurta,2,1877.46,0.0,3754.93
+R01477,2023-11-11,Nashik,C0042,36,Female,Home & Kitchen,Water Bottle,1,2380.8,0.15,2023.68
+R01478,2024-08-25,Mumbai,C0043,21,Female,Home & Kitchen,Storage Box,1,1317.51,0.0,1317.51
+R01479,2025-11-27,Nagpur,C0347,31,Female,Clothing,Kurta,1,2759.9,0.15,2345.91
+R01480,2025-08-01,Mumbai,C0013,28,Female,Sports,Dumbbells,2,1108.49,0.1,1995.28
+R01481,2025-03-03,Mumbai,C0172,18,Female,Home & Kitchen,Mixer,1,2454.48,0.0,2454.48
+R01482,2023-06-10,Nashik,C0093,46,Female,Electronics,Power Bank,4,16319.66,0.15,55486.85
+R01483,2023-12-09,Nagpur,C0415,25,Female,Electronics,Headphones,4,14923.39,0.05,56708.89
+R01484,2023-01-10,Nagpur,C0479,29,Female,Sports,Yoga Mat,3,2514.93,0.15,6413.08
+R01485,2025-09-06,Nagpur,C0420,47,Male,Home & Kitchen,Bedsheet,1,2147.17,0.0,2147.17
+R01486,2023-01-20,Nashik,C0111,40,Female,Home & Kitchen,Cookware Set,4,3297.36,0.05,12529.96
+R01487,2024-09-13,Nashik,C0028,42,Male,Clothing,Jeans,2,2309.3,0.1,4156.75
+R01488,2023-01-19,Nagpur,C0090,55,Male,Electronics,Keyboard,1,2294.45,0.1,2065.0
+R01489,2024-01-28,Nagpur,C0411,34,Male,Electronics,Wireless Mouse,4,2444.84,0.1,8801.41
+R01490,2025-04-27,Nashik,C0262,26,Female,Clothing,Jeans,1,3118.78,0.0,3118.78
+R01491,2025-06-19,Nashik,C0053,31,Female,Clothing,Kurta,4,446.23,0.0,1784.94
+R01492,2023-11-18,Nagpur,C0413,55,Female,Beauty,Moisturizer,3,3479.43,0.0,10438.29
+R01493,2024-08-18,Thane,C0428,47,Male,Home & Kitchen,Water Bottle,3,583.66,0.1,1575.89
+R01494,2023-03-28,Nashik,C0126,23,Female,Home & Kitchen,Cookware Set,3,920.58,0.05,2623.65
+R01495,2025-10-03,Mumbai,C0388,41,Female,Clothing,Jacket,4,1722.75,0.0,6890.99
+R01496,2023-09-09,Mumbai,C0144,31,Male,Clothing,T-Shirt,2,3089.04,0.05,5869.18
+R01497,2025-03-04,Mumbai,C0392,24,Male,Electronics,Wireless Mouse,1,3462.06,0.0,3462.06
+R01498,2023-12-17,Pune,C0204,27,Female,Sports,Yoga Mat,1,574.41,0.0,574.41
+R01499,2025-08-02,Mumbai,C0176,46,Male,Electronics,Headphones,3,15549.99,0.0,46649.97
+R01500,2025-11-18,Thane,C0276,49,Male,Sports,Skipping Rope,2,1341.15,0.0,2682.29
+R01501,2025-12-13,Thane,C0223,49,Male,Beauty,Sunscreen,4,2290.55,0.05,8704.1
+R01502,2025-12-17,Nashik,C0006,36,Male,Sports,Skipping Rope,4,997.97,0.15,3393.09
+R01503,2023-07-20,Mumbai,C0070,18,Male,Clothing,Jeans,2,474.22,0.0,948.44
+R01504,2024-01-17,Nashik,C0430,18,Female,Electronics,Wireless Mouse,3,6128.0,0.05,17464.79
+R01505,2024-12-20,Nagpur,C0464,38,Female,Clothing,T-Shirt,2,3370.97,0.1,6067.74
+R01506,2025-11-13,Nashik,C0254,50,Female,Clothing,Sneakers,2,946.42,0.05,1798.21
+R01507,2025-12-24,Mumbai,C0034,39,Female,Home & Kitchen,Cookware Set,2,2474.72,0.05,4701.97
+R01508,2025-03-17,Nashik,C0074,47,Female,Electronics,Keyboard,2,7618.06,0.0,15236.12
+R01509,2023-02-15,Pune,C0489,36,Male,Electronics,Keyboard,2,2063.28,0.15,3507.57
+R01510,2024-05-18,Nashik,C0316,34,Male,Sports,Yoga Mat,2,700.33,0.15,1190.56
+R01511,2024-09-08,Nagpur,C0061,43,Female,Electronics,Smart Watch,2,1269.05,0.0,2538.09
+R01512,2025-09-10,Pune,C0267,28,Male,Clothing,T-Shirt,3,770.55,0.05,2196.06
+R01513,2023-12-24,Mumbai,C0208,38,Male,Clothing,Jeans,3,1107.39,0.0,3322.16
+R01514,2024-05-12,Nashik,C0075,19,Male,Beauty,Perfume,2,2954.09,0.1,5317.35
+R01515,2024-02-12,Mumbai,C0202,29,Female,Beauty,Perfume,2,2196.44,0.0,4392.88
+R01516,2025-01-10,Mumbai,C0278,18,Female,Clothing,Jeans,3,375.68,0.15,957.98
+R01517,2023-04-18,Nagpur,C0465,34,Male,Beauty,Perfume,4,3304.17,0.1,11895.03
+R01518,2023-04-26,Pune,C0038,23,Male,Home & Kitchen,Storage Box,1,2941.57,0.0,2941.57
+R01519,2025-02-16,Nagpur,C0239,30,Male,Electronics,Smart Watch,1,9333.35,0.05,8866.68
+R01520,2024-01-04,Thane,C0026,40,Female,Electronics,Headphones,4,5037.67,0.0,20150.69
+R01521,2024-03-26,Thane,C0316,30,Female,Electronics,Headphones,2,9845.91,0.15,16738.05
+R01522,2025-11-17,Thane,C0003,21,Female,Clothing,Jeans,1,299.99,0.15,254.99
+R01523,2023-04-21,Nagpur,C0383,35,Female,Clothing,Jacket,3,2602.09,0.05,7415.95
+R01524,2024-01-28,Pune,C0027,37,Female,Beauty,Moisturizer,4,251.44,0.0,1005.77
+R01525,2024-02-21,Nagpur,C0191,58,Male,Electronics,Wireless Mouse,4,11284.84,0.1,40625.41
+R01526,2023-05-16,Mumbai,C0369,30,Male,Beauty,Shampoo,2,3062.68,0.0,6125.36
+R01527,2025-09-02,Thane,C0236,31,Female,Electronics,Wireless Mouse,2,6635.01,0.0,13270.02
+R01528,2025-12-17,Nagpur,C0443,30,Male,Home & Kitchen,Bedsheet,2,1709.4,0.1,3076.92
+R01529,2023-09-06,Pune,C0462,34,Male,Clothing,Jeans,3,1036.98,0.2,2488.76
+R01530,2024-10-01,Nashik,C0285,25,Other,Electronics,Smart Watch,2,7836.6,0.0,15673.19
+R01531,2023-04-15,Nagpur,C0116,18,Female,Electronics,Keyboard,3,14284.68,0.0,42854.03
+R01532,2025-03-03,Pune,C0121,32,Female,Beauty,Sunscreen,3,2578.24,0.0,7734.71
+R01533,2024-07-22,Nagpur,C0357,41,Male,Electronics,Keyboard,4,1034.79,0.05,3932.21
+R01534,2025-07-16,Pune,C0067,37,Female,Clothing,Kurta,3,1054.25,0.1,2846.47
+R01535,2023-02-08,Nashik,C0138,21,Male,Home & Kitchen,Storage Box,3,809.8,0.2,1943.51
+R01536,2025-02-27,Thane,C0216,27,Female,Home & Kitchen,Cookware Set,4,760.33,0.0,3041.32
+R01537,2025-03-10,Nagpur,C0098,42,Male,Beauty,Sunscreen,1,3477.47,0.0,3477.47
+R01538,2025-09-14,Pune,C0248,21,Female,Beauty,Perfume,1,2365.62,0.05,2247.34
+R01539,2025-11-21,Nagpur,C0493,32,Male,Clothing,Kurta,1,2744.09,0.0,2744.09
+R01540,2023-05-04,Nagpur,C0137,53,Male,Electronics,Power Bank,2,12122.4,0.0,24244.81
+R01541,2025-10-29,Nagpur,C0490,41,Female,Clothing,Jeans,1,551.15,0.0,551.15
+R01542,2025-12-23,Thane,C0040,31,Female,Electronics,Power Bank,1,1789.26,0.0,1789.26
+R01543,2023-11-04,Mumbai,C0444,37,Male,Electronics,Keyboard,2,6165.8,0.0,12331.61
+R01544,2023-11-10,Mumbai,C0151,45,Male,Electronics,Smart Watch,4,12179.03,0.15,41408.69
+R01545,2024-04-22,Thane,C0388,27,Male,Sports,Dumbbells,3,1857.42,0.0,5572.26
+R01546,2023-06-04,Pune,C0364,28,Male,Clothing,Kurta,3,3202.7,0.2,7686.48
+R01547,2024-07-03,Mumbai,C0171,18,Male,Clothing,T-Shirt,1,2090.35,0.0,2090.35
+R01548,2024-01-07,Pune,C0300,38,Male,Beauty,Sunscreen,2,2022.93,0.0,4045.86
+R01549,2025-08-26,Thane,C0433,35,Other,Home & Kitchen,Cookware Set,4,1530.31,0.0,6121.24
+R01550,2024-02-29,Nashik,C0221,23,Male,Beauty,Shampoo,3,1662.28,0.1,4488.15
+R01551,2023-07-01,Pune,C0127,39,Female,Clothing,Kurta,3,1121.96,0.2,2692.7
+R01552,2024-07-09,Pune,C0421,27,Male,Clothing,Sneakers,2,3372.7,0.15,5733.58
+R01553,2025-11-21,Pune,C0301,51,Male,Clothing,T-Shirt,3,2642.43,0.0,7927.3
+R01554,2023-10-15,Nagpur,C0195,41,Male,Clothing,Jacket,4,2890.75,0.15,9828.56
+R01555,2024-11-24,Nashik,C0176,33,Female,Electronics,Power Bank,3,9438.53,0.0,28315.59
+R01556,2024-05-21,Nagpur,C0435,23,Female,Home & Kitchen,Mixer,3,1307.58,0.15,3334.34
+R01557,2025-06-12,Mumbai,C0122,27,Other,Beauty,Moisturizer,1,1971.84,0.05,1873.25
+R01558,2023-12-03,Nashik,C0429,49,Male,Electronics,Power Bank,1,12648.14,0.0,12648.14
+R01559,2025-06-16,Nagpur,C0441,18,Male,Sports,Dumbbells,4,2900.64,0.15,9862.19
+R01560,2024-01-31,Mumbai,C0452,28,Other,Beauty,Face Wash,3,1101.74,0.0,3305.21
+R01561,2025-12-21,Nagpur,C0490,37,Male,Electronics,Headphones,1,2192.84,0.1,1973.56
+R01562,2024-09-13,Thane,C0215,18,Female,Home & Kitchen,Water Bottle,3,1133.21,0.05,3229.65
+R01563,2025-10-07,Mumbai,C0335,35,Male,Electronics,Keyboard,3,10684.1,0.1,28847.07
+R01564,2023-01-13,Nashik,C0013,34,Female,Electronics,Power Bank,2,11734.64,0.0,23469.27
+R01565,2025-08-26,Mumbai,C0006,42,Male,Clothing,T-Shirt,4,1911.62,0.05,7264.16
+R01566,2025-02-04,Nashik,C0359,34,Female,Home & Kitchen,Cookware Set,1,2732.3,0.0,2732.3
+R01567,2025-12-25,Thane,C0342,42,Male,Home & Kitchen,Water Bottle,4,1774.21,0.0,7096.83
+R01568,2023-07-02,Pune,C0337,38,Male,Clothing,Jacket,4,2621.51,0.1,9437.43
+R01569,2025-02-15,Nagpur,C0055,21,Male,Home & Kitchen,Water Bottle,3,1696.72,0.2,4072.12
+R01570,2025-12-28,Mumbai,C0394,37,Female,Clothing,Sneakers,3,279.16,0.05,795.61
+R01571,2023-02-22,Pune,C0467,30,Male,Beauty,Moisturizer,3,1708.76,0.0,5126.28
+R01572,2023-09-28,Thane,C0431,27,Male,Electronics,Wireless Mouse,1,8025.62,0.0,8025.62
+R01573,2025-08-25,Nagpur,C0315,36,Female,Sports,Cricket Bat,3,3018.23,0.1,8149.21
+R01574,2024-08-08,Nagpur,C0064,30,Male,Clothing,Jacket,2,714.96,0.0,1429.93
+R01575,2023-12-24,Pune,C0191,38,Female,Clothing,Jeans,2,873.79,0.05,1660.2
+R01576,2024-11-06,Thane,C0393,70,Female,Home & Kitchen,Bedsheet,4,2079.67,0.0,8318.67
+R01577,2025-07-02,Thane,C0255,20,Male,Electronics,Wireless Mouse,3,210.02,0.05,598.55
+R01578,2024-02-17,Nashik,C0297,27,Male,Beauty,Face Wash,1,2119.74,0.15,1801.78
+R01579,2024-09-23,Mumbai,C0130,30,Other,Clothing,Sneakers,4,2810.16,0.0,11240.63
+R01580,2024-06-16,Thane,C0128,38,Female,Electronics,Headphones,3,3073.34,0.0,9220.03
+R01581,2025-09-06,Nashik,C0230,47,Female,Sports,Dumbbells,2,1067.56,0.0,2135.11
+R01582,2025-02-21,Pune,C0461,30,Male,Home & Kitchen,Storage Box,4,3140.33,0.15,10677.11
+R01583,2023-08-07,Thane,C0327,41,Male,Sports,Dumbbells,3,3443.45,0.05,9813.82
+R01584,2025-03-22,Nashik,C0374,34,Female,Beauty,Perfume,3,1299.79,0.0,3899.38
+R01585,2024-08-14,Mumbai,C0193,27,Male,Beauty,Shampoo,3,2267.84,0.15,5782.99
+R01586,2024-12-05,Pune,C0120,19,Male,Sports,Skipping Rope,4,1945.06,0.05,7391.23
+R01587,2024-03-26,Nashik,C0378,35,Female,Electronics,Headphones,4,9491.5,0.05,36067.69
+R01588,2025-07-25,Nashik,C0104,32,Male,Clothing,Jeans,1,553.28,0.1,497.96
+R01589,2023-02-19,Pune,C0451,33,Female,Electronics,Keyboard,2,2099.62,0.1,3779.31
+R01590,2023-11-20,Mumbai,C0052,40,Female,Home & Kitchen,Mixer,2,3300.02,0.0,6600.04
+R01591,2025-12-28,Nagpur,C0299,41,Female,Electronics,Headphones,3,9380.75,0.0,28142.24
+R01592,2024-05-09,Nagpur,C0334,39,Female,Electronics,Keyboard,1,3517.36,0.2,2813.89
+R01593,2025-06-03,Mumbai,C0460,18,Female,Clothing,Sneakers,1,2839.91,0.0,2839.91
+R01594,2024-03-19,Nashik,C0088,37,Female,Beauty,Moisturizer,3,373.69,0.2,896.85
+R01595,2024-03-29,Nashik,C0376,30,Male,Electronics,Headphones,1,17204.3,0.0,17204.3
+R01596,2025-09-05,Nagpur,C0109,48,Other,Electronics,Keyboard,2,16471.85,0.05,31296.52
+R01597,2025-12-13,Thane,C0110,42,Female,Clothing,Jeans,3,2193.39,0.15,5593.14
+R01598,2024-06-06,Pune,C0160,21,Male,Clothing,Sneakers,3,2722.71,0.0,8168.13
+R01599,2025-06-11,Nashik,C0277,38,Male,Home & Kitchen,Storage Box,4,355.18,0.15,1207.61
+R01600,2025-10-07,Nashik,C0352,26,Male,Electronics,Power Bank,1,6977.93,0.05,6629.03
+R01601,2024-02-21,Nagpur,C0384,45,Female,Electronics,Keyboard,4,10106.36,0.0,40425.43
+R01602,2025-09-22,Mumbai,C0163,48,Male,Clothing,Jacket,3,2487.02,0.1,6714.96
+R01603,2023-08-13,Thane,C0256,18,Female,Electronics,Keyboard,4,12738.84,0.0,50955.38
+R01604,2024-02-05,Nashik,C0197,19,Female,Electronics,Wireless Mouse,3,17821.65,0.0,53464.94
+R01605,2024-06-26,Nagpur,C0352,22,Male,Sports,Skipping Rope,4,2712.05,0.1,9763.37
+R01606,2023-06-17,Pune,C0248,34,Female,Electronics,Power Bank,3,5375.94,0.0,16127.82
+R01607,2023-08-13,Thane,C0445,23,Male,Clothing,Jeans,2,613.83,0.05,1166.27
+R01608,2024-04-01,Mumbai,C0009,30,Male,Home & Kitchen,Mixer,3,469.34,0.0,1408.01
+R01609,2025-05-14,Thane,C0164,18,Female,Clothing,Jacket,4,1156.63,0.0,4626.51
+R01610,2025-02-26,Nashik,C0499,30,Male,Electronics,Keyboard,2,3706.16,0.2,5929.85
+R01611,2023-07-22,Nagpur,C0244,29,Female,Clothing,Sneakers,3,1864.06,0.0,5592.17
+R01612,2023-12-25,Thane,C0383,36,Male,Beauty,Moisturizer,4,2657.48,0.15,9035.44
+R01613,2024-04-05,Pune,C0359,18,Female,Home & Kitchen,Cookware Set,4,311.37,0.0,1245.49
+R01614,2025-04-25,Thane,C0353,36,Male,Electronics,Headphones,3,14787.08,0.05,42143.19
+R01615,2024-11-29,Nagpur,C0464,50,Female,Beauty,Face Wash,1,196.15,0.1,176.54
+R01616,2023-07-08,Pune,C0307,57,Female,Beauty,Moisturizer,1,3479.75,0.0,3479.75
+R01617,2023-07-09,Nagpur,C0022,30,Male,Beauty,Sunscreen,1,1244.14,0.05,1181.93
+R01618,2025-08-31,Nashik,C0312,46,Male,Clothing,Jacket,2,3264.71,0.1,5876.47
+R01619,2025-12-19,Mumbai,C0287,40,Female,Electronics,Headphones,2,11824.74,0.0,23649.49
+R01620,2023-04-04,Thane,C0380,30,Female,Clothing,Jacket,1,985.98,0.05,936.68
+R01621,2024-09-05,Nashik,C0005,34,Male,Beauty,Perfume,2,2260.75,0.0,4521.49
+R01622,2023-12-25,Nashik,C0249,30,Female,Clothing,Jeans,1,2400.44,0.15,2040.37
+R01623,2023-06-28,Thane,C0073,23,Other,Clothing,T-Shirt,4,2558.2,0.05,9721.15
+R01624,2025-02-15,Thane,C0305,54,Female,Beauty,Shampoo,1,1843.15,0.15,1566.68
+R01625,2023-06-11,Nagpur,C0351,40,Female,Sports,Cricket Bat,2,3171.4,0.1,5708.52
+R01626,2023-09-27,Pune,C0431,28,Female,Sports,Yoga Mat,4,1854.24,0.15,6304.42
+R01627,2024-01-25,Nashik,C0437,25,Male,Home & Kitchen,Bedsheet,3,408.72,0.0,1226.15
+R01628,2025-04-12,Thane,C0382,38,Male,Electronics,Headphones,1,225.2,0.0,225.2
+R01629,2025-01-20,Thane,C0352,18,Female,Clothing,Jacket,2,468.16,0.05,889.51
+R01630,2023-07-06,Pune,C0368,19,Female,Electronics,Wireless Mouse,1,5118.89,0.0,5118.89
+R01631,2024-03-10,Thane,C0335,29,Male,Sports,Cricket Bat,4,256.64,0.2,821.24
+R01632,2025-11-13,Thane,C0170,20,Male,Clothing,Kurta,3,2725.27,0.2,6540.64
+R01633,2024-02-12,Thane,C0464,46,Male,Beauty,Shampoo,1,2702.58,0.2,2162.06
+R01634,2023-02-14,Thane,C0335,38,Female,Electronics,Keyboard,1,15831.88,0.05,15040.28
+R01635,2023-06-02,Pune,C0157,45,Male,Clothing,Jeans,3,3209.86,0.05,9148.11
+R01636,2023-07-26,Thane,C0430,43,Male,Clothing,Jacket,3,1922.03,0.05,5477.78
+R01637,2024-07-10,Pune,C0402,47,Female,Clothing,Jacket,4,730.5,0.05,2775.91
+R01638,2023-06-07,Mumbai,C0044,33,Male,Electronics,Power Bank,3,12475.66,0.0,37426.98
+R01639,2023-10-15,Thane,C0274,35,Male,Electronics,Keyboard,1,8151.58,0.2,6521.26
+R01640,2023-04-22,Nagpur,C0117,31,Female,Sports,Cricket Bat,4,646.83,0.15,2199.22
+R01641,2025-03-07,Pune,C0005,23,Male,Home & Kitchen,Storage Box,2,1567.89,0.2,2508.63
+R01642,2023-09-18,Thane,C0495,27,Male,Sports,Dumbbells,4,700.75,0.1,2522.7
+R01643,2023-09-08,Pune,C0363,51,Male,Sports,Skipping Rope,3,3160.06,0.0,9480.17
+R01644,2023-06-18,Nashik,C0128,29,Female,Electronics,Power Bank,1,15639.18,0.1,14075.26
+R01645,2023-03-09,Nashik,C0126,38,Female,Clothing,Kurta,2,1409.84,0.0,2819.69
+R01646,2024-10-03,Nashik,C0036,19,Male,Beauty,Sunscreen,4,2701.57,0.0,10806.29
+R01647,2023-07-29,Thane,C0147,56,Male,Electronics,Headphones,3,14284.35,0.1,38567.75
+R01648,2024-03-10,Nagpur,C0342,30,Female,Sports,Skipping Rope,3,2313.54,0.05,6593.58
+R01649,2023-04-14,Nagpur,C0443,30,Male,Sports,Football,4,3200.61,0.0,12802.43
+R01650,2024-11-29,Thane,C0015,36,Male,Electronics,Smart Watch,2,343.96,0.0,687.92
+R01651,2025-09-08,Pune,C0063,18,Female,Sports,Football,1,3003.49,0.0,3003.49
+R01652,2025-12-02,Thane,C0422,18,Female,Beauty,Face Wash,3,1960.52,0.0,5881.56
+R01653,2023-12-22,Mumbai,C0265,18,Male,Clothing,Kurta,4,2374.5,0.1,8548.21
+R01654,2025-06-06,Nagpur,C0438,27,Male,Clothing,Jacket,2,2508.68,0.05,4766.49
+R01655,2023-06-23,Nagpur,C0435,25,Female,Clothing,Jeans,1,1311.77,0.0,1311.77
+R01656,2023-03-28,Mumbai,C0367,28,Female,Beauty,Shampoo,4,955.65,0.0,3822.61
+R01657,2024-08-11,Thane,C0379,30,Male,Electronics,Headphones,2,11814.8,0.05,22448.13
+R01658,2025-11-23,Nagpur,C0327,38,Female,Clothing,Jacket,4,2858.1,0.05,10860.78
+R01659,2025-07-15,Mumbai,C0453,34,Female,Clothing,T-Shirt,2,990.38,0.05,1881.72
+R01660,2025-06-18,Nagpur,C0369,31,Female,Home & Kitchen,Mixer,4,902.19,0.0,3608.77
+R01661,2024-03-30,Mumbai,C0163,35,Male,Clothing,T-Shirt,2,2500.38,0.05,4750.73
+R01662,2025-07-24,Nashik,C0374,45,Female,Home & Kitchen,Storage Box,1,2493.55,0.05,2368.87
+R01663,2025-11-23,Nashik,C0346,23,Female,Clothing,Jacket,4,1983.92,0.2,6348.53
+R01664,2023-09-20,Nagpur,C0091,42,Female,Home & Kitchen,Mixer,1,2337.01,0.0,2337.01
+R01665,2024-09-17,Nagpur,C0102,24,Female,Clothing,Jacket,3,1102.42,0.05,3141.89
+R01666,2025-07-24,Nashik,C0379,24,Female,Home & Kitchen,Mixer,2,1964.42,0.05,3732.4
+R01667,2024-05-03,Nashik,C0287,54,Female,Electronics,Smart Watch,2,6875.91,0.1,12376.65
+R01668,2024-07-07,Nashik,C0135,30,Female,Sports,Skipping Rope,2,2167.92,0.0,4335.84
+R01669,2024-06-28,Mumbai,C0193,48,Female,Beauty,Moisturizer,3,1541.75,0.0,4625.26
+R01670,2025-12-20,Nashik,C0201,37,Male,Clothing,T-Shirt,3,962.9,0.1,2599.83
+R01671,2025-02-15,Mumbai,C0150,30,Female,Sports,Cricket Bat,4,723.48,0.1,2604.53
+R01672,2025-04-02,Mumbai,C0321,26,Female,Home & Kitchen,Mixer,2,1824.43,0.1,3283.98
+R01673,2025-09-16,Thane,C0282,51,Male,Beauty,Perfume,4,3354.26,0.05,12746.17
+R01674,2024-12-10,Nagpur,C0378,38,Male,Clothing,Jeans,3,650.96,0.0,1952.87
+R01675,2024-09-21,Thane,C0378,23,Male,Sports,Football,3,780.64,0.0,2341.93
+R01676,2025-02-08,Thane,C0362,38,Female,Electronics,Smart Watch,4,5068.19,0.2,16218.22
+R01677,2025-05-03,Nashik,C0415,40,Male,Beauty,Shampoo,3,1877.75,0.0,5633.26
+R01678,2023-11-05,Nashik,C0334,18,Male,Beauty,Shampoo,2,1604.86,0.0,3209.72
+R01679,2025-01-26,Nashik,C0303,29,Male,Beauty,Face Wash,3,1865.46,0.0,5596.38
+R01680,2023-11-05,Pune,C0067,35,Female,Clothing,Kurta,4,769.98,0.05,2925.91
+R01681,2024-12-13,Nashik,C0245,41,Female,Electronics,Power Bank,1,3719.79,0.1,3347.81
+R01682,2025-11-04,Thane,C0223,23,Male,Electronics,Headphones,4,12673.38,0.0,50693.52
+R01683,2023-09-01,Pune,C0150,43,Male,Beauty,Face Wash,4,3241.77,0.0,12967.09
+R01684,2024-10-26,Thane,C0490,47,Male,Clothing,T-Shirt,1,908.11,0.05,862.7
+R01685,2025-08-27,Nashik,C0067,30,Female,Electronics,Headphones,1,13442.01,0.0,13442.01
+R01686,2023-06-09,Mumbai,C0404,41,Male,Home & Kitchen,Cookware Set,2,1104.75,0.05,2099.03
+R01687,2023-09-07,Nashik,C0221,36,Male,Beauty,Shampoo,1,2549.85,0.1,2294.86
+R01688,2025-01-03,Mumbai,C0332,18,Female,Clothing,Jeans,4,1286.65,0.0,5146.59
+R01689,2024-06-10,Pune,C0155,35,Female,Home & Kitchen,Cookware Set,4,1883.44,0.1,6780.37
+R01690,2024-03-12,Nagpur,C0063,24,Female,Electronics,Smart Watch,2,17520.36,0.0,35040.72
+R01691,2024-03-22,Nagpur,C0322,26,Male,Home & Kitchen,Storage Box,2,455.9,0.0,911.79
+R01692,2025-07-31,Nagpur,C0442,41,Male,Beauty,Perfume,4,1281.67,0.1,4614.01
+R01693,2025-08-18,Mumbai,C0389,24,Male,Electronics,Wireless Mouse,4,15338.22,0.0,61352.89
+R01694,2024-03-20,Mumbai,C0399,33,Male,Clothing,Jeans,4,620.61,0.15,2110.06
+R01695,2023-05-18,Nagpur,C0412,32,Female,Clothing,Jeans,2,2028.12,0.05,3853.43
+R01696,2025-02-26,Nashik,C0276,42,Female,Clothing,Jacket,1,2157.7,0.0,2157.7
+R01697,2023-06-02,Mumbai,C0139,28,Female,Beauty,Moisturizer,4,1237.12,0.0,4948.47
+R01698,2024-05-28,Nashik,C0168,20,Male,Beauty,Sunscreen,1,1825.57,0.05,1734.29
+R01699,2024-06-20,Thane,C0485,27,Female,Beauty,Shampoo,1,620.56,0.05,589.54
+R01700,2023-01-03,Mumbai,C0328,45,Male,Electronics,Headphones,3,11516.43,0.2,27639.44
+R01701,2024-08-03,Nagpur,C0416,35,Female,Electronics,Wireless Mouse,2,16584.27,0.2,26534.83
+R01702,2023-11-17,Nagpur,C0477,39,Female,Beauty,Face Wash,3,818.87,0.0,2456.61
+R01703,2025-04-23,Pune,C0263,31,Female,Clothing,Sneakers,3,339.71,0.1,917.22
+R01704,2024-12-20,Thane,C0258,37,Male,Beauty,Sunscreen,4,575.31,0.0,2301.25
+R01705,2023-06-03,Nagpur,C0118,39,Female,Electronics,Wireless Mouse,2,5296.5,0.05,10063.35
+R01706,2025-12-27,Nashik,C0214,24,Female,Home & Kitchen,Mixer,2,726.71,0.05,1380.75
+R01707,2024-04-23,Nagpur,C0484,56,Male,Electronics,Power Bank,1,2751.87,0.0,2751.87
+R01708,2025-10-18,Nagpur,C0440,26,Male,Home & Kitchen,Cookware Set,1,2038.06,0.05,1936.16
+R01709,2025-07-01,Pune,C0243,18,Male,Electronics,Headphones,1,12311.1,0.0,12311.1
+R01710,2023-07-08,Nagpur,C0400,31,Male,Sports,Yoga Mat,1,1345.28,0.0,1345.28
+R01711,2023-08-13,Thane,C0303,46,Female,Home & Kitchen,Mixer,2,1197.08,0.15,2035.04
+R01712,2025-10-03,Nashik,C0414,48,Male,Beauty,Face Wash,2,1650.96,0.1,2971.73
+R01713,2023-07-31,Thane,C0007,32,Male,Electronics,Headphones,1,6397.7,0.0,6397.7
+R01714,2025-03-04,Pune,C0157,30,Male,Beauty,Sunscreen,4,2706.03,0.1,9741.72
+R01715,2024-08-30,Nagpur,C0001,26,Female,Home & Kitchen,Mixer,4,637.03,0.2,2038.51
+R01716,2024-07-05,Mumbai,C0103,36,Male,Beauty,Perfume,2,3243.68,0.0,6487.36
+R01717,2025-02-28,Mumbai,C0199,34,Female,Electronics,Smart Watch,4,10809.11,0.05,41074.6
+R01718,2024-09-19,Nashik,C0382,57,Female,Clothing,Kurta,3,1213.23,0.0,3639.68
+R01719,2025-06-25,Nagpur,C0224,31,Male,Home & Kitchen,Cookware Set,1,1857.52,0.05,1764.64
+R01720,2023-10-20,Nagpur,C0268,26,Female,Home & Kitchen,Cookware Set,2,556.38,0.0,1112.77
+R01721,2023-08-31,Nagpur,C0455,31,Female,Clothing,Sneakers,4,2976.84,0.0,11907.37
+R01722,2024-11-03,Pune,C0029,50,Male,Beauty,Face Wash,4,2092.52,0.0,8370.09
+R01723,2025-02-04,Nagpur,C0436,31,Male,Electronics,Headphones,3,758.22,0.0,2274.66
+R01724,2025-01-03,Nagpur,C0305,27,Female,Home & Kitchen,Mixer,1,384.14,0.1,345.73
+R01725,2025-12-26,Thane,C0338,29,Female,Beauty,Moisturizer,1,857.41,0.05,814.54
+R01726,2024-04-09,Nashik,C0420,24,Female,Clothing,T-Shirt,1,3118.72,0.0,3118.72
+R01727,2025-01-05,Nashik,C0250,25,Male,Clothing,Jacket,2,1557.92,0.05,2960.05
+R01728,2024-10-02,Pune,C0131,36,Female,Clothing,Jeans,4,2165.98,0.2,6931.12
+R01729,2025-07-04,Pune,C0375,20,Female,Electronics,Headphones,3,3793.01,0.15,9672.18
+R01730,2024-04-30,Pune,C0123,44,Female,Home & Kitchen,Bedsheet,1,1361.63,0.05,1293.55
+R01731,2025-09-01,Mumbai,C0419,54,Female,Electronics,Headphones,4,230.43,0.1,829.56
+R01732,2025-10-16,Nagpur,C0361,18,Other,Home & Kitchen,Storage Box,1,1702.63,0.0,1702.63
+R01733,2024-03-14,Nagpur,C0150,18,Male,Beauty,Perfume,3,367.14,0.0,1101.43
+R01734,2025-06-28,Nagpur,C0201,30,Female,Electronics,Wireless Mouse,2,609.14,0.05,1157.36
+R01735,2023-03-18,Nagpur,C0003,27,Male,Clothing,Jacket,3,1303.02,0.0,3909.06
+R01736,2025-05-05,Nagpur,C0122,33,Male,Beauty,Face Wash,1,612.58,0.05,581.95
+R01737,2023-09-06,Thane,C0204,46,Male,Sports,Yoga Mat,4,3478.72,0.05,13219.15
+R01738,2024-04-13,Thane,C0432,41,Male,Clothing,Kurta,3,1325.01,0.0,3975.03
+R01739,2023-11-15,Thane,C0071,18,Male,Clothing,Sneakers,2,1438.65,0.05,2733.43
+R01740,2023-03-05,Mumbai,C0359,32,Female,Electronics,Keyboard,4,3142.31,0.0,12569.23
+R01741,2023-06-11,Nagpur,C0175,50,Female,Beauty,Moisturizer,2,548.86,0.0,1097.71
+R01742,2023-04-17,Pune,C0270,43,Male,Electronics,Smart Watch,1,9854.64,0.2,7883.71
+R01743,2025-09-09,Nagpur,C0428,38,Female,Electronics,Power Bank,4,16820.49,0.0,67281.97
+R01744,2024-11-10,Nagpur,C0258,18,Male,Home & Kitchen,Mixer,3,2820.91,0.0,8462.72
+R01745,2023-07-18,Pune,C0412,18,Female,Sports,Yoga Mat,1,2911.17,0.1,2620.05
+R01746,2023-01-08,Thane,C0256,27,Female,Electronics,Power Bank,4,17355.92,0.0,69423.67
+R01747,2024-05-13,Thane,C0235,32,Female,Beauty,Moisturizer,1,3192.67,0.15,2713.77
+R01748,2024-03-30,Mumbai,C0077,39,Female,Clothing,Jacket,4,815.59,0.15,2773.0
+R01749,2023-03-28,Nashik,C0029,25,Female,Home & Kitchen,Cookware Set,1,891.01,0.2,712.81
+R01750,2023-06-28,Pune,C0118,33,Female,Beauty,Face Wash,2,1811.0,0.0,3622.0
+R01751,2025-12-10,Mumbai,C0322,23,Female,Clothing,Sneakers,3,2134.57,0.0,6403.72
+R01752,2023-07-22,Mumbai,C0178,34,Female,Electronics,Power Bank,1,17614.78,0.0,17614.78
+R01753,2024-12-29,Mumbai,C0074,49,Male,Home & Kitchen,Cookware Set,2,1503.28,0.15,2555.58
+R01754,2023-01-01,Mumbai,C0269,38,Female,Home & Kitchen,Water Bottle,2,1444.13,0.15,2455.02
+R01755,2025-02-14,Pune,C0444,18,Male,Beauty,Perfume,3,2920.58,0.0,8761.74
+R01756,2025-10-22,Pune,C0108,31,Male,Home & Kitchen,Cookware Set,3,2376.74,0.1,6417.21
+R01757,2025-06-24,Mumbai,C0363,32,Male,Clothing,Jacket,1,2603.4,0.05,2473.23
+R01758,2024-08-26,Pune,C0118,18,Female,Home & Kitchen,Bedsheet,3,493.12,0.1,1331.43
+R01759,2024-02-25,Mumbai,C0082,20,Other,Electronics,Wireless Mouse,1,5478.88,0.15,4657.05
+R01760,2025-11-20,Mumbai,C0124,31,Male,Electronics,Keyboard,4,382.2,0.0,1528.78
+R01761,2025-10-21,Mumbai,C0314,18,Male,Electronics,Power Bank,1,16168.59,0.0,16168.59
+R01762,2023-06-30,Mumbai,C0214,46,Male,Electronics,Keyboard,2,11447.83,0.05,21750.88
+R01763,2025-12-17,Pune,C0305,18,Male,Clothing,Kurta,3,2215.26,0.2,5316.63
+R01764,2024-08-03,Pune,C0121,44,Female,Sports,Yoga Mat,2,132.57,0.2,212.11
+R01765,2023-10-17,Nashik,C0296,30,Male,Home & Kitchen,Storage Box,4,3498.96,0.1,12596.24
+R01766,2024-07-27,Nagpur,C0258,31,Female,Home & Kitchen,Cookware Set,1,1590.2,0.0,1590.2
+R01767,2024-05-07,Nagpur,C0005,37,Male,Home & Kitchen,Water Bottle,1,2216.19,0.0,2216.19
+R01768,2025-10-30,Nashik,C0390,31,Male,Electronics,Power Bank,1,12314.29,0.0,12314.29
+R01769,2024-06-20,Thane,C0436,45,Female,Clothing,T-Shirt,2,258.39,0.0,516.78
+R01770,2023-01-25,Nagpur,C0034,39,Male,Beauty,Shampoo,4,3189.26,0.0,12757.06
+R01771,2025-05-25,Pune,C0493,24,Female,Clothing,Jacket,2,1763.78,0.0,3527.55
+R01772,2023-05-04,Nagpur,C0030,23,Female,Sports,Yoga Mat,3,446.22,0.0,1338.66
+R01773,2025-04-11,Thane,C0442,44,Male,Beauty,Face Wash,1,2565.41,0.1,2308.87
+R01774,2025-08-31,Nashik,C0210,48,Male,Beauty,Shampoo,3,840.04,0.0,2520.11
+R01775,2024-03-17,Nagpur,C0449,32,Female,Electronics,Wireless Mouse,2,6913.92,0.0,13827.85
+R01776,2024-03-17,Thane,C0339,36,Female,Clothing,T-Shirt,3,1848.27,0.0,5544.82
+R01777,2024-02-08,Thane,C0174,28,Male,Sports,Skipping Rope,1,3041.56,0.0,3041.56
+R01778,2024-05-08,Nagpur,C0248,37,Female,Electronics,Power Bank,1,4578.89,0.15,3892.05
+R01779,2024-01-12,Mumbai,C0016,49,Male,Beauty,Perfume,4,339.8,0.15,1155.31
+R01780,2023-06-01,Mumbai,C0339,18,Female,Clothing,T-Shirt,3,1695.9,0.0,5087.69
+R01781,2024-05-28,Mumbai,C0157,40,Male,Clothing,T-Shirt,2,788.0,0.15,1339.59
+R01782,2023-09-15,Nagpur,C0122,21,Female,Beauty,Perfume,2,3097.55,0.0,6195.1
+R01783,2023-10-24,Nashik,C0016,40,Other,Clothing,Jacket,1,1646.91,0.0,1646.91
+R01784,2025-12-01,Nashik,C0341,49,Male,Clothing,Jeans,1,1592.75,0.0,1592.75
+R01785,2024-10-07,Pune,C0104,19,Female,Home & Kitchen,Storage Box,2,518.95,0.1,934.11
+R01786,2023-04-25,Mumbai,C0443,38,Female,Clothing,T-Shirt,4,3325.1,0.0,13300.39
+R01787,2024-03-30,Nashik,C0237,34,Female,Clothing,T-Shirt,2,809.53,0.05,1538.1
+R01788,2023-05-28,Thane,C0133,53,Female,Beauty,Perfume,3,1809.24,0.05,5156.33
+R01789,2023-11-10,Mumbai,C0415,21,Male,Electronics,Power Bank,3,4533.05,0.1,12239.23
+R01790,2025-03-09,Nashik,C0378,42,Male,Electronics,Smart Watch,1,8250.0,0.1,7425.0
+R01791,2023-06-30,Mumbai,C0065,40,Female,Clothing,Sneakers,4,1452.55,0.15,4938.67
+R01792,2024-01-16,Nagpur,C0201,51,Female,Electronics,Wireless Mouse,3,14035.07,0.15,35789.42
+R01793,2023-10-06,Mumbai,C0310,35,Female,Clothing,Kurta,2,2509.51,0.15,4266.17
+R01794,2023-12-03,Nashik,C0136,33,Male,Home & Kitchen,Storage Box,1,573.28,0.1,515.96
+R01795,2023-11-08,Nashik,C0149,46,Male,Clothing,Sneakers,2,799.3,0.15,1358.82
+R01796,2024-01-08,Nashik,C0112,23,Male,Electronics,Wireless Mouse,2,15065.6,0.05,28624.64
+R01797,2025-12-03,Thane,C0230,47,Female,Electronics,Headphones,1,10805.51,0.1,9724.96
+R01798,2023-03-23,Pune,C0132,51,Female,Electronics,Smart Watch,4,13496.02,0.15,45886.47
+R01799,2025-08-27,Pune,C0072,50,Female,Electronics,Smart Watch,1,1874.2,0.15,1593.07
+R01800,2025-12-13,Pune,C0484,31,Female,Clothing,T-Shirt,2,2781.56,0.0,5563.12
