@@ -1,1 +1,2 @@
-
+# Task 3 – Cleaning Data
+Run `Data_Cleaning.ipynb`. Input: `messy_retail_dataset.csv`. Output: `cleaned_retail_dataset.csv`. The input intentionally contains missing values, duplicate rows, inconsistent labels, mixed date formats and inflated Sales values. Read the cleaning decisions and validate the output.
