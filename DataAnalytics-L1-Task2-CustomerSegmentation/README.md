@@ -1,1 +1,2 @@
-
+# Task 2 – Customer Segmentation Analysis
+Run `Customer_Segmentation.ipynb`. Input: `customer_orders_dataset.csv`. The notebook calculates RFM metrics, standardises features, uses the Elbow Method, fits K-Means, visualises clusters and profiles segments. Review the elbow plot and cluster profile before finalising K.
